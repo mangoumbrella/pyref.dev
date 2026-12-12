@@ -1,4 +1,4 @@
-VERSION = "3.2.0"
+VERSION = "3.3.0"
 
 # fmt: off
 MAPPING = {
@@ -10,12 +10,14 @@ MAPPING = {
     "pynautobot.core.api.api": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/api/#pynautobot.core.api.Api",
     "pynautobot.core.api.api.__init__": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/api/#pynautobot.core.api.Api.__init__",
     "pynautobot.core.api.api.openapi": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/api/#pynautobot.core.api.Api.openapi",
+    "pynautobot.core.api.api.rate_limit": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/api/#pynautobot.core.api.Api.rate_limit",
     "pynautobot.core.api.api.status": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/api/#pynautobot.core.api.Api.status",
     "pynautobot.core.api.api.version": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/api/#pynautobot.core.api.Api.version",
     "pynautobot.core.api.app": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/app/#pynautobot.core.app.App",
     "pynautobot.core.api.coreapp": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/app/#pynautobot.core.app.CoreApp",
     "pynautobot.core.api.graphqlquery": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/graphql/#pynautobot.core.graphql.GraphQLQuery",
     "pynautobot.core.api.pluginsapp": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/app/#pynautobot.core.app.PluginsApp",
+    "pynautobot.core.api.ratelimit": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/rate_limit/#pynautobot.core.rate_limit.RateLimit",
     "pynautobot.core.api.request": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/query/#pynautobot.core.query.Request",
     "pynautobot.core.api.uiapp": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/app/#pynautobot.core.app.UiApp",
     "pynautobot.core.app": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/app/#pynautobot.core.app",
@@ -133,6 +135,7 @@ MAPPING = {
     "pynautobot.core.query.calc_pages": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/query/#pynautobot.core.query.calc_pages",
     "pynautobot.core.query.contenterror": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/query/#pynautobot.core.query.ContentError",
     "pynautobot.core.query.contenterror.__init__": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/query/#pynautobot.core.query.ContentError.__init__",
+    "pynautobot.core.query.ratelimit": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/rate_limit/#pynautobot.core.rate_limit.RateLimit",
     "pynautobot.core.query.request": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/query/#pynautobot.core.query.Request",
     "pynautobot.core.query.request.__init__": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/query/#pynautobot.core.query.Request.__init__",
     "pynautobot.core.query.request.concurrent_get": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/query/#pynautobot.core.query.Request.concurrent_get",
@@ -150,6 +153,11 @@ MAPPING = {
     "pynautobot.core.query.requesterror": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/query/#pynautobot.core.query.RequestError",
     "pynautobot.core.query.requesterror.__init__": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/query/#pynautobot.core.query.RequestError.__init__",
     "pynautobot.core.query.requesterrorfromexception": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/query/#pynautobot.core.query.RequestErrorFromException",
+    "pynautobot.core.query.retriesexhaustederror": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/query/#pynautobot.core.query.RetriesExhaustedError",
+    "pynautobot.core.query.retriesexhaustederror.__init__": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/query/#pynautobot.core.query.RequestError.__init__",
+    "pynautobot.core.rate_limit": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/rate_limit/#pynautobot.core.rate_limit",
+    "pynautobot.core.rate_limit.ratelimit": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/rate_limit/#pynautobot.core.rate_limit.RateLimit",
+    "pynautobot.core.rate_limit.ratelimit.from_headers": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/rate_limit/#pynautobot.core.rate_limit.RateLimit.from_headers",
     "pynautobot.core.response": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/response/#pynautobot.core.response",
     "pynautobot.core.response.get_return": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/response/#pynautobot.core.response.get_return",
     "pynautobot.core.response.hashabledict": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/util/#pynautobot.core.util.Hashabledict",
@@ -258,5 +266,7 @@ MAPPING = {
     "pynautobot.models.users.users.__str__": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/models/users/#pynautobot.models.users.Users.__str__",
     "pynautobot.models.virtualization": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/models/virtualization/#pynautobot.models.virtualization",
     "pynautobot.models.virtualization.virtualmachines": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/models/virtualization/#pynautobot.models.virtualization.VirtualMachines",
+    "pynautobot.ratelimit": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/rate_limit/#pynautobot.core.rate_limit.RateLimit",
     "pynautobot.requesterror": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/query/#pynautobot.core.query.RequestError",
+    "pynautobot.retriesexhaustederror": "https://archive.docs.nautobot.com/projects/pynautobot/en/stable/dev/code_reference/core/query/#pynautobot.core.query.RetriesExhaustedError",
 }

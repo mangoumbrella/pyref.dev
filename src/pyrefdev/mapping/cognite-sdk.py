@@ -1,4 +1,4 @@
-VERSION = "8.25.0"
+VERSION = "8.27.0"
 
 # fmt: off
 MAPPING = {
@@ -14,7 +14,9 @@ MAPPING = {
     "cognite.client.asynccogniteclient.agents.retrieve": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/generated/cognite.client.AsyncCogniteClient.agents.retrieve.html#cognite.client.AsyncCogniteClient.agents.retrieve",
     "cognite.client.asynccogniteclient.agents.upsert": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/generated/cognite.client.AsyncCogniteClient.agents.upsert.html#cognite.client.AsyncCogniteClient.agents.upsert",
     "cognite.client.asynccogniteclient.ai.time_series.forecast": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/generated/cognite.client.AsyncCogniteClient.ai.time_series.forecast.html#cognite.client.AsyncCogniteClient.ai.time_series.forecast",
+    "cognite.client.asynccogniteclient.ai.time_series.forecast_dataframe": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/generated/cognite.client.AsyncCogniteClient.ai.time_series.forecast_dataframe.html#cognite.client.AsyncCogniteClient.ai.time_series.forecast_dataframe",
     "cognite.client.asynccogniteclient.ai.time_series.impute": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/generated/cognite.client.AsyncCogniteClient.ai.time_series.impute.html#cognite.client.AsyncCogniteClient.ai.time_series.impute",
+    "cognite.client.asynccogniteclient.ai.time_series.impute_dataframe": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/generated/cognite.client.AsyncCogniteClient.ai.time_series.impute_dataframe.html#cognite.client.AsyncCogniteClient.ai.time_series.impute_dataframe",
     "cognite.client.asynccogniteclient.ai.tools.documents.ask_question": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/generated/cognite.client.AsyncCogniteClient.ai.tools.documents.ask_question.html#cognite.client.AsyncCogniteClient.ai.tools.documents.ask_question",
     "cognite.client.asynccogniteclient.ai.tools.documents.summarize": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/generated/cognite.client.AsyncCogniteClient.ai.tools.documents.summarize.html#cognite.client.AsyncCogniteClient.ai.tools.documents.summarize",
     "cognite.client.asynccogniteclient.annotations.create": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/generated/cognite.client.AsyncCogniteClient.annotations.create.html#cognite.client.AsyncCogniteClient.annotations.create",
@@ -308,6 +310,8 @@ MAPPING = {
     "cognite.client.asynccogniteclient.postgres_gateway.users.list": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/generated/cognite.client.AsyncCogniteClient.postgres_gateway.users.list.html#cognite.client.AsyncCogniteClient.postgres_gateway.users.list",
     "cognite.client.asynccogniteclient.postgres_gateway.users.retrieve": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/generated/cognite.client.AsyncCogniteClient.postgres_gateway.users.retrieve.html#cognite.client.AsyncCogniteClient.postgres_gateway.users.retrieve",
     "cognite.client.asynccogniteclient.postgres_gateway.users.update": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/generated/cognite.client.AsyncCogniteClient.postgres_gateway.users.update.html#cognite.client.AsyncCogniteClient.postgres_gateway.users.update",
+    "cognite.client.asynccogniteclient.projects.current": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/generated/cognite.client.AsyncCogniteClient.projects.current.html#cognite.client.AsyncCogniteClient.projects.current",
+    "cognite.client.asynccogniteclient.projects.list": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/generated/cognite.client.AsyncCogniteClient.projects.list.html#cognite.client.AsyncCogniteClient.projects.list",
     "cognite.client.asynccogniteclient.put": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/cognite_client.html#cognite.client.AsyncCogniteClient.put",
     "cognite.client.asynccogniteclient.raw.databases.__call__": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/generated/cognite.client.AsyncCogniteClient.raw.databases.__call__.html#cognite.client.AsyncCogniteClient.raw.databases.__call__",
     "cognite.client.asynccogniteclient.raw.databases.create": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/generated/cognite.client.AsyncCogniteClient.raw.databases.create.html#cognite.client.AsyncCogniteClient.raw.databases.create",
@@ -2361,6 +2365,10 @@ MAPPING = {
     "cognite.client.data_classes.principals.unknownprincipal": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/identity_and_access_management.html#cognite.client.data_classes.principals.UnknownPrincipal",
     "cognite.client.data_classes.principals.unknownprincipal.dump": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/identity_and_access_management.html#cognite.client.data_classes.principals.UnknownPrincipal.dump",
     "cognite.client.data_classes.principals.userprincipal": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/identity_and_access_management.html#cognite.client.data_classes.principals.UserPrincipal",
+    "cognite.client.data_classes.projects": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/projects.html#module-cognite.client.data_classes.projects",
+    "cognite.client.data_classes.projects.project": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/projects.html#cognite.client.data_classes.projects.Project",
+    "cognite.client.data_classes.projects.project.dump": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/projects.html#cognite.client.data_classes.projects.Project.dump",
+    "cognite.client.data_classes.projects.projectlist": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/projects.html#cognite.client.data_classes.projects.ProjectList",
     "cognite.client.data_classes.raw": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/data_ingestion.html#module-cognite.client.data_classes.raw",
     "cognite.client.data_classes.raw.database": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/data_ingestion.html#cognite.client.data_classes.raw.Database",
     "cognite.client.data_classes.raw.database.as_write": "https://cognite-sdk-python.readthedocs-hosted.com/en/latest/data_ingestion.html#cognite.client.data_classes.raw.Database.as_write",

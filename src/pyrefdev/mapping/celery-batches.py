@@ -1,10 +1,9 @@
-VERSION = "0.11"
+VERSION = "0.12.1"
 
 # fmt: off
 MAPPING = {
     "celery_batches": "https://celery-batches.readthedocs.io/en/stable/",
     "celery_batches.batches": "https://celery-batches.readthedocs.io/en/stable/api.html#celery_batches.Batches",
-    "celery_batches.batches.abstract": "https://celery-batches.readthedocs.io/en/stable/api.html#celery_batches.Batches.abstract",
     "celery_batches.batches.apply": "https://celery-batches.readthedocs.io/en/stable/api.html#celery_batches.Batches.apply",
     "celery_batches.batches.flush": "https://celery-batches.readthedocs.io/en/stable/api.html#celery_batches.Batches.flush",
     "celery_batches.batches.flush_every": "https://celery-batches.readthedocs.io/en/stable/api.html#celery_batches.Batches.flush_every",
@@ -14,10 +13,13 @@ MAPPING = {
     "celery_batches.batches.rate_limit": "https://celery-batches.readthedocs.io/en/stable/api.html#celery_batches.Batches.rate_limit",
     "celery_batches.batches.reject_on_worker_lost": "https://celery-batches.readthedocs.io/en/stable/api.html#celery_batches.Batches.reject_on_worker_lost",
     "celery_batches.batches.request_stack": "https://celery-batches.readthedocs.io/en/stable/api.html#celery_batches.Batches.request_stack",
+    "celery_batches.batches.retry_on_worker_lost": "https://celery-batches.readthedocs.io/en/stable/api.html#celery_batches.Batches.retry_on_worker_lost",
     "celery_batches.batches.run": "https://celery-batches.readthedocs.io/en/stable/api.html#celery_batches.Batches.run",
     "celery_batches.batches.serializer": "https://celery-batches.readthedocs.io/en/stable/api.html#celery_batches.Batches.serializer",
+    "celery_batches.batches.soft_time_limit": "https://celery-batches.readthedocs.io/en/stable/api.html#celery_batches.Batches.soft_time_limit",
     "celery_batches.batches.store_errors_even_if_ignored": "https://celery-batches.readthedocs.io/en/stable/api.html#celery_batches.Batches.store_errors_even_if_ignored",
     "celery_batches.batches.strategy": "https://celery-batches.readthedocs.io/en/stable/api.html#celery_batches.Batches.Strategy",
+    "celery_batches.batches.time_limit": "https://celery-batches.readthedocs.io/en/stable/api.html#celery_batches.Batches.time_limit",
     "celery_batches.batches.track_started": "https://celery-batches.readthedocs.io/en/stable/api.html#celery_batches.Batches.track_started",
     "celery_batches.batches.typing": "https://celery-batches.readthedocs.io/en/stable/api.html#celery_batches.Batches.typing",
     "celery_batches.simplerequest": "https://celery-batches.readthedocs.io/en/stable/api.html#celery_batches.SimpleRequest",

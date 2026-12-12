@@ -1,4 +1,4 @@
-VERSION = "15.0.0"
+VERSION = "15.0.1"
 
 # fmt: off
 MAPPING = {
@@ -56,6 +56,14 @@ MAPPING = {
     "mcstatus._protocol.legacy_client.asynclegacyclient.read_status": "https://mcstatus.readthedocs.io/en/stable/api/internal/#mcstatus._protocol.legacy_client.AsyncLegacyClient.read_status",
     "mcstatus._protocol.legacy_client.legacyclient": "https://mcstatus.readthedocs.io/en/stable/api/internal/#mcstatus._protocol.legacy_client.LegacyClient",
     "mcstatus._protocol.legacy_client.legacyclient.read_status": "https://mcstatus.readthedocs.io/en/stable/api/internal/#mcstatus._protocol.legacy_client.LegacyClient.read_status",
+    "mcstatus._utils": "https://mcstatus.readthedocs.io/en/stable/api/internal/",
+    "mcstatus._utils.concurrency": "https://mcstatus.readthedocs.io/en/stable/api/internal/#module-mcstatus._utils.concurrency",
+    "mcstatus._utils.concurrency.async_first_success": "https://mcstatus.readthedocs.io/en/stable/api/internal/#mcstatus._utils.concurrency.async_first_success",
+    "mcstatus._utils.concurrency.childcancellederror": "https://mcstatus.readthedocs.io/en/stable/api/internal/#mcstatus._utils.concurrency.ChildCancelledError",
+    "mcstatus._utils.concurrency.childcancellederror.exc": "https://mcstatus.readthedocs.io/en/stable/api/internal/#mcstatus._utils.concurrency.ChildCancelledError.exc",
+    "mcstatus._utils.concurrency.first_success": "https://mcstatus.readthedocs.io/en/stable/api/internal/#mcstatus._utils.concurrency.first_success",
+    "mcstatus.exceptions": "https://mcstatus.readthedocs.io/en/stable/api/exceptions/#module-mcstatus.exceptions",
+    "mcstatus.exceptions.mcstatuserror": "https://mcstatus.readthedocs.io/en/stable/api/exceptions/#mcstatus.exceptions.McstatusError",
     "mcstatus.motd": "https://mcstatus.readthedocs.io/en/stable/api/motd_parsing/",
     "mcstatus.motd._motd": "https://mcstatus.readthedocs.io/en/stable/api/motd_parsing/",
     "mcstatus.motd._motd.motd": "https://mcstatus.readthedocs.io/en/stable/api/motd_parsing/#mcstatus.motd.Motd",

@@ -526,7 +526,7 @@ MAPPING = {
     "pyquil.quantum_processor.transformers.qcs_isa_to_compiler_isa": "https://pyquil-docs.rigetti.com/en/stable/apidocs/pyquil.quantum_processor.transformers.qcs_isa_to_compiler_isa.html",
     "pyquil.quantum_processor.transformers.qcs_isa_to_compiler_isa.qcs_isa_to_compiler_isa": "https://pyquil-docs.rigetti.com/en/stable/apidocs/pyquil.quantum_processor.transformers.qcs_isa_to_compiler_isa.html#pyquil.quantum_processor.transformers.qcs_isa_to_compiler_isa.qcs_isa_to_compiler_isa",
     "pyquil.quantum_processor.transformers.qcs_isa_to_compiler_isa.qcsisaparseerror": "https://pyquil-docs.rigetti.com/en/stable/apidocs/pyquil.quantum_processor.transformers.qcs_isa_to_compiler_isa.html#pyquil.quantum_processor.transformers.qcs_isa_to_compiler_isa.QCSISAParseError",
-    "pyquil.quantum_processor.transformers.qcs_isa_to_graph": "https://pyquil-docs.rigetti.com/en/stable/apidocs/pyquil.quantum_processor.transformers.html#pyquil.quantum_processor.transformers.qcs_isa_to_graph",
+    "pyquil.quantum_processor.transformers.qcs_isa_to_graph": "https://pyquil-docs.rigetti.com/en/stable/apidocs/pyquil.quantum_processor.transformers.qcs_isa_to_graph.html",
     "pyquil.quantum_processor.transformers.qcs_isa_to_graph.qcs_isa_to_graph": "https://pyquil-docs.rigetti.com/en/stable/apidocs/pyquil.quantum_processor.transformers.qcs_isa_to_graph.html#pyquil.quantum_processor.transformers.qcs_isa_to_graph.qcs_isa_to_graph",
     "pyquil.quantum_processor.transformers.qcsisaparseerror": "https://pyquil-docs.rigetti.com/en/stable/apidocs/pyquil.quantum_processor.transformers.html#pyquil.quantum_processor.transformers.QCSISAParseError",
     "pyquil.quil": "https://pyquil-docs.rigetti.com/en/stable/apidocs/pyquil.quil.html",

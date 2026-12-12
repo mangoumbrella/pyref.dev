@@ -1,4 +1,4 @@
-VERSION = "9.18.1"
+VERSION = "9.19.1"
 
 # fmt: off
 MAPPING = {

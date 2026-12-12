@@ -1,10 +1,11 @@
-VERSION = "1.8.1"
+VERSION = "1.9.0"
 
 # fmt: off
 MAPPING = {
     "pillow_heif": "https://pillow-heif.readthedocs.io/en/latest/",
     "pillow_heif.as_plugin": "https://pillow-heif.readthedocs.io/en/latest/reference/HeifImagePlugin.html",
     "pillow_heif.as_plugin._libheifimagefile": "https://pillow-heif.readthedocs.io/en/latest/reference/HeifImagePlugin.html#pillow_heif.as_plugin._LibHeifImageFile",
+    "pillow_heif.as_plugin._libheifimagefile.close": "https://pillow-heif.readthedocs.io/en/latest/reference/HeifImagePlugin.html#pillow_heif.as_plugin._LibHeifImageFile.close",
     "pillow_heif.as_plugin._libheifimagefile.draft": "https://pillow-heif.readthedocs.io/en/latest/reference/HeifImagePlugin.html#pillow_heif.as_plugin._LibHeifImageFile.draft",
     "pillow_heif.as_plugin._libheifimagefile.get_format_mimetype": "https://pillow-heif.readthedocs.io/en/latest/reference/HeifImagePlugin.html#pillow_heif.as_plugin._LibHeifImageFile.get_format_mimetype",
     "pillow_heif.as_plugin._libheifimagefile.info": "https://pillow-heif.readthedocs.io/en/latest/reference/HeifImagePlugin.html#pillow_heif.as_plugin._LibHeifImageFile.info",

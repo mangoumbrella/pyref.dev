@@ -1,4 +1,4 @@
-VERSION = "2.24.1"
+VERSION = "2.24.2"
 
 # fmt: off
 MAPPING = {
@@ -15,6 +15,7 @@ MAPPING = {
     "asyncssh.create_connection": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.create_connection",
     "asyncssh.create_server": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.create_server",
     "asyncssh.create_sshsig": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.create_sshsig",
+    "asyncssh.devnull": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.DEVNULL",
     "asyncssh.disconnecterror": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.DisconnectError",
     "asyncssh.generate_private_key": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.generate_private_key",
     "asyncssh.get_server_auth_methods": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.get_server_auth_methods",
@@ -43,6 +44,7 @@ MAPPING = {
     "asyncssh.match_known_hosts": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.match_known_hosts",
     "asyncssh.passwordchangerequired": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.PasswordChangeRequired",
     "asyncssh.permissiondenied": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.PermissionDenied",
+    "asyncssh.pipe": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.PIPE",
     "asyncssh.processerror": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.ProcessError",
     "asyncssh.protocolerror": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.ProtocolError",
     "asyncssh.protocolnotsupported": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.ProtocolNotSupported",
@@ -216,6 +218,7 @@ MAPPING = {
     "asyncssh.sshagentclient": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHAgentClient",
     "asyncssh.sshagentclient.add_keys": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHAgentClient.add_keys",
     "asyncssh.sshagentclient.add_smartcard_keys": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHAgentClient.add_smartcard_keys",
+    "asyncssh.sshagentclient.bind_session": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHAgentClient.bind_session",
     "asyncssh.sshagentclient.close": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHAgentClient.close",
     "asyncssh.sshagentclient.get_keys": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHAgentClient.get_keys",
     "asyncssh.sshagentclient.lock": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHAgentClient.lock",
@@ -264,6 +267,7 @@ MAPPING = {
     "asyncssh.sshclientchannel.close": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHClientChannel.close",
     "asyncssh.sshclientchannel.get_command": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHClientChannel.get_command",
     "asyncssh.sshclientchannel.get_environment": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHClientChannel.get_environment",
+    "asyncssh.sshclientchannel.get_environment_bytes": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHClientChannel.get_environment_bytes",
     "asyncssh.sshclientchannel.get_exit_signal": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHClientChannel.get_exit_signal",
     "asyncssh.sshclientchannel.get_exit_status": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHClientChannel.get_exit_status",
     "asyncssh.sshclientchannel.get_extra_info": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHClientChannel.get_extra_info",
@@ -300,6 +304,7 @@ MAPPING = {
     "asyncssh.sshclientconnection.create_unix_connection": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHClientConnection.create_unix_connection",
     "asyncssh.sshclientconnection.create_unix_server": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHClientConnection.create_unix_server",
     "asyncssh.sshclientconnection.disconnect": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHClientConnection.disconnect",
+    "asyncssh.sshclientconnection.forward_connection": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHClientConnection.forward_connection",
     "asyncssh.sshclientconnection.forward_local_path": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHClientConnection.forward_local_path",
     "asyncssh.sshclientconnection.forward_local_path_to_port": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHClientConnection.forward_local_path_to_port",
     "asyncssh.sshclientconnection.forward_local_port": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHClientConnection.forward_local_port",
@@ -454,6 +459,7 @@ MAPPING = {
     "asyncssh.sshserverchannel.get_agent_path": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHServerChannel.get_agent_path",
     "asyncssh.sshserverchannel.get_command": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHServerChannel.get_command",
     "asyncssh.sshserverchannel.get_environment": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHServerChannel.get_environment",
+    "asyncssh.sshserverchannel.get_environment_bytes": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHServerChannel.get_environment_bytes",
     "asyncssh.sshserverchannel.get_extra_info": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHServerChannel.get_extra_info",
     "asyncssh.sshserverchannel.get_subsystem": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHServerChannel.get_subsystem",
     "asyncssh.sshserverchannel.get_terminal_mode": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHServerChannel.get_terminal_mode",
@@ -653,6 +659,7 @@ MAPPING = {
     "asyncssh.sshwriter.write": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHWriter.write",
     "asyncssh.sshwriter.write_eof": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHWriter.write_eof",
     "asyncssh.sshwriter.writelines": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.SSHWriter.writelines",
+    "asyncssh.stdout": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.STDOUT",
     "asyncssh.terminalsizechanged": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.TerminalSizeChanged",
     "asyncssh.timeouterror": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.TimeoutError",
     "asyncssh.validate_sshsig": "https://asyncssh.readthedocs.io/en/latest/api.html#asyncssh.validate_sshsig",

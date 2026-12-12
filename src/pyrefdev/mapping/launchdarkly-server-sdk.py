@@ -1,4 +1,4 @@
-VERSION = "9.21.0"
+VERSION = "9.21.1"
 
 # fmt: off
 MAPPING = {
@@ -546,6 +546,7 @@ MAPPING = {
     "ldclient.interfaces.initializer.__init__": "https://launchdarkly-python-sdk.readthedocs.io/en/stable/api-extending.html#ldclient.interfaces.Initializer.__init__",
     "ldclient.interfaces.initializer.fetch": "https://launchdarkly-python-sdk.readthedocs.io/en/stable/api-extending.html#ldclient.interfaces.Initializer.fetch",
     "ldclient.interfaces.initializer.name": "https://launchdarkly-python-sdk.readthedocs.io/en/stable/api-extending.html#ldclient.interfaces.Initializer.name",
+    "ldclient.interfaces.initializer.stop": "https://launchdarkly-python-sdk.readthedocs.io/en/stable/api-extending.html#ldclient.interfaces.Initializer.stop",
     "ldclient.interfaces.intentcode": "https://launchdarkly-python-sdk.readthedocs.io/en/stable/api-extending.html#ldclient.interfaces.IntentCode",
     "ldclient.interfaces.intentcode.transfer_changes": "https://launchdarkly-python-sdk.readthedocs.io/en/stable/api-extending.html#ldclient.interfaces.IntentCode.TRANSFER_CHANGES",
     "ldclient.interfaces.intentcode.transfer_full": "https://launchdarkly-python-sdk.readthedocs.io/en/stable/api-extending.html#ldclient.interfaces.IntentCode.TRANSFER_FULL",

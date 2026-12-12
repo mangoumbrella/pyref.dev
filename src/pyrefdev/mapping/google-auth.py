@@ -1,4 +1,4 @@
-VERSION = "2.62.2"
+VERSION = "2.63.3"
 
 # fmt: off
 MAPPING = {
@@ -92,6 +92,7 @@ MAPPING = {
     "google.auth._jwt_async.credentials.with_claims": "https://googleapis.dev/python/google-auth/latest/reference/google.auth._jwt_async.html#google.auth._jwt_async.Credentials.with_claims",
     "google.auth._jwt_async.credentials.with_quota_project": "https://googleapis.dev/python/google-auth/latest/reference/google.auth._jwt_async.html#google.auth._jwt_async.Credentials.with_quota_project",
     "google.auth._jwt_async.credentials.with_trust_boundary": "https://googleapis.dev/python/google-auth/latest/reference/google.auth._jwt_async.html#google.auth._jwt_async.Credentials.with_trust_boundary",
+    "google.auth._jwt_async.credentials.with_universe_domain": "https://googleapis.dev/python/google-auth/latest/reference/google.auth._jwt_async.html#google.auth._jwt_async.Credentials.with_universe_domain",
     "google.auth._jwt_async.decode": "https://googleapis.dev/python/google-auth/latest/reference/google.auth._jwt_async.html#google.auth._jwt_async.decode",
     "google.auth._jwt_async.encode": "https://googleapis.dev/python/google-auth/latest/reference/google.auth._jwt_async.html#google.auth._jwt_async.encode",
     "google.auth._jwt_async.ondemandcredentials": "https://googleapis.dev/python/google-auth/latest/reference/google.auth._jwt_async.html#google.auth._jwt_async.OnDemandCredentials",
@@ -113,6 +114,7 @@ MAPPING = {
     "google.auth._jwt_async.ondemandcredentials.valid": "https://googleapis.dev/python/google-auth/latest/reference/google.auth._jwt_async.html#google.auth._jwt_async.OnDemandCredentials.valid",
     "google.auth._jwt_async.ondemandcredentials.with_claims": "https://googleapis.dev/python/google-auth/latest/reference/google.auth._jwt_async.html#google.auth._jwt_async.OnDemandCredentials.with_claims",
     "google.auth._jwt_async.ondemandcredentials.with_quota_project": "https://googleapis.dev/python/google-auth/latest/reference/google.auth._jwt_async.html#google.auth._jwt_async.OnDemandCredentials.with_quota_project",
+    "google.auth._jwt_async.ondemandcredentials.with_universe_domain": "https://googleapis.dev/python/google-auth/latest/reference/google.auth._jwt_async.html#google.auth._jwt_async.OnDemandCredentials.with_universe_domain",
     "google.auth.app_engine": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.app_engine.html",
     "google.auth.app_engine.credentials": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.app_engine.html#google.auth.app_engine.Credentials",
     "google.auth.app_engine.credentials.apply": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.app_engine.html#google.auth.app_engine.Credentials.apply",
@@ -480,6 +482,7 @@ MAPPING = {
     "google.auth.environment_vars.google_api_use_mtls_endpoint": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.environment_vars.html#google.auth.environment_vars.GOOGLE_API_USE_MTLS_ENDPOINT",
     "google.auth.environment_vars.google_auth_trust_boundary_enabled": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.environment_vars.html#google.auth.environment_vars.GOOGLE_AUTH_TRUST_BOUNDARY_ENABLED",
     "google.auth.environment_vars.google_cloud_quota_project": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.environment_vars.html#google.auth.environment_vars.GOOGLE_CLOUD_QUOTA_PROJECT",
+    "google.auth.environment_vars.google_sdk_experimental_python_regional_access_boundary_lookup_enabled": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.environment_vars.html#google.auth.environment_vars.GOOGLE_SDK_EXPERIMENTAL_PYTHON_REGIONAL_ACCESS_BOUNDARY_LOOKUP_ENABLED",
     "google.auth.environment_vars.legacy_appengine_runtime": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.environment_vars.html#google.auth.environment_vars.LEGACY_APPENGINE_RUNTIME",
     "google.auth.environment_vars.legacy_project": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.environment_vars.html#google.auth.environment_vars.LEGACY_PROJECT",
     "google.auth.environment_vars.no_gce_check": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.environment_vars.html#google.auth.environment_vars.NO_GCE_CHECK",
@@ -661,6 +664,7 @@ MAPPING = {
     "google.auth.jwt.credentials.with_claims": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.jwt.html#google.auth.jwt.Credentials.with_claims",
     "google.auth.jwt.credentials.with_quota_project": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.jwt.html#google.auth.jwt.Credentials.with_quota_project",
     "google.auth.jwt.credentials.with_trust_boundary": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.jwt.html#google.auth.jwt.Credentials.with_trust_boundary",
+    "google.auth.jwt.credentials.with_universe_domain": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.jwt.html#google.auth.jwt.Credentials.with_universe_domain",
     "google.auth.jwt.decode": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.jwt.html#google.auth.jwt.decode",
     "google.auth.jwt.decode_header": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.jwt.html#google.auth.jwt.decode_header",
     "google.auth.jwt.encode": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.jwt.html#google.auth.jwt.encode",
@@ -683,6 +687,7 @@ MAPPING = {
     "google.auth.jwt.ondemandcredentials.valid": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.jwt.html#google.auth.jwt.OnDemandCredentials.valid",
     "google.auth.jwt.ondemandcredentials.with_claims": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.jwt.html#google.auth.jwt.OnDemandCredentials.with_claims",
     "google.auth.jwt.ondemandcredentials.with_quota_project": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.jwt.html#google.auth.jwt.OnDemandCredentials.with_quota_project",
+    "google.auth.jwt.ondemandcredentials.with_universe_domain": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.jwt.html#google.auth.jwt.OnDemandCredentials.with_universe_domain",
     "google.auth.load_credentials_from_dict": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.html#google.auth.load_credentials_from_dict",
     "google.auth.load_credentials_from_file": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.html#google.auth.load_credentials_from_file",
     "google.auth.transport": "https://googleapis.dev/python/google-auth/latest/reference/google.auth.transport.html",

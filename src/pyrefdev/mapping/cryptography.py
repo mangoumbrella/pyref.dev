@@ -1,4 +1,4 @@
-VERSION = "50.0.2"
+VERSION = "51.0.1"
 
 # fmt: off
 MAPPING = {
@@ -144,7 +144,9 @@ MAPPING = {
     "cryptography.hazmat.primitives.asymmetric.dsa.generate_parameters": "https://cryptography.io/en/latest/hazmat/primitives/asymmetric/dsa/#cryptography.hazmat.primitives.asymmetric.dsa.generate_parameters",
     "cryptography.hazmat.primitives.asymmetric.dsa.generate_private_key": "https://cryptography.io/en/latest/hazmat/primitives/asymmetric/dsa/#cryptography.hazmat.primitives.asymmetric.dsa.generate_private_key",
     "cryptography.hazmat.primitives.asymmetric.ec": "https://cryptography.io/en/latest/hazmat/primitives/asymmetric/ec/",
+    "cryptography.hazmat.primitives.asymmetric.ec.brainpoolp224r1": "https://cryptography.io/en/latest/hazmat/primitives/asymmetric/ec/#cryptography.hazmat.primitives.asymmetric.ec.BrainpoolP224R1",
     "cryptography.hazmat.primitives.asymmetric.ec.brainpoolp256r1": "https://cryptography.io/en/latest/hazmat/primitives/asymmetric/ec/#cryptography.hazmat.primitives.asymmetric.ec.BrainpoolP256R1",
+    "cryptography.hazmat.primitives.asymmetric.ec.brainpoolp320r1": "https://cryptography.io/en/latest/hazmat/primitives/asymmetric/ec/#cryptography.hazmat.primitives.asymmetric.ec.BrainpoolP320R1",
     "cryptography.hazmat.primitives.asymmetric.ec.brainpoolp384r1": "https://cryptography.io/en/latest/hazmat/primitives/asymmetric/ec/#cryptography.hazmat.primitives.asymmetric.ec.BrainpoolP384R1",
     "cryptography.hazmat.primitives.asymmetric.ec.brainpoolp512r1": "https://cryptography.io/en/latest/hazmat/primitives/asymmetric/ec/#cryptography.hazmat.primitives.asymmetric.ec.BrainpoolP512R1",
     "cryptography.hazmat.primitives.asymmetric.ec.derive_private_key": "https://cryptography.io/en/latest/hazmat/primitives/asymmetric/ec/#cryptography.hazmat.primitives.asymmetric.ec.derive_private_key",
@@ -155,7 +157,9 @@ MAPPING = {
     "cryptography.hazmat.primitives.asymmetric.ec.ellipticcurve.key_size": "https://cryptography.io/en/latest/hazmat/primitives/asymmetric/ec/#cryptography.hazmat.primitives.asymmetric.ec.EllipticCurve.key_size",
     "cryptography.hazmat.primitives.asymmetric.ec.ellipticcurve.name": "https://cryptography.io/en/latest/hazmat/primitives/asymmetric/ec/#cryptography.hazmat.primitives.asymmetric.ec.EllipticCurve.name",
     "cryptography.hazmat.primitives.asymmetric.ec.ellipticcurveoid": "https://cryptography.io/en/latest/hazmat/primitives/asymmetric/ec/#cryptography.hazmat.primitives.asymmetric.ec.EllipticCurveOID",
+    "cryptography.hazmat.primitives.asymmetric.ec.ellipticcurveoid.brainpoolp224r1": "https://cryptography.io/en/latest/hazmat/primitives/asymmetric/ec/#cryptography.hazmat.primitives.asymmetric.ec.EllipticCurveOID.BRAINPOOLP224R1",
     "cryptography.hazmat.primitives.asymmetric.ec.ellipticcurveoid.brainpoolp256r1": "https://cryptography.io/en/latest/hazmat/primitives/asymmetric/ec/#cryptography.hazmat.primitives.asymmetric.ec.EllipticCurveOID.BRAINPOOLP256R1",
+    "cryptography.hazmat.primitives.asymmetric.ec.ellipticcurveoid.brainpoolp320r1": "https://cryptography.io/en/latest/hazmat/primitives/asymmetric/ec/#cryptography.hazmat.primitives.asymmetric.ec.EllipticCurveOID.BRAINPOOLP320R1",
     "cryptography.hazmat.primitives.asymmetric.ec.ellipticcurveoid.brainpoolp384r1": "https://cryptography.io/en/latest/hazmat/primitives/asymmetric/ec/#cryptography.hazmat.primitives.asymmetric.ec.EllipticCurveOID.BRAINPOOLP384R1",
     "cryptography.hazmat.primitives.asymmetric.ec.ellipticcurveoid.brainpoolp512r1": "https://cryptography.io/en/latest/hazmat/primitives/asymmetric/ec/#cryptography.hazmat.primitives.asymmetric.ec.EllipticCurveOID.BRAINPOOLP512R1",
     "cryptography.hazmat.primitives.asymmetric.ec.ellipticcurveoid.secp192r1": "https://cryptography.io/en/latest/hazmat/primitives/asymmetric/ec/#cryptography.hazmat.primitives.asymmetric.ec.EllipticCurveOID.SECP192R1",
@@ -904,6 +908,10 @@ MAPPING = {
     "cryptography.x509.crlreason": "https://cryptography.io/en/latest/x509/reference/#cryptography.x509.CRLReason",
     "cryptography.x509.crlreason.oid": "https://cryptography.io/en/latest/x509/reference/#cryptography.x509.CRLReason.oid",
     "cryptography.x509.crlreason.reason": "https://cryptography.io/en/latest/x509/reference/#cryptography.x509.CRLReason.reason",
+    "cryptography.x509.customextensiontype": "https://cryptography.io/en/latest/x509/reference/#cryptography.x509.CustomExtensionType",
+    "cryptography.x509.customextensiontype.oid": "https://cryptography.io/en/latest/x509/reference/#cryptography.x509.CustomExtensionType.oid",
+    "cryptography.x509.customextensiontype.public_bytes": "https://cryptography.io/en/latest/x509/reference/#cryptography.x509.CustomExtensionType.public_bytes",
+    "cryptography.x509.customextensiontype.value": "https://cryptography.io/en/latest/x509/reference/#cryptography.x509.CustomExtensionType.value",
     "cryptography.x509.deltacrlindicator": "https://cryptography.io/en/latest/x509/reference/#cryptography.x509.DeltaCRLIndicator",
     "cryptography.x509.deltacrlindicator.crl_number": "https://cryptography.io/en/latest/x509/reference/#cryptography.x509.DeltaCRLIndicator.crl_number",
     "cryptography.x509.deltacrlindicator.oid": "https://cryptography.io/en/latest/x509/reference/#cryptography.x509.DeltaCRLIndicator.oid",

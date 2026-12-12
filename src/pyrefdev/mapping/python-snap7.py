@@ -1,4 +1,4 @@
-VERSION = "3.6.0"
+VERSION = "3.7.0"
 
 # fmt: off
 MAPPING = {
@@ -243,6 +243,7 @@ MAPPING = {
     "snap7.connection.isotcpconnection.disconnect": "https://python-snap7.readthedocs.io/en/stable/API/connection.html#snap7.connection.ISOTCPConnection.disconnect",
     "snap7.connection.isotcpconnection.receive_data": "https://python-snap7.readthedocs.io/en/stable/API/connection.html#snap7.connection.ISOTCPConnection.receive_data",
     "snap7.connection.isotcpconnection.send_data": "https://python-snap7.readthedocs.io/en/stable/API/connection.html#snap7.connection.ISOTCPConnection.send_data",
+    "snap7.connection.isotcpconnection.set_receive_timeout": "https://python-snap7.readthedocs.io/en/stable/API/connection.html#snap7.connection.ISOTCPConnection.set_receive_timeout",
     "snap7.connection.isotcpconnection.set_routing": "https://python-snap7.readthedocs.io/en/stable/API/connection.html#snap7.connection.ISOTCPConnection.set_routing",
     "snap7.connection.tpdusize": "https://python-snap7.readthedocs.io/en/stable/API/connection.html#snap7.connection.TPDUSize",
     "snap7.datatypes": "https://python-snap7.readthedocs.io/en/stable/API/datatypes.html#module-snap7.datatypes",
@@ -337,13 +338,16 @@ MAPPING = {
     "snap7.partner.partner.get_stats": "https://python-snap7.readthedocs.io/en/stable/API/partner.html#snap7.partner.Partner.get_stats",
     "snap7.partner.partner.get_status": "https://python-snap7.readthedocs.io/en/stable/API/partner.html#snap7.partner.Partner.get_status",
     "snap7.partner.partner.get_times": "https://python-snap7.readthedocs.io/en/stable/API/partner.html#snap7.partner.Partner.get_times",
+    "snap7.partner.partner.get_u_recv_data": "https://python-snap7.readthedocs.io/en/stable/API/partner.html#snap7.partner.Partner.get_u_recv_data",
     "snap7.partner.partner.set_param": "https://python-snap7.readthedocs.io/en/stable/API/partner.html#snap7.partner.Partner.set_param",
     "snap7.partner.partner.set_recv_callback": "https://python-snap7.readthedocs.io/en/stable/API/partner.html#snap7.partner.Partner.set_recv_callback",
     "snap7.partner.partner.set_send_callback": "https://python-snap7.readthedocs.io/en/stable/API/partner.html#snap7.partner.Partner.set_send_callback",
     "snap7.partner.partner.set_send_data": "https://python-snap7.readthedocs.io/en/stable/API/partner.html#snap7.partner.Partner.set_send_data",
+    "snap7.partner.partner.set_u_send_data": "https://python-snap7.readthedocs.io/en/stable/API/partner.html#snap7.partner.Partner.set_u_send_data",
     "snap7.partner.partner.start": "https://python-snap7.readthedocs.io/en/stable/API/partner.html#snap7.partner.Partner.start",
     "snap7.partner.partner.start_to": "https://python-snap7.readthedocs.io/en/stable/API/partner.html#snap7.partner.Partner.start_to",
     "snap7.partner.partner.stop": "https://python-snap7.readthedocs.io/en/stable/API/partner.html#snap7.partner.Partner.stop",
+    "snap7.partner.partner.u_send": "https://python-snap7.readthedocs.io/en/stable/API/partner.html#snap7.partner.Partner.u_send",
     "snap7.partner.partner.wait_as_b_recv_completion": "https://python-snap7.readthedocs.io/en/stable/API/partner.html#snap7.partner.Partner.wait_as_b_recv_completion",
     "snap7.partner.partner.wait_as_b_send_completion": "https://python-snap7.readthedocs.io/en/stable/API/partner.html#snap7.partner.Partner.wait_as_b_send_completion",
     "snap7.partner.partnerstatus": "https://python-snap7.readthedocs.io/en/stable/API/partner.html#snap7.partner.PartnerStatus",
@@ -520,6 +524,7 @@ MAPPING = {
     "snap7.type.ts7blockinfo": "https://python-snap7.readthedocs.io/en/stable/API/type.html#snap7.type.TS7BlockInfo",
     "snap7.type.wordlen": "https://python-snap7.readthedocs.io/en/stable/API/type.html#snap7.type.WordLen",
     "snap7.util": "https://python-snap7.readthedocs.io/en/stable/API/util.html#module-snap7.util",
+    "snap7.util.buffertooshorterror": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.BufferTooShortError",
     "snap7.util.db": "https://python-snap7.readthedocs.io/en/stable/API/util.html#module-snap7.util.db",
     "snap7.util.db.db": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.db.DB",
     "snap7.util.db.db.__contains__": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.db.DB.__contains__",
@@ -572,6 +577,7 @@ MAPPING = {
     "snap7.util.get_ltod": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.get_ltod",
     "snap7.util.get_lword": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.get_lword",
     "snap7.util.get_real": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.get_real",
+    "snap7.util.get_s5time": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.get_s5time",
     "snap7.util.get_sint": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.get_sint",
     "snap7.util.get_string": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.get_string",
     "snap7.util.get_time": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.get_time",
@@ -582,6 +588,8 @@ MAPPING = {
     "snap7.util.get_wchar": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.get_wchar",
     "snap7.util.get_word": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.get_word",
     "snap7.util.get_wstring": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.get_wstring",
+    "snap7.util.getters": "https://python-snap7.readthedocs.io/en/stable/API/util.html",
+    "snap7.util.getters.buffertooshorterror": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.BufferTooShortError",
     "snap7.util.set_bool": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.set_bool",
     "snap7.util.set_byte": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.set_byte",
     "snap7.util.set_char": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.set_char",
@@ -599,6 +607,7 @@ MAPPING = {
     "snap7.util.set_ltod": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.set_ltod",
     "snap7.util.set_lword": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.set_lword",
     "snap7.util.set_real": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.set_real",
+    "snap7.util.set_s5time": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.set_s5time",
     "snap7.util.set_sint": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.set_sint",
     "snap7.util.set_string": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.set_string",
     "snap7.util.set_time": "https://python-snap7.readthedocs.io/en/stable/API/util.html#snap7.util.set_time",

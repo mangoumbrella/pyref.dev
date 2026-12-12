@@ -1,4 +1,4 @@
-VERSION = "1.2.0"
+VERSION = "1.3.0"
 
 # fmt: off
 MAPPING = {
@@ -15,6 +15,7 @@ MAPPING = {
     "datacompy.base.basecompare.df1_unq_columns": "https://capitalone.github.io/datacompy/api/datacompy.html#datacompy.base.BaseCompare.df1_unq_columns",
     "datacompy.base.basecompare.df2": "https://capitalone.github.io/datacompy/api/datacompy.html#datacompy.base.BaseCompare.df2",
     "datacompy.base.basecompare.df2_unq_columns": "https://capitalone.github.io/datacompy/api/datacompy.html#datacompy.base.BaseCompare.df2_unq_columns",
+    "datacompy.base.basecompare.hide_sensitive_columns": "https://capitalone.github.io/datacompy/api/datacompy.html#datacompy.base.BaseCompare.hide_sensitive_columns",
     "datacompy.base.basecompare.intersect_columns": "https://capitalone.github.io/datacompy/api/datacompy.html#datacompy.base.BaseCompare.intersect_columns",
     "datacompy.base.basecompare.intersect_rows_match": "https://capitalone.github.io/datacompy/api/datacompy.html#datacompy.base.BaseCompare.intersect_rows_match",
     "datacompy.base.basecompare.matches": "https://capitalone.github.io/datacompy/api/datacompy.html#datacompy.base.BaseCompare.matches",
@@ -56,6 +57,7 @@ MAPPING = {
     "datacompy.basecompare.df1_unq_columns": "https://capitalone.github.io/datacompy/api/datacompy.html#datacompy.BaseCompare.df1_unq_columns",
     "datacompy.basecompare.df2": "https://capitalone.github.io/datacompy/api/datacompy.html#datacompy.BaseCompare.df2",
     "datacompy.basecompare.df2_unq_columns": "https://capitalone.github.io/datacompy/api/datacompy.html#datacompy.BaseCompare.df2_unq_columns",
+    "datacompy.basecompare.hide_sensitive_columns": "https://capitalone.github.io/datacompy/api/datacompy.html#datacompy.BaseCompare.hide_sensitive_columns",
     "datacompy.basecompare.intersect_columns": "https://capitalone.github.io/datacompy/api/datacompy.html#datacompy.BaseCompare.intersect_columns",
     "datacompy.basecompare.intersect_rows_match": "https://capitalone.github.io/datacompy/api/datacompy.html#datacompy.BaseCompare.intersect_rows_match",
     "datacompy.basecompare.matches": "https://capitalone.github.io/datacompy/api/datacompy.html#datacompy.BaseCompare.matches",
@@ -299,7 +301,6 @@ MAPPING = {
     "datacompy.pandascompare.sample_mismatch": "https://capitalone.github.io/datacompy/api/datacompy.html#datacompy.PandasCompare.sample_mismatch",
     "datacompy.pandascompare.subset": "https://capitalone.github.io/datacompy/api/datacompy.html#datacompy.PandasCompare.subset",
     "datacompy.polars": "https://capitalone.github.io/datacompy/api/datacompy.html#module-datacompy.polars",
-    "datacompy.polars.calculate_max_diff": "https://capitalone.github.io/datacompy/api/datacompy.html#datacompy.polars.calculate_max_diff",
     "datacompy.polars.columns_equal": "https://capitalone.github.io/datacompy/api/datacompy.html#datacompy.polars.columns_equal",
     "datacompy.polars.generate_id_within_group": "https://capitalone.github.io/datacompy/api/datacompy.html#datacompy.polars.generate_id_within_group",
     "datacompy.polars.get_merged_columns": "https://capitalone.github.io/datacompy/api/datacompy.html#datacompy.polars.get_merged_columns",

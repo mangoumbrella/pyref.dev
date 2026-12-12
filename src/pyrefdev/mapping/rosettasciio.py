@@ -1,4 +1,4 @@
-VERSION = "0.15.0"
+VERSION = "0.16.0"
 
 # fmt: off
 MAPPING = {
@@ -54,6 +54,8 @@ MAPPING = {
     "rsciio.jeol.file_reader": "https://rosettasciio.readthedocs.io/en/stable/supported_formats/jeol.html#rsciio.jeol.file_reader",
     "rsciio.jobinyvon": "https://rosettasciio.readthedocs.io/en/stable/supported_formats/jobinyvon.html#module-rsciio.jobinyvon",
     "rsciio.jobinyvon.file_reader": "https://rosettasciio.readthedocs.io/en/stable/supported_formats/jobinyvon.html#rsciio.jobinyvon.file_reader",
+    "rsciio.mla_xpoints": "https://rosettasciio.readthedocs.io/en/stable/supported_formats/mla_xpoints.html#module-rsciio.mla_xpoints",
+    "rsciio.mla_xpoints.file_reader": "https://rosettasciio.readthedocs.io/en/stable/supported_formats/mla_xpoints.html#rsciio.mla_xpoints.file_reader",
     "rsciio.mrc": "https://rosettasciio.readthedocs.io/en/stable/supported_formats/mrc.html#module-rsciio.mrc",
     "rsciio.mrc.file_reader": "https://rosettasciio.readthedocs.io/en/stable/supported_formats/mrc.html#rsciio.mrc.file_reader",
     "rsciio.mrcz": "https://rosettasciio.readthedocs.io/en/stable/supported_formats/mrcz.html#module-rsciio.mrcz",

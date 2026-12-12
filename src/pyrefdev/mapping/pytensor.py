@@ -1,4 +1,4 @@
-VERSION = "3.3.8"
+VERSION = "3.4.1"
 
 # fmt: off
 MAPPING = {
@@ -524,6 +524,7 @@ MAPPING = {
     "pytensor.tensor.linalg.solve_discrete_lyapunov": "https://pytensor.readthedocs.io/en/latest/library/tensor/linalg.html#pytensor.tensor.linalg.solve_discrete_lyapunov",
     "pytensor.tensor.linalg.solve_sylvester": "https://pytensor.readthedocs.io/en/latest/library/tensor/linalg.html#pytensor.tensor.linalg.solve_sylvester",
     "pytensor.tensor.linalg.solve_triangular": "https://pytensor.readthedocs.io/en/latest/library/tensor/linalg.html#pytensor.tensor.linalg.solve_triangular",
+    "pytensor.tensor.linalg.sqrtm": "https://pytensor.readthedocs.io/en/latest/library/tensor/linalg.html#pytensor.tensor.linalg.sqrtm",
     "pytensor.tensor.linalg.svd": "https://pytensor.readthedocs.io/en/latest/library/tensor/linalg.html#pytensor.tensor.linalg.svd",
     "pytensor.tensor.linalg.tensorinv": "https://pytensor.readthedocs.io/en/latest/library/tensor/linalg.html#pytensor.tensor.linalg.tensorinv",
     "pytensor.tensor.linalg.tensorsolve": "https://pytensor.readthedocs.io/en/latest/library/tensor/linalg.html#pytensor.tensor.linalg.tensorsolve",
@@ -637,6 +638,7 @@ MAPPING = {
     "pytensor.tensor.utils.hash_from_ndarray": "https://pytensor.readthedocs.io/en/latest/library/tensor/utils.html#pytensor.tensor.utils.hash_from_ndarray",
     "pytensor.tensor.utils.normalize_reduce_axis": "https://pytensor.readthedocs.io/en/latest/library/tensor/utils.html#pytensor.tensor.utils.normalize_reduce_axis",
     "pytensor.tensor.utils.shape_of_variables": "https://pytensor.readthedocs.io/en/latest/library/tensor/utils.html#pytensor.tensor.utils.shape_of_variables",
+    "pytensor.tensor.utils.upcast_discrete_reduction_dtype": "https://pytensor.readthedocs.io/en/latest/library/tensor/utils.html#pytensor.tensor.utils.upcast_discrete_reduction_dtype",
     "pytensor.tensor.var": "https://pytensor.readthedocs.io/en/latest/library/tensor/basic.html#pytensor.tensor.var",
     "pytensor.tensor.variable": "https://pytensor.readthedocs.io/en/latest/library/tensor/basic.html",
     "pytensor.tensor.variable._tensor_py_operators": "https://pytensor.readthedocs.io/en/latest/library/tensor/basic.html#pytensor.tensor.variable._tensor_py_operators",
@@ -717,6 +719,10 @@ MAPPING = {
     "pytensor.typed_list.basic.getitem.make_node": "https://pytensor.readthedocs.io/en/latest/library/typed_list.html#pytensor.typed_list.basic.GetItem.make_node",
     "pytensor.typed_list.basic.getitem.perform": "https://pytensor.readthedocs.io/en/latest/library/typed_list.html#pytensor.typed_list.basic.GetItem.perform",
     "pytensor.typed_list.basic.getitem.view_map": "https://pytensor.readthedocs.io/en/latest/library/typed_list.html#pytensor.typed_list.basic.GetItem.view_map",
+    "pytensor.typed_list.basic.getslice": "https://pytensor.readthedocs.io/en/latest/library/typed_list.html#pytensor.typed_list.basic.GetSlice",
+    "pytensor.typed_list.basic.getslice.make_node": "https://pytensor.readthedocs.io/en/latest/library/typed_list.html#pytensor.typed_list.basic.GetSlice.make_node",
+    "pytensor.typed_list.basic.getslice.perform": "https://pytensor.readthedocs.io/en/latest/library/typed_list.html#pytensor.typed_list.basic.GetSlice.perform",
+    "pytensor.typed_list.basic.getslice.view_map": "https://pytensor.readthedocs.io/en/latest/library/typed_list.html#pytensor.typed_list.basic.GetSlice.view_map",
     "pytensor.typed_list.basic.index": "https://pytensor.readthedocs.io/en/latest/library/typed_list.html#pytensor.typed_list.basic.Index",
     "pytensor.typed_list.basic.index.make_node": "https://pytensor.readthedocs.io/en/latest/library/typed_list.html#pytensor.typed_list.basic.Index.make_node",
     "pytensor.typed_list.basic.index.perform": "https://pytensor.readthedocs.io/en/latest/library/typed_list.html#pytensor.typed_list.basic.Index.perform",

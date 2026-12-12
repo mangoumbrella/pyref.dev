@@ -1,4 +1,4 @@
-VERSION = "26.1.0"
+VERSION = "26.2.0"
 
 # fmt: off
 MAPPING = {
@@ -326,7 +326,10 @@ MAPPING = {
     "oracledb.connectionpool.wait_timeout": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connection_pool.html#oracledb.ConnectionPool.wait_timeout",
     "oracledb.connectparams": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams",
     "oracledb.connectparams.appcontext": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.appcontext",
+    "oracledb.connectparams.azure_db_app_id_uri": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.azure_db_app_id_uri",
     "oracledb.connectparams.cclass": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.cclass",
+    "oracledb.connectparams.client_id": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.client_id",
+    "oracledb.connectparams.client_secret": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.client_secret",
     "oracledb.connectparams.config_dir": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.config_dir",
     "oracledb.connectparams.connection_id_prefix": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.connection_id_prefix",
     "oracledb.connectparams.copy": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.copy",
@@ -347,6 +350,10 @@ MAPPING = {
     "oracledb.connectparams.machine": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.machine",
     "oracledb.connectparams.matchanytag": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.matchanytag",
     "oracledb.connectparams.mode": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.mode",
+    "oracledb.connectparams.oci_compartment": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.oci_compartment",
+    "oracledb.connectparams.oci_config_file": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.oci_config_file",
+    "oracledb.connectparams.oci_database": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.oci_database",
+    "oracledb.connectparams.oci_profile": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.oci_profile",
     "oracledb.connectparams.on_connect_callback": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.on_connect_callback",
     "oracledb.connectparams.operation_callback": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.operation_callback",
     "oracledb.connectparams.osuser": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.osuser",
@@ -377,8 +384,11 @@ MAPPING = {
     "oracledb.connectparams.supershardingkey": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.supershardingkey",
     "oracledb.connectparams.tag": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.tag",
     "oracledb.connectparams.tcp_connect_timeout": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.tcp_connect_timeout",
+    "oracledb.connectparams.tenant_id": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.tenant_id",
     "oracledb.connectparams.terminal": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.terminal",
     "oracledb.connectparams.thick_mode_dsn_passthrough": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.thick_mode_dsn_passthrough",
+    "oracledb.connectparams.token_auth": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.token_auth",
+    "oracledb.connectparams.token_location": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.token_location",
     "oracledb.connectparams.transaction_priority": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.transaction_priority",
     "oracledb.connectparams.use_eztls": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.use_eztls",
     "oracledb.connectparams.use_sni": "https://python-oracledb.readthedocs.io/en/stable/api_manual/connect_params.html#oracledb.ConnectParams.use_sni",

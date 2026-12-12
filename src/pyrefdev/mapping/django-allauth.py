@@ -1,4 +1,4 @@
-VERSION = "65.22.1"
+VERSION = "65.23.1"
 
 # fmt: off
 MAPPING = {
@@ -72,9 +72,13 @@ MAPPING = {
     "allauth.idp.oidc.adapter.defaultoidcadapter": "https://docs.allauth.org/en/latest/idp/openid-connect/adapter.html#allauth.idp.oidc.adapter.DefaultOIDCAdapter",
     "allauth.idp.oidc.adapter.defaultoidcadapter.generate_client_id": "https://docs.allauth.org/en/latest/idp/openid-connect/adapter.html#allauth.idp.oidc.adapter.DefaultOIDCAdapter.generate_client_id",
     "allauth.idp.oidc.adapter.defaultoidcadapter.generate_client_secret": "https://docs.allauth.org/en/latest/idp/openid-connect/adapter.html#allauth.idp.oidc.adapter.DefaultOIDCAdapter.generate_client_secret",
+    "allauth.idp.oidc.adapter.defaultoidcadapter.get_cimd_default_scopes": "https://docs.allauth.org/en/latest/idp/openid-connect/adapter.html#allauth.idp.oidc.adapter.DefaultOIDCAdapter.get_cimd_default_scopes",
     "allauth.idp.oidc.adapter.defaultoidcadapter.get_claims": "https://docs.allauth.org/en/latest/idp/openid-connect/adapter.html#allauth.idp.oidc.adapter.DefaultOIDCAdapter.get_claims",
+    "allauth.idp.oidc.adapter.defaultoidcadapter.get_dcr_default_scopes": "https://docs.allauth.org/en/latest/idp/openid-connect/adapter.html#allauth.idp.oidc.adapter.DefaultOIDCAdapter.get_dcr_default_scopes",
+    "allauth.idp.oidc.adapter.defaultoidcadapter.get_default_scopes": "https://docs.allauth.org/en/latest/idp/openid-connect/adapter.html#allauth.idp.oidc.adapter.DefaultOIDCAdapter.get_default_scopes",
     "allauth.idp.oidc.adapter.defaultoidcadapter.get_issuer": "https://docs.allauth.org/en/latest/idp/openid-connect/adapter.html#allauth.idp.oidc.adapter.DefaultOIDCAdapter.get_issuer",
     "allauth.idp.oidc.adapter.defaultoidcadapter.get_jwks_cache_control": "https://docs.allauth.org/en/latest/idp/openid-connect/adapter.html#allauth.idp.oidc.adapter.DefaultOIDCAdapter.get_jwks_cache_control",
+    "allauth.idp.oidc.adapter.defaultoidcadapter.get_scope_choices": "https://docs.allauth.org/en/latest/idp/openid-connect/adapter.html#allauth.idp.oidc.adapter.DefaultOIDCAdapter.get_scope_choices",
     "allauth.idp.oidc.adapter.defaultoidcadapter.get_signing_key": "https://docs.allauth.org/en/latest/idp/openid-connect/adapter.html#allauth.idp.oidc.adapter.DefaultOIDCAdapter.get_signing_key",
     "allauth.idp.oidc.adapter.defaultoidcadapter.get_user_by_sub": "https://docs.allauth.org/en/latest/idp/openid-connect/adapter.html#allauth.idp.oidc.adapter.DefaultOIDCAdapter.get_user_by_sub",
     "allauth.idp.oidc.adapter.defaultoidcadapter.get_user_sub": "https://docs.allauth.org/en/latest/idp/openid-connect/adapter.html#allauth.idp.oidc.adapter.DefaultOIDCAdapter.get_user_sub",

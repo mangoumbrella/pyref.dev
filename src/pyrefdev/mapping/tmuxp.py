@@ -1,4 +1,4 @@
-VERSION = "1.82.0"
+VERSION = "1.84.0"
 
 # fmt: off
 MAPPING = {
@@ -426,6 +426,23 @@ MAPPING = {
     "tmuxp.plugin.tmuxpplugin.reattach": "https://tmuxp.git-pull.com/topics/plugins/#tmuxp.plugin.TmuxpPlugin.reattach",
     "tmuxp.plugin.validate_plugin_config": "https://tmuxp.git-pull.com/internals/api/plugin/#tmuxp.plugin.validate_plugin_config",
     "tmuxp.shell": "https://tmuxp.git-pull.com/internals/api/shell/#module-tmuxp.shell",
+    "tmuxp.shell._ipshell": "https://tmuxp.git-pull.com/internals/api/shell/#tmuxp.shell._IPShell",
+    "tmuxp.shell._ipshell.__init__": "https://tmuxp.git-pull.com/internals/api/shell/#tmuxp.shell._IPShell.__init__",
+    "tmuxp.shell._ipshell.mainloop": "https://tmuxp.git-pull.com/internals/api/shell/#tmuxp.shell._IPShell.mainloop",
+    "tmuxp.shell._legacy_ipython": "https://tmuxp.git-pull.com/internals/api/shell/#tmuxp.shell._legacy_ipython",
+    "tmuxp.shell._legacyipython": "https://tmuxp.git-pull.com/internals/api/shell/#tmuxp.shell._LegacyIPython",
+    "tmuxp.shell._legacyipython.__init__": "https://tmuxp.git-pull.com/internals/api/shell/#tmuxp.shell._LegacyIPython.__init__",
+    "tmuxp.shell._legacyipython.ipshell": "https://tmuxp.git-pull.com/internals/api/shell/#tmuxp.shell._LegacyIPython.IPShell",
+    "tmuxp.shell._ptipython": "https://tmuxp.git-pull.com/internals/api/shell/#tmuxp.shell._PtIPython",
+    "tmuxp.shell._ptipython.__init__": "https://tmuxp.git-pull.com/internals/api/shell/#tmuxp.shell._PtIPython.__init__",
+    "tmuxp.shell._ptipython.embed": "https://tmuxp.git-pull.com/internals/api/shell/#tmuxp.shell._PtIPython.embed",
+    "tmuxp.shell._ptipython_modules": "https://tmuxp.git-pull.com/internals/api/shell/#tmuxp.shell._ptipython_modules",
+    "tmuxp.shell._ptpython_repl": "https://tmuxp.git-pull.com/internals/api/shell/#tmuxp.shell._ptpython_repl",
+    "tmuxp.shell._ptpythonrepl": "https://tmuxp.git-pull.com/internals/api/shell/#tmuxp.shell._PtPythonRepl",
+    "tmuxp.shell._ptpythonrepl.embed": "https://tmuxp.git-pull.com/internals/api/shell/#tmuxp.shell._PtPythonRepl.embed",
+    "tmuxp.shell._shellconfig": "https://tmuxp.git-pull.com/internals/api/shell/#tmuxp.shell._ShellConfig",
+    "tmuxp.shell._shellconfig.__init__": "https://tmuxp.git-pull.com/internals/api/shell/#tmuxp.shell._ShellConfig.__init__",
+    "tmuxp.shell._shellconfig.run_config": "https://tmuxp.git-pull.com/internals/api/shell/#tmuxp.shell._ShellConfig.run_config",
     "tmuxp.shell.detect_best_shell": "https://tmuxp.git-pull.com/internals/api/shell/#tmuxp.shell.detect_best_shell",
     "tmuxp.shell.get_bpython": "https://tmuxp.git-pull.com/internals/api/shell/#tmuxp.shell.get_bpython",
     "tmuxp.shell.get_code": "https://tmuxp.git-pull.com/internals/api/shell/#tmuxp.shell.get_code",
@@ -511,6 +528,7 @@ MAPPING = {
     "tmuxp.workspace.importers.import_teamocil": "https://tmuxp.git-pull.com/internals/api/workspace/importers/#tmuxp.workspace.importers.import_teamocil",
     "tmuxp.workspace.importers.import_tmuxinator": "https://tmuxp.git-pull.com/internals/api/workspace/importers/#tmuxp.workspace.importers.import_tmuxinator",
     "tmuxp.workspace.loader": "https://tmuxp.git-pull.com/internals/api/workspace/loader/#module-tmuxp.workspace.loader",
+    "tmuxp.workspace.loader._expand_shell_commands": "https://tmuxp.git-pull.com/internals/api/workspace/loader/#tmuxp.workspace.loader._expand_shell_commands",
     "tmuxp.workspace.loader.expand": "https://tmuxp.git-pull.com/internals/api/workspace/loader/#tmuxp.workspace.loader.expand",
     "tmuxp.workspace.loader.expand_cmd": "https://tmuxp.git-pull.com/internals/api/workspace/loader/#tmuxp.workspace.loader.expand_cmd",
     "tmuxp.workspace.loader.expandshell": "https://tmuxp.git-pull.com/internals/api/workspace/loader/#tmuxp.workspace.loader.expandshell",

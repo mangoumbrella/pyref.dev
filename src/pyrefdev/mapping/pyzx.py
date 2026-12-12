@@ -1,4 +1,4 @@
-VERSION = "0.10.8"
+VERSION = "0.10.9"
 
 # fmt: off
 MAPPING = {
@@ -117,6 +117,7 @@ MAPPING = {
     "pyzx.graph.base.basegraph.qubit_count": "https://pyzx.readthedocs.io/en/stable/api.html#pyzx.graph.base.BaseGraph.qubit_count",
     "pyzx.graph.base.basegraph.qubits": "https://pyzx.readthedocs.io/en/stable/api.html#pyzx.graph.base.BaseGraph.qubits",
     "pyzx.graph.base.basegraph.rebind_variables_to_registry": "https://pyzx.readthedocs.io/en/stable/api.html#pyzx.graph.base.BaseGraph.rebind_variables_to_registry",
+    "pyzx.graph.base.basegraph.reduce_symbolic_phases": "https://pyzx.readthedocs.io/en/stable/api.html#pyzx.graph.base.BaseGraph.reduce_symbolic_phases",
     "pyzx.graph.base.basegraph.remove_edge": "https://pyzx.readthedocs.io/en/stable/api.html#pyzx.graph.base.BaseGraph.remove_edge",
     "pyzx.graph.base.basegraph.remove_edges": "https://pyzx.readthedocs.io/en/stable/api.html#pyzx.graph.base.BaseGraph.remove_edges",
     "pyzx.graph.base.basegraph.remove_isolated_vertices": "https://pyzx.readthedocs.io/en/stable/api.html#pyzx.graph.base.BaseGraph.remove_isolated_vertices",

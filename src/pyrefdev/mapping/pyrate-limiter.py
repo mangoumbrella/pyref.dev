@@ -1,4 +1,4 @@
-VERSION = "4.5.1"
+VERSION = "4.6.0"
 
 # fmt: off
 MAPPING = {
@@ -472,6 +472,8 @@ MAPPING = {
     "pyrate_limiter.limiter.limiter.close": "https://pyratelimiter.readthedocs.io/en/stable/modules/pyrate_limiter.limiter.html#pyrate_limiter.limiter.Limiter.close",
     "pyrate_limiter.limiter.limiter.dispose": "https://pyratelimiter.readthedocs.io/en/stable/modules/pyrate_limiter.limiter.html#pyrate_limiter.limiter.Limiter.dispose",
     "pyrate_limiter.limiter.limiter.handle_bucket_put": "https://pyratelimiter.readthedocs.io/en/stable/modules/pyrate_limiter.limiter.html#pyrate_limiter.limiter.Limiter.handle_bucket_put",
+    "pyrate_limiter.limiter.limiter.limited_async_iter": "https://pyratelimiter.readthedocs.io/en/stable/modules/pyrate_limiter.limiter.html#pyrate_limiter.limiter.Limiter.limited_async_iter",
+    "pyrate_limiter.limiter.limiter.limited_iter": "https://pyratelimiter.readthedocs.io/en/stable/modules/pyrate_limiter.limiter.html#pyrate_limiter.limiter.Limiter.limited_iter",
     "pyrate_limiter.limiter.limiter.lock": "https://pyratelimiter.readthedocs.io/en/stable/modules/pyrate_limiter.limiter.html#pyrate_limiter.limiter.Limiter.lock",
     "pyrate_limiter.limiter.limiter.try_acquire": "https://pyratelimiter.readthedocs.io/en/stable/modules/pyrate_limiter.limiter.html#pyrate_limiter.limiter.Limiter.try_acquire",
     "pyrate_limiter.limiter.limiter.try_acquire_async": "https://pyratelimiter.readthedocs.io/en/stable/modules/pyrate_limiter.limiter.html#pyrate_limiter.limiter.Limiter.try_acquire_async",

@@ -1,4 +1,4 @@
-VERSION = "7.17.3"
+VERSION = "7.18.0"
 
 # fmt: off
 MAPPING = {
@@ -24,6 +24,7 @@ MAPPING = {
     "coverage.coverage.get_data": "https://coverage.readthedocs.io/en/latest/api_coverage.html#coverage.Coverage.get_data",
     "coverage.coverage.get_exclude_list": "https://coverage.readthedocs.io/en/latest/api_coverage.html#coverage.Coverage.get_exclude_list",
     "coverage.coverage.get_option": "https://coverage.readthedocs.io/en/latest/api_coverage.html#coverage.Coverage.get_option",
+    "coverage.coverage.get_plugins": "https://coverage.readthedocs.io/en/latest/api_coverage.html#coverage.Coverage.get_plugins",
     "coverage.coverage.html_report": "https://coverage.readthedocs.io/en/latest/api_coverage.html#coverage.Coverage.html_report",
     "coverage.coverage.json_report": "https://coverage.readthedocs.io/en/latest/api_coverage.html#coverage.Coverage.json_report",
     "coverage.coverage.lcov_report": "https://coverage.readthedocs.io/en/latest/api_coverage.html#coverage.Coverage.lcov_report",
@@ -71,6 +72,7 @@ MAPPING = {
     "coverage.coverageplugin.file_reporter": "https://coverage.readthedocs.io/en/latest/api_plugin.html#coverage.CoveragePlugin.file_reporter",
     "coverage.coverageplugin.file_tracer": "https://coverage.readthedocs.io/en/latest/api_plugin.html#coverage.CoveragePlugin.file_tracer",
     "coverage.coverageplugin.find_executable_files": "https://coverage.readthedocs.io/en/latest/api_plugin.html#coverage.CoveragePlugin.find_executable_files",
+    "coverage.coverageplugin.is_enabled": "https://coverage.readthedocs.io/en/latest/api_plugin.html#coverage.CoveragePlugin.is_enabled",
     "coverage.coverageplugin.sys_info": "https://coverage.readthedocs.io/en/latest/api_plugin.html#coverage.CoveragePlugin.sys_info",
     "coverage.exceptions": "https://coverage.readthedocs.io/en/latest/api_exceptions.html",
     "coverage.exceptions.configerror": "https://coverage.readthedocs.io/en/latest/api_exceptions.html#coverage.exceptions.ConfigError",

@@ -1,10 +1,12 @@
-VERSION = "0.4.6"
+VERSION = "0.4.7"
 
 # fmt: off
 MAPPING = {
     "lxml_html_clean": "https://lxml-html-clean.readthedocs.io/en/latest/",
     "lxml_html_clean.clean": "https://lxml-html-clean.readthedocs.io/en/latest/lxml_html_clean.html",
     "lxml_html_clean.clean._break_text": "https://lxml-html-clean.readthedocs.io/en/latest/lxml_html_clean.html#lxml_html_clean.clean._break_text",
+    "lxml_html_clean.clean._comment_breaks_out_of_raw_text_ancestor": "https://lxml-html-clean.readthedocs.io/en/latest/lxml_html_clean.html#lxml_html_clean.clean._comment_breaks_out_of_raw_text_ancestor",
+    "lxml_html_clean.clean._find_end_tag_names": "https://lxml-html-clean.readthedocs.io/en/latest/lxml_html_clean.html#lxml_html_clean.clean._find_end_tag_names",
     "lxml_html_clean.clean._find_image_dataurls": "https://lxml-html-clean.readthedocs.io/en/latest/lxml_html_clean.html#lxml_html_clean.clean._find_image_dataurls",
     "lxml_html_clean.clean._get_authority_from_url": "https://lxml-html-clean.readthedocs.io/en/latest/lxml_html_clean.html#lxml_html_clean.clean._get_authority_from_url",
     "lxml_html_clean.clean._has_conditional_comment": "https://lxml-html-clean.readthedocs.io/en/latest/lxml_html_clean.html#lxml_html_clean.clean._has_conditional_comment",
@@ -13,8 +15,10 @@ MAPPING = {
     "lxml_html_clean.clean._is_unsafe_image_type": "https://lxml-html-clean.readthedocs.io/en/latest/lxml_html_clean.html#lxml_html_clean.clean._is_unsafe_image_type",
     "lxml_html_clean.clean._iter_css_comments": "https://lxml-html-clean.readthedocs.io/en/latest/lxml_html_clean.html#lxml_html_clean.clean._iter_css_comments",
     "lxml_html_clean.clean._link_text": "https://lxml-html-clean.readthedocs.io/en/latest/lxml_html_clean.html#lxml_html_clean.clean._link_text",
+    "lxml_html_clean.clean._local_name": "https://lxml-html-clean.readthedocs.io/en/latest/lxml_html_clean.html#lxml_html_clean.clean._local_name",
     "lxml_html_clean.clean._looks_like_tag_content": "https://lxml-html-clean.readthedocs.io/en/latest/lxml_html_clean.html#lxml_html_clean.clean._looks_like_tag_content",
     "lxml_html_clean.clean._possibly_malicious_schemes": "https://lxml-html-clean.readthedocs.io/en/latest/lxml_html_clean.html#lxml_html_clean.clean._possibly_malicious_schemes",
+    "lxml_html_clean.clean._remove_attrs_that_bypass_link_cleaning": "https://lxml-html-clean.readthedocs.io/en/latest/lxml_html_clean.html#lxml_html_clean.clean._remove_attrs_that_bypass_link_cleaning",
     "lxml_html_clean.clean._remove_css_comments": "https://lxml-html-clean.readthedocs.io/en/latest/lxml_html_clean.html#lxml_html_clean.clean._remove_css_comments",
     "lxml_html_clean.clean._replace_css_import": "https://lxml-html-clean.readthedocs.io/en/latest/lxml_html_clean.html#lxml_html_clean.clean._replace_css_import",
     "lxml_html_clean.clean._replace_css_javascript": "https://lxml-html-clean.readthedocs.io/en/latest/lxml_html_clean.html#lxml_html_clean.clean._replace_css_javascript",

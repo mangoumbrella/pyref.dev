@@ -1,4 +1,4 @@
-VERSION = "4.34.1"
+VERSION = "4.35.2"
 
 # fmt: off
 MAPPING = {
@@ -39,6 +39,7 @@ MAPPING = {
     "schemathesis.baseschema.compute_fuzz_operation_weights": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.BaseSchema.compute_fuzz_operation_weights",
     "schemathesis.baseschema.create_extra_data_source": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.BaseSchema.create_extra_data_source",
     "schemathesis.baseschema.declared_base_url": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.BaseSchema.declared_base_url",
+    "schemathesis.baseschema.default_call_outcome": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.BaseSchema.default_call_outcome",
     "schemathesis.baseschema.evaluate_auth": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.BaseSchema.evaluate_auth",
     "schemathesis.baseschema.evaluate_negative_data": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.BaseSchema.evaluate_negative_data",
     "schemathesis.baseschema.evaluate_positive_data": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.BaseSchema.evaluate_positive_data",
@@ -46,6 +47,7 @@ MAPPING = {
     "schemathesis.baseschema.exclude": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.BaseSchema.exclude",
     "schemathesis.baseschema.find_slow_parameter": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.BaseSchema.find_slow_parameter",
     "schemathesis.baseschema.find_unsatisfiable_parameter": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.BaseSchema.find_unsatisfiable_parameter",
+    "schemathesis.baseschema.get_filter_tags": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.BaseSchema.get_filter_tags",
     "schemathesis.baseschema.get_operation_layers": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.BaseSchema.get_operation_layers",
     "schemathesis.baseschema.get_transport": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.BaseSchema.get_transport",
     "schemathesis.baseschema.given": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.BaseSchema.given",
@@ -66,6 +68,7 @@ MAPPING = {
     "schemathesis.baseschema.record_runtime_observations": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.BaseSchema.record_runtime_observations",
     "schemathesis.baseschema.resolve_link_value": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.BaseSchema.resolve_link_value",
     "schemathesis.baseschema.resource_producers": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.BaseSchema.resource_producers",
+    "schemathesis.baseschema.response_status_code": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.BaseSchema.response_status_code",
     "schemathesis.baseschema.revalidate_case_metadata": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.BaseSchema.revalidate_case_metadata",
     "schemathesis.baseschema.server_error": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.BaseSchema.server_error",
     "schemathesis.baseschema.status_code_for": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.BaseSchema.status_code_for",
@@ -82,6 +85,7 @@ MAPPING = {
     "schemathesis.case.cookies": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.Case.cookies",
     "schemathesis.case.derive": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.Case.derive",
     "schemathesis.case.formatted_path": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.Case.formatted_path",
+    "schemathesis.case.generation_mode": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.Case.generation_mode",
     "schemathesis.case.get_container": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.Case.get_container",
     "schemathesis.case.headers": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.Case.headers",
     "schemathesis.case.id": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.Case.id",
@@ -100,6 +104,7 @@ MAPPING = {
     "schemathesis.checkcontext.auth_enforced_operations": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.CheckContext.auth_enforced_operations",
     "schemathesis.checkcontext.config": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.CheckContext.config",
     "schemathesis.checkcontext.phase": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.CheckContext.phase",
+    "schemathesis.checkcontext.send": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.CheckContext.send",
     "schemathesis.deserializationcontext": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.DeserializationContext",
     "schemathesis.deserializer": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.deserializer",
     "schemathesis.extension": "https://schemathesis.readthedocs.io/en/stable/reference/python/#schemathesis.extension",

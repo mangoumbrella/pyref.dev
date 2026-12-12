@@ -1,4 +1,4 @@
-VERSION = "7.3.7"
+VERSION = "7.5.1"
 
 # fmt: off
 MAPPING = {
@@ -254,6 +254,7 @@ MAPPING = {
     "icclim._generated._dcsc.txhwd": "https://icclim.readthedocs.io/en/stable/references/api/icclim/dcsc/index.html#icclim._generated._dcsc.txhwd",
     "icclim._generated._dcsc.txnd": "https://icclim.readthedocs.io/en/stable/references/api/icclim/dcsc/index.html#icclim._generated._dcsc.txnd",
     "icclim._generated._ecad": "https://icclim.readthedocs.io/en/stable/references/api/icclim/ecad/index.html#module-icclim._generated._ecad",
+    "icclim._generated._ecad.bedd": "https://icclim.readthedocs.io/en/stable/references/api/icclim/ecad/index.html#icclim._generated._ecad.bedd",
     "icclim._generated._ecad.cd": "https://icclim.readthedocs.io/en/stable/references/api/icclim/ecad/index.html#icclim._generated._ecad.cd",
     "icclim._generated._ecad.cdd": "https://icclim.readthedocs.io/en/stable/references/api/icclim/ecad/index.html#icclim._generated._ecad.cdd",
     "icclim._generated._ecad.cfd": "https://icclim.readthedocs.io/en/stable/references/api/icclim/ecad/index.html#icclim._generated._ecad.cfd",
@@ -275,6 +276,7 @@ MAPPING = {
     "icclim._generated._ecad.gd4": "https://icclim.readthedocs.io/en/stable/references/api/icclim/ecad/index.html#icclim._generated._ecad.gd4",
     "icclim._generated._ecad.gsl": "https://icclim.readthedocs.io/en/stable/references/api/icclim/ecad/index.html#icclim._generated._ecad.gsl",
     "icclim._generated._ecad.hd17": "https://icclim.readthedocs.io/en/stable/references/api/icclim/ecad/index.html#icclim._generated._ecad.hd17",
+    "icclim._generated._ecad.hi": "https://icclim.readthedocs.io/en/stable/references/api/icclim/ecad/index.html#icclim._generated._ecad.hi",
     "icclim._generated._ecad.id": "https://icclim.readthedocs.io/en/stable/references/api/icclim/ecad/index.html#icclim._generated._ecad.id",
     "icclim._generated._ecad.pp": "https://icclim.readthedocs.io/en/stable/references/api/icclim/ecad/index.html#icclim._generated._ecad.pp",
     "icclim._generated._ecad.prcptot": "https://icclim.readthedocs.io/en/stable/references/api/icclim/ecad/index.html#icclim._generated._ecad.prcptot",
@@ -319,6 +321,7 @@ MAPPING = {
     "icclim._generated._ecad.wsdi": "https://icclim.readthedocs.io/en/stable/references/api/icclim/ecad/index.html#icclim._generated._ecad.wsdi",
     "icclim._generated._ecad.ww": "https://icclim.readthedocs.io/en/stable/references/api/icclim/ecad/index.html#icclim._generated._ecad.ww",
     "icclim._generated._generic": "https://icclim.readthedocs.io/en/stable/references/api/icclim/generic/index.html#module-icclim._generated._generic",
+    "icclim._generated._generic.absolute_mean_of_difference": "https://icclim.readthedocs.io/en/stable/references/api/icclim/generic/index.html#icclim._generated._generic.absolute_mean_of_difference",
     "icclim._generated._generic.average": "https://icclim.readthedocs.io/en/stable/references/api/icclim/generic/index.html#icclim._generated._generic.average",
     "icclim._generated._generic.count_occurrences": "https://icclim.readthedocs.io/en/stable/references/api/icclim/generic/index.html#icclim._generated._generic.count_occurrences",
     "icclim._generated._generic.custom_index": "https://icclim.readthedocs.io/en/stable/references/api/icclim/generic/index.html#icclim._generated._generic.custom_index",

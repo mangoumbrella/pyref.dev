@@ -1,4 +1,4 @@
-VERSION = "26.6.1"
+VERSION = "26.11.1"
 
 # fmt: off
 MAPPING = {
@@ -20,6 +20,7 @@ MAPPING = {
     "txaio._common._batchedtimer._notify_bucket": "https://txaio.readthedocs.io/en/latest/autoapi/txaio/_common/index.html#txaio._common._BatchedTimer._notify_bucket",
     "txaio._common._batchedtimer._remove_call": "https://txaio.readthedocs.io/en/latest/autoapi/txaio/_common/index.html#txaio._common._BatchedTimer._remove_call",
     "txaio._common._batchedtimer.call_later": "https://txaio.readthedocs.io/en/latest/autoapi/txaio/_common/index.html#txaio._common._BatchedTimer.call_later",
+    "txaio._common._caller_namespace": "https://txaio.readthedocs.io/en/latest/autoapi/txaio/_common/index.html#txaio._common._caller_namespace",
     "txaio._iotype": "https://txaio.readthedocs.io/en/latest/autoapi/txaio/_iotype/index.html",
     "txaio._iotype.guess_stream_needs_encoding": "https://txaio.readthedocs.io/en/latest/autoapi/txaio/_iotype/index.html#txaio._iotype.guess_stream_needs_encoding",
     "txaio._unframework": "https://txaio.readthedocs.io/en/latest/autoapi/txaio/_unframework/index.html",
@@ -56,6 +57,7 @@ MAPPING = {
     "txaio._unframework.using_twisted": "https://txaio.readthedocs.io/en/latest/autoapi/txaio/_unframework/index.html#txaio._unframework.using_twisted",
     "txaio._unframework.with_config": "https://txaio.readthedocs.io/en/latest/autoapi/txaio/_unframework/index.html#txaio._unframework.with_config",
     "txaio._util": "https://txaio.readthedocs.io/en/latest/autoapi/txaio/_util/index.html",
+    "txaio._util.perf_counter_ns": "https://txaio.readthedocs.io/en/latest/autoapi/txaio/_util/index.html#txaio._util.perf_counter_ns",
     "txaio._util.time_ns": "https://txaio.readthedocs.io/en/latest/autoapi/txaio/_util/index.html#txaio._util.time_ns",
     "txaio.add_callbacks": "https://txaio.readthedocs.io/en/latest/programming-guide.html#txaio.add_callbacks",
     "txaio.aio": "https://txaio.readthedocs.io/en/latest/autoapi/txaio/aio/index.html",

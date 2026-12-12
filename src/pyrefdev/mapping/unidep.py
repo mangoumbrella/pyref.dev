@@ -1,4 +1,4 @@
-VERSION = "3.4.2"
+VERSION = "3.5.0"
 
 # fmt: off
 MAPPING = {
@@ -28,6 +28,7 @@ MAPPING = {
     "unidep.utils.defaultdict_to_dict": "https://unidep.readthedocs.io/en/stable/reference/unidep.utils.html#unidep.utils.defaultdict_to_dict",
     "unidep.utils.escape_unicode": "https://unidep.readthedocs.io/en/stable/reference/unidep.utils.html#unidep.utils.escape_unicode",
     "unidep.utils.extract_matching_platforms": "https://unidep.readthedocs.io/en/stable/reference/unidep.utils.html#unidep.utils.extract_matching_platforms",
+    "unidep.utils.format_pip_requirement": "https://unidep.readthedocs.io/en/stable/reference/unidep.utils.html#unidep.utils.format_pip_requirement",
     "unidep.utils.get_package_version": "https://unidep.readthedocs.io/en/stable/reference/unidep.utils.html#unidep.utils.get_package_version",
     "unidep.utils.identify_current_platform": "https://unidep.readthedocs.io/en/stable/reference/unidep.utils.html#unidep.utils.identify_current_platform",
     "unidep.utils.is_pip_installable": "https://unidep.readthedocs.io/en/stable/reference/unidep.utils.html#unidep.utils.is_pip_installable",
@@ -55,6 +56,7 @@ MAPPING = {
     "unidep.utils.resolve_platforms": "https://unidep.readthedocs.io/en/stable/reference/unidep.utils.html#unidep.utils.resolve_platforms",
     "unidep.utils.selector_from_comment": "https://unidep.readthedocs.io/en/stable/reference/unidep.utils.html#unidep.utils.selector_from_comment",
     "unidep.utils.split_path_and_extras": "https://unidep.readthedocs.io/en/stable/reference/unidep.utils.html#unidep.utils.split_path_and_extras",
+    "unidep.utils.split_pip_marker": "https://unidep.readthedocs.io/en/stable/reference/unidep.utils.html#unidep.utils.split_pip_marker",
     "unidep.utils.unidep_configured_in_toml": "https://unidep.readthedocs.io/en/stable/reference/unidep.utils.html#unidep.utils.unidep_configured_in_toml",
     "unidep.utils.unsupportedplatformerror": "https://unidep.readthedocs.io/en/stable/reference/unidep.utils.html#unidep.utils.UnsupportedPlatformError",
     "unidep.utils.warn": "https://unidep.readthedocs.io/en/stable/reference/unidep.utils.html#unidep.utils.warn",

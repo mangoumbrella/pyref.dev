@@ -1,4 +1,4 @@
-VERSION = "0.19"
+VERSION = "0.19.1"
 
 # fmt: off
 MAPPING = {
@@ -612,9 +612,11 @@ MAPPING = {
     "energyquantified.metadata.placetype.by_tag": "https://energyquantified-python.readthedocs.io/en/stable/reference/reference.html#energyquantified.metadata.PlaceType.by_tag",
     "energyquantified.metadata.placetype.city": "https://energyquantified-python.readthedocs.io/en/stable/reference/reference.html#energyquantified.metadata.PlaceType.CITY",
     "energyquantified.metadata.placetype.consumer": "https://energyquantified-python.readthedocs.io/en/stable/reference/reference.html#energyquantified.metadata.PlaceType.CONSUMER",
+    "energyquantified.metadata.placetype.energy_storage": "https://energyquantified-python.readthedocs.io/en/stable/reference/reference.html#energyquantified.metadata.PlaceType.ENERGY_STORAGE",
     "energyquantified.metadata.placetype.gas_interconnector": "https://energyquantified-python.readthedocs.io/en/stable/reference/reference.html#energyquantified.metadata.PlaceType.GAS_INTERCONNECTOR",
     "energyquantified.metadata.placetype.gas_lng_terminal": "https://energyquantified-python.readthedocs.io/en/stable/reference/reference.html#energyquantified.metadata.PlaceType.GAS_LNG_TERMINAL",
     "energyquantified.metadata.placetype.gas_storage": "https://energyquantified-python.readthedocs.io/en/stable/reference/reference.html#energyquantified.metadata.PlaceType.GAS_STORAGE",
+    "energyquantified.metadata.placetype.interconnector": "https://energyquantified-python.readthedocs.io/en/stable/reference/reference.html#energyquantified.metadata.PlaceType.INTERCONNECTOR",
     "energyquantified.metadata.placetype.is_valid_tag": "https://energyquantified-python.readthedocs.io/en/stable/reference/reference.html#energyquantified.metadata.PlaceType.is_valid_tag",
     "energyquantified.metadata.placetype.other": "https://energyquantified-python.readthedocs.io/en/stable/reference/reference.html#energyquantified.metadata.PlaceType.OTHER",
     "energyquantified.metadata.placetype.producer": "https://energyquantified-python.readthedocs.io/en/stable/reference/reference.html#energyquantified.metadata.PlaceType.PRODUCER",

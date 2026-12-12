@@ -1,4 +1,4 @@
-VERSION = "4.2.2"
+VERSION = "5.0.0"
 
 # fmt: off
 MAPPING = {
@@ -12,6 +12,7 @@ MAPPING = {
     "python_utils.containers.casteddictbase": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.containers.CastedDictBase",
     "python_utils.containers.casteddictbase._key_cast": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.containers.CastedDictBase._key_cast",
     "python_utils.containers.casteddictbase._value_cast": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.containers.CastedDictBase._value_cast",
+    "python_utils.containers.casteddictbase.copy": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.containers.CastedDictBase.copy",
     "python_utils.containers.casteddictbase.setdefault": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.containers.CastedDictBase.setdefault",
     "python_utils.containers.casteddictbase.update": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.containers.CastedDictBase.update",
     "python_utils.containers.dt": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.containers.DT",
@@ -21,6 +22,8 @@ MAPPING = {
     "python_utils.containers.lazycasteddict": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.containers.LazyCastedDict",
     "python_utils.containers.lazycasteddict.get": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.containers.LazyCastedDict.get",
     "python_utils.containers.lazycasteddict.items": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.containers.LazyCastedDict.items",
+    "python_utils.containers.lazycasteddict.pop": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.containers.LazyCastedDict.pop",
+    "python_utils.containers.lazycasteddict.popitem": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.containers.LazyCastedDict.popitem",
     "python_utils.containers.lazycasteddict.values": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.containers.LazyCastedDict.values",
     "python_utils.containers.onduplicate": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.containers.OnDuplicate",
     "python_utils.containers.sliceabledeque": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.containers.SliceableDeque",
@@ -34,6 +37,8 @@ MAPPING = {
     "python_utils.containers.uniquelist.on_duplicate": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.containers.UniqueList.on_duplicate",
     "python_utils.containers.uniquelist.pop": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.containers.UniqueList.pop",
     "python_utils.containers.uniquelist.remove": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.containers.UniqueList.remove",
+    "python_utils.containers.uniquelist.reverse": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.containers.UniqueList.reverse",
+    "python_utils.containers.uniquelist.sort": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.containers.UniqueList.sort",
     "python_utils.containers.vt": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.containers.VT",
     "python_utils.containers.vt_cast": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.containers.VT_cast",
     "python_utils.converters": "https://python-utils.readthedocs.io/en/latest/python_utils.html#module-python_utils.converters",
@@ -64,10 +69,16 @@ MAPPING = {
     "python_utils.import_.import_global": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.import_.import_global",
     "python_utils.logger": "https://python-utils.readthedocs.io/en/latest/python_utils.html#module-python_utils.logger",
     "python_utils.logger.logged": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.logger.Logged",
-    "python_utils.logger.logged.logger": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.logger.Logged.logger",
     "python_utils.loguru": "https://python-utils.readthedocs.io/en/latest/python_utils.html#module-python_utils.loguru",
     "python_utils.loguru.logurud": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.loguru.Logurud",
+    "python_utils.loguru.logurud.critical": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.loguru.Logurud.critical",
+    "python_utils.loguru.logurud.debug": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.loguru.Logurud.debug",
+    "python_utils.loguru.logurud.error": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.loguru.Logurud.error",
+    "python_utils.loguru.logurud.exception": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.loguru.Logurud.exception",
+    "python_utils.loguru.logurud.info": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.loguru.Logurud.info",
+    "python_utils.loguru.logurud.log": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.loguru.Logurud.log",
     "python_utils.loguru.logurud.logger": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.loguru.Logurud.logger",
+    "python_utils.loguru.logurud.warning": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.loguru.Logurud.warning",
     "python_utils.terminal": "https://python-utils.readthedocs.io/en/latest/python_utils.html#module-python_utils.terminal",
     "python_utils.terminal.dimensions": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.terminal.Dimensions",
     "python_utils.terminal.get_terminal_size": "https://python-utils.readthedocs.io/en/latest/python_utils.html#python_utils.terminal.get_terminal_size",

@@ -1,4 +1,4 @@
-VERSION = "6.2.0"
+VERSION = "6.3.0"
 
 # fmt: off
 MAPPING = {
@@ -40,6 +40,7 @@ MAPPING = {
     "desktop_notifier.common.notification": "https://desktop-notifier.readthedocs.io/en/stable/autoapi/desktop_notifier/common/index.html#desktop_notifier.common.Notification",
     "desktop_notifier.common.notification.attachment": "https://desktop-notifier.readthedocs.io/en/stable/autoapi/desktop_notifier/common/index.html#desktop_notifier.common.Notification.attachment",
     "desktop_notifier.common.notification.buttons": "https://desktop-notifier.readthedocs.io/en/stable/autoapi/desktop_notifier/common/index.html#desktop_notifier.common.Notification.buttons",
+    "desktop_notifier.common.notification.buttons_dict": "https://desktop-notifier.readthedocs.io/en/stable/autoapi/desktop_notifier/common/index.html#desktop_notifier.common.Notification.buttons_dict",
     "desktop_notifier.common.notification.icon": "https://desktop-notifier.readthedocs.io/en/stable/autoapi/desktop_notifier/common/index.html#desktop_notifier.common.Notification.icon",
     "desktop_notifier.common.notification.identifier": "https://desktop-notifier.readthedocs.io/en/stable/autoapi/desktop_notifier/common/index.html#desktop_notifier.common.Notification.identifier",
     "desktop_notifier.common.notification.message": "https://desktop-notifier.readthedocs.io/en/stable/autoapi/desktop_notifier/common/index.html#desktop_notifier.common.Notification.message",
@@ -91,6 +92,11 @@ MAPPING = {
     "desktop_notifier.sync.desktopnotifiersync.get_capabilities": "https://desktop-notifier.readthedocs.io/en/stable/autoapi/desktop_notifier/sync/index.html#desktop_notifier.sync.DesktopNotifierSync.get_capabilities",
     "desktop_notifier.sync.desktopnotifiersync.get_current_notifications": "https://desktop-notifier.readthedocs.io/en/stable/autoapi/desktop_notifier/sync/index.html#desktop_notifier.sync.DesktopNotifierSync.get_current_notifications",
     "desktop_notifier.sync.desktopnotifiersync.has_authorisation": "https://desktop-notifier.readthedocs.io/en/stable/autoapi/desktop_notifier/sync/index.html#desktop_notifier.sync.DesktopNotifierSync.has_authorisation",
+    "desktop_notifier.sync.desktopnotifiersync.on_button_pressed": "https://desktop-notifier.readthedocs.io/en/stable/autoapi/desktop_notifier/sync/index.html#desktop_notifier.sync.DesktopNotifierSync.on_button_pressed",
+    "desktop_notifier.sync.desktopnotifiersync.on_clicked": "https://desktop-notifier.readthedocs.io/en/stable/autoapi/desktop_notifier/sync/index.html#desktop_notifier.sync.DesktopNotifierSync.on_clicked",
+    "desktop_notifier.sync.desktopnotifiersync.on_dismissed": "https://desktop-notifier.readthedocs.io/en/stable/autoapi/desktop_notifier/sync/index.html#desktop_notifier.sync.DesktopNotifierSync.on_dismissed",
+    "desktop_notifier.sync.desktopnotifiersync.on_dispatched": "https://desktop-notifier.readthedocs.io/en/stable/autoapi/desktop_notifier/sync/index.html#desktop_notifier.sync.DesktopNotifierSync.on_dispatched",
+    "desktop_notifier.sync.desktopnotifiersync.on_replied": "https://desktop-notifier.readthedocs.io/en/stable/autoapi/desktop_notifier/sync/index.html#desktop_notifier.sync.DesktopNotifierSync.on_replied",
     "desktop_notifier.sync.desktopnotifiersync.request_authorisation": "https://desktop-notifier.readthedocs.io/en/stable/autoapi/desktop_notifier/sync/index.html#desktop_notifier.sync.DesktopNotifierSync.request_authorisation",
     "desktop_notifier.sync.desktopnotifiersync.send": "https://desktop-notifier.readthedocs.io/en/stable/autoapi/desktop_notifier/sync/index.html#desktop_notifier.sync.DesktopNotifierSync.send",
     "desktop_notifier.sync.desktopnotifiersync.send_notification": "https://desktop-notifier.readthedocs.io/en/stable/autoapi/desktop_notifier/sync/index.html#desktop_notifier.sync.DesktopNotifierSync.send_notification",

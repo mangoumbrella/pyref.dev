@@ -1,4 +1,4 @@
-VERSION = "9.3.0"
+VERSION = "9.4.0"
 
 # fmt: off
 MAPPING = {
@@ -199,6 +199,7 @@ MAPPING = {
     "sphinx_needs.need_item.needlink.to_link_string": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.need_item.NeedLink.to_link_string",
     "sphinx_needs.need_item.needmodification": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.need_item.NeedModification",
     "sphinx_needs.need_item.needpartdata": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.need_item.NeedPartData",
+    "sphinx_needs.need_item.needpartdata.origin": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.need_item.NeedPartData.origin",
     "sphinx_needs.need_item.needpartitem": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.need_item.NeedPartItem",
     "sphinx_needs.need_item.needpartitem.copy": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.need_item.NeedPartItem.copy",
     "sphinx_needs.need_item.needpartitem.copy_for_needtable": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.need_item.NeedPartItem.copy_for_needtable",
@@ -280,13 +281,16 @@ MAPPING = {
     "sphinx_needs.needs_schema.fieldsschema.iter_link_field_names": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.FieldsSchema.iter_link_field_names",
     "sphinx_needs.needs_schema.fieldsschema.iter_link_fields": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.FieldsSchema.iter_link_fields",
     "sphinx_needs.needs_schema.fieldsschema.need_types": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.FieldsSchema.need_types",
+    "sphinx_needs.needs_schema.fieldsschema.points_to": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.FieldsSchema.points_to",
     "sphinx_needs.needs_schema.fieldsschema.replace_field": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.FieldsSchema.replace_field",
     "sphinx_needs.needs_schema.fieldsschema.set_id_patterns": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.FieldsSchema.set_id_patterns",
     "sphinx_needs.needs_schema.fieldsschema.set_need_types": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.FieldsSchema.set_need_types",
     "sphinx_needs.needs_schema.fieldsschema.type_declarations": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.FieldsSchema.type_declarations",
     "sphinx_needs.needs_schema.linkdisplayconfig": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.LinkDisplayConfig",
+    "sphinx_needs.needs_schema.linkdisplayconfig.arrow": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.LinkDisplayConfig.arrow",
     "sphinx_needs.needs_schema.linkdisplayconfig.color": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.LinkDisplayConfig.color",
     "sphinx_needs.needs_schema.linkdisplayconfig.incoming": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.LinkDisplayConfig.incoming",
+    "sphinx_needs.needs_schema.linkdisplayconfig.line": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.LinkDisplayConfig.line",
     "sphinx_needs.needs_schema.linkdisplayconfig.outgoing": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.LinkDisplayConfig.outgoing",
     "sphinx_needs.needs_schema.linkdisplayconfig.style": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.LinkDisplayConfig.style",
     "sphinx_needs.needs_schema.linkdisplayconfig.style_end": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.LinkDisplayConfig.style_end",
@@ -308,6 +312,7 @@ MAPPING = {
     "sphinx_needs.needs_schema.linkschema.kind": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.LinkSchema.kind",
     "sphinx_needs.needs_schema.linkschema.off_type_value": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.LinkSchema.off_type_value",
     "sphinx_needs.needs_schema.linkschema.path_on": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.LinkSchema.path_on",
+    "sphinx_needs.needs_schema.linkschema.points_to": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.LinkSchema.points_to",
     "sphinx_needs.needs_schema.linkschema.predicate_defaults": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.LinkSchema.predicate_defaults",
     "sphinx_needs.needs_schema.linkschema.rule_for": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.LinkSchema.rule_for",
     "sphinx_needs.needs_schema.linkschema.severity": "https://sphinx-needs.readthedocs.io/en/stable/api.html#sphinx_needs.needs_schema.LinkSchema.severity",

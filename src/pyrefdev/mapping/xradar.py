@@ -1,4 +1,4 @@
-VERSION = "0.13.0"
+VERSION = "0.14.0"
 
 # fmt: off
 MAPPING = {
@@ -445,6 +445,7 @@ MAPPING = {
     "xradar.model.get_sweep_dataarray": "https://docs.openradarscience.org/projects/xradar/en/stable/model.html#xradar.model.get_sweep_dataarray",
     "xradar.model.get_time_attrs": "https://docs.openradarscience.org/projects/xradar/en/stable/model.html#xradar.model.get_time_attrs",
     "xradar.model.get_time_dataarray": "https://docs.openradarscience.org/projects/xradar/en/stable/model.html#xradar.model.get_time_dataarray",
+    "xradar.model.get_unambiguous_range_attrs": "https://docs.openradarscience.org/projects/xradar/en/stable/model.html#xradar.model.get_unambiguous_range_attrs",
     "xradar.model.moment_attrs": "https://docs.openradarscience.org/projects/xradar/en/stable/model.html#xradar.model.moment_attrs",
     "xradar.model.non_standard_sweep_dataset_vars": "https://docs.openradarscience.org/projects/xradar/en/stable/model.html#xradar.model.non_standard_sweep_dataset_vars",
     "xradar.model.optional_root_attrs": "https://docs.openradarscience.org/projects/xradar/en/stable/model.html#xradar.model.optional_root_attrs",
@@ -456,6 +457,7 @@ MAPPING = {
     "xradar.model.sweep_coordinate_vars": "https://docs.openradarscience.org/projects/xradar/en/stable/model.html#xradar.model.sweep_coordinate_vars",
     "xradar.model.sweep_dataset_vars": "https://docs.openradarscience.org/projects/xradar/en/stable/model.html#xradar.model.sweep_dataset_vars",
     "xradar.model.sweep_vars_mapping": "https://docs.openradarscience.org/projects/xradar/en/stable/model.html#xradar.model.sweep_vars_mapping",
+    "xradar.model.validate_global_attrs": "https://docs.openradarscience.org/projects/xradar/en/stable/model.html#xradar.model.validate_global_attrs",
     "xradar.transform": "https://docs.openradarscience.org/projects/xradar/en/stable/transform.html#module-xradar.transform",
     "xradar.transform.cfradial": "https://docs.openradarscience.org/projects/xradar/en/stable/transform.html#module-xradar.transform.cfradial",
     "xradar.transform.cfradial.to_cfradial1": "https://docs.openradarscience.org/projects/xradar/en/stable/transform.html#xradar.transform.cfradial.to_cfradial1",
@@ -480,6 +482,7 @@ MAPPING = {
     "xradar.util.reindex_angle": "https://docs.openradarscience.org/projects/xradar/en/stable/util.html#xradar.util.reindex_angle",
     "xradar.util.reindex_range": "https://docs.openradarscience.org/projects/xradar/en/stable/util.html#xradar.util.reindex_range",
     "xradar.util.remove_duplicate_rays": "https://docs.openradarscience.org/projects/xradar/en/stable/util.html#xradar.util.remove_duplicate_rays",
+    "xradar.util.resample_coord": "https://docs.openradarscience.org/projects/xradar/en/stable/util.html#xradar.util.resample_coord",
     "xradar.util.rolling_dim": "https://docs.openradarscience.org/projects/xradar/en/stable/util.html#xradar.util.rolling_dim",
     "xradar.util.select_sweep_dataset_vars": "https://docs.openradarscience.org/projects/xradar/en/stable/util.html#xradar.util.select_sweep_dataset_vars",
 }

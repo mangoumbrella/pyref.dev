@@ -1,4 +1,4 @@
-VERSION = "3.0"
+VERSION = "4.0.2"
 
 # fmt: off
 MAPPING = {
@@ -47,6 +47,7 @@ MAPPING = {
     "postmarker.models.domains.domainsmanager.verifyreturnpath": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.domains.DomainsManager.verifyreturnpath",
     "postmarker.models.domains.domainsmanager.verifyspf": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.domains.DomainsManager.verifyspf",
     "postmarker.models.emails": "https://postmarker.readthedocs.io/en/latest/reference/",
+    "postmarker.models.emails.batchsendresponse": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.emails.BatchSendResponse",
     "postmarker.models.emails.email": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.emails.Email",
     "postmarker.models.emails.email.attach": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.emails.Email.attach",
     "postmarker.models.emails.email.attach_binary": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.emails.Email.attach_binary",
@@ -64,6 +65,7 @@ MAPPING = {
     "postmarker.models.emails.emailtemplate.attach": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.emails.EmailTemplate.attach",
     "postmarker.models.emails.emailtemplate.attach_binary": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.emails.EmailTemplate.attach_binary",
     "postmarker.models.emails.emailtemplate.send": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.emails.EmailTemplate.send",
+    "postmarker.models.emails.sendresponse": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.emails.SendResponse",
     "postmarker.models.message_streams": "https://postmarker.readthedocs.io/en/latest/reference/",
     "postmarker.models.message_streams.messagestream": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.message_streams.MessageStream",
     "postmarker.models.message_streams.messagestream.archive": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.message_streams.MessageStream.archive",
@@ -137,6 +139,8 @@ MAPPING = {
     "postmarker.models.servers.accountserver.delete": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.servers.AccountServer.delete",
     "postmarker.models.servers.accountserver.edit": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.servers.AccountServer.edit",
     "postmarker.models.servers.accountserver.get": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.servers.AccountServer.get",
+    "postmarker.models.servers.newserversettings": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.servers.NewServerSettings",
+    "postmarker.models.servers.serversettings": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.servers.ServerSettings",
     "postmarker.models.servers.serversmanager": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.servers.ServersManager",
     "postmarker.models.servers.serversmanager.all": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.servers.ServersManager.all",
     "postmarker.models.servers.serversmanager.create": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.servers.ServersManager.create",
@@ -171,6 +175,7 @@ MAPPING = {
     "postmarker.models.suppressions": "https://postmarker.readthedocs.io/en/latest/reference/",
     "postmarker.models.suppressions.subscriptionchange": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.suppressions.SubscriptionChange",
     "postmarker.models.suppressions.subscriptionchange.message": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.suppressions.SubscriptionChange.message",
+    "postmarker.models.suppressions.suppressionresult": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.suppressions.SuppressionResult",
     "postmarker.models.suppressions.suppressionsmanager": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.suppressions.SuppressionsManager",
     "postmarker.models.suppressions.suppressionsmanager.all": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.suppressions.SuppressionsManager.all",
     "postmarker.models.suppressions.suppressionsmanager.create": "https://postmarker.readthedocs.io/en/latest/reference/#postmarker.models.suppressions.SuppressionsManager.create",

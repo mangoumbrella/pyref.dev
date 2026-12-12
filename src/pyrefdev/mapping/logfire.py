@@ -1,4 +1,4 @@
-VERSION = "5.6.0"
+VERSION = "6.2.0"
 
 # fmt: off
 MAPPING = {
@@ -18,8 +18,6 @@ MAPPING = {
     "logfire._internal.baggage": "https://pydantic.dev/docs/logfire/api/logfire/",
     "logfire._internal.baggage.get_baggage": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.get_baggage",
     "logfire._internal.baggage.set_baggage": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.set_baggage",
-    "logfire._internal.cli": "https://pydantic.dev/docs/logfire/api/logfire/",
-    "logfire._internal.cli.logfire_info": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.logfire_info",
     "logfire._internal.config": "https://pydantic.dev/docs/logfire/api/logfire/",
     "logfire._internal.config.advancedoptions": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.AdvancedOptions",
     "logfire._internal.config.advancedoptions.base_url": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.AdvancedOptions.base_url",
@@ -79,6 +77,8 @@ MAPPING = {
     "logfire._internal.exporters.test.testexporter.export": "https://pydantic.dev/docs/logfire/api/testing/#logfire.testing.TestExporter.export",
     "logfire._internal.exporters.test.testexporter.exported_spans_as_dict": "https://pydantic.dev/docs/logfire/api/testing/#logfire.testing.TestExporter.exported_spans_as_dict",
     "logfire._internal.exporters.test.testlogexporter": "https://pydantic.dev/docs/logfire/api/testing/#logfire.testing.TestLogExporter",
+    "logfire._internal.logfire_info": "https://pydantic.dev/docs/logfire/api/logfire/",
+    "logfire._internal.logfire_info.logfire_info": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.logfire_info",
     "logfire._internal.main.logfire": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire",
     "logfire._internal.main.logfire.agent_sandboxes": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.agent_sandboxes",
     "logfire._internal.main.logfire.debug": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.debug",
@@ -95,8 +95,10 @@ MAPPING = {
     "logfire._internal.main.logfire.instrument_aiohttp_server": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_aiohttp_server",
     "logfire._internal.main.logfire.instrument_anthropic": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_anthropic",
     "logfire._internal.main.logfire.instrument_asgi": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_asgi",
+    "logfire._internal.main.logfire.instrument_asyncio": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_asyncio",
     "logfire._internal.main.logfire.instrument_asyncpg": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_asyncpg",
     "logfire._internal.main.logfire.instrument_aws_lambda": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_aws_lambda",
+    "logfire._internal.main.logfire.instrument_botocore": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_botocore",
     "logfire._internal.main.logfire.instrument_celery": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_celery",
     "logfire._internal.main.logfire.instrument_claude_agent_sdk": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_claude_agent_sdk",
     "logfire._internal.main.logfire.instrument_django": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_django",
@@ -125,6 +127,7 @@ MAPPING = {
     "logfire._internal.main.logfire.instrument_starlette": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_starlette",
     "logfire._internal.main.logfire.instrument_surrealdb": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_surrealdb",
     "logfire._internal.main.logfire.instrument_system_metrics": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_system_metrics",
+    "logfire._internal.main.logfire.instrument_urllib3": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_urllib3",
     "logfire._internal.main.logfire.instrument_wsgi": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_wsgi",
     "logfire._internal.main.logfire.log": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.log",
     "logfire._internal.main.logfire.log_slow_async_callbacks": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.log_slow_async_callbacks",
@@ -266,8 +269,10 @@ MAPPING = {
     "logfire.logfire.instrument_aiohttp_server": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_aiohttp_server",
     "logfire.logfire.instrument_anthropic": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_anthropic",
     "logfire.logfire.instrument_asgi": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_asgi",
+    "logfire.logfire.instrument_asyncio": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_asyncio",
     "logfire.logfire.instrument_asyncpg": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_asyncpg",
     "logfire.logfire.instrument_aws_lambda": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_aws_lambda",
+    "logfire.logfire.instrument_botocore": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_botocore",
     "logfire.logfire.instrument_celery": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_celery",
     "logfire.logfire.instrument_claude_agent_sdk": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_claude_agent_sdk",
     "logfire.logfire.instrument_django": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_django",
@@ -296,6 +301,7 @@ MAPPING = {
     "logfire.logfire.instrument_starlette": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_starlette",
     "logfire.logfire.instrument_surrealdb": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_surrealdb",
     "logfire.logfire.instrument_system_metrics": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_system_metrics",
+    "logfire.logfire.instrument_urllib3": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_urllib3",
     "logfire.logfire.instrument_wsgi": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_wsgi",
     "logfire.logfire.log": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.log",
     "logfire.logfire.log_slow_async_callbacks": "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.log_slow_async_callbacks",

@@ -1,4 +1,4 @@
-VERSION = "2.29.0"
+VERSION = "2.30.0"
 
 # fmt: off
 MAPPING = {
@@ -736,6 +736,7 @@ MAPPING = {
     "narwhals.expr.all": "https://narwhals-dev.github.io/narwhals/api-reference/expr/#narwhals.Expr.all",
     "narwhals.expr.any": "https://narwhals-dev.github.io/narwhals/api-reference/expr/#narwhals.Expr.any",
     "narwhals.expr.any_value": "https://narwhals-dev.github.io/narwhals/api-reference/expr/#narwhals.Expr.any_value",
+    "narwhals.expr.bin_intervals": "https://narwhals-dev.github.io/narwhals/api-reference/expr/#narwhals.Expr.bin_intervals",
     "narwhals.expr.cast": "https://narwhals-dev.github.io/narwhals/api-reference/expr/#narwhals.Expr.cast",
     "narwhals.expr.ceil": "https://narwhals-dev.github.io/narwhals/api-reference/expr/#narwhals.Expr.ceil",
     "narwhals.expr.clip": "https://narwhals-dev.github.io/narwhals/api-reference/expr/#narwhals.Expr.clip",
@@ -759,6 +760,7 @@ MAPPING = {
     "narwhals.expr.expr.all": "https://narwhals-dev.github.io/narwhals/api-reference/expr/#narwhals.Expr.all",
     "narwhals.expr.expr.any": "https://narwhals-dev.github.io/narwhals/api-reference/expr/#narwhals.Expr.any",
     "narwhals.expr.expr.any_value": "https://narwhals-dev.github.io/narwhals/api-reference/expr/#narwhals.Expr.any_value",
+    "narwhals.expr.expr.bin_intervals": "https://narwhals-dev.github.io/narwhals/api-reference/expr/#narwhals.Expr.bin_intervals",
     "narwhals.expr.expr.cast": "https://narwhals-dev.github.io/narwhals/api-reference/expr/#narwhals.Expr.cast",
     "narwhals.expr.expr.ceil": "https://narwhals-dev.github.io/narwhals/api-reference/expr/#narwhals.Expr.ceil",
     "narwhals.expr.expr.clip": "https://narwhals-dev.github.io/narwhals/api-reference/expr/#narwhals.Expr.clip",
@@ -1191,6 +1193,7 @@ MAPPING = {
     "narwhals.series.series.arg_max": "https://narwhals-dev.github.io/narwhals/api-reference/series/#narwhals.series.Series.arg_max",
     "narwhals.series.series.arg_min": "https://narwhals-dev.github.io/narwhals/api-reference/series/#narwhals.series.Series.arg_min",
     "narwhals.series.series.arg_true": "https://narwhals-dev.github.io/narwhals/api-reference/series/#narwhals.series.Series.arg_true",
+    "narwhals.series.series.bin_intervals": "https://narwhals-dev.github.io/narwhals/api-reference/series/#narwhals.series.Series.bin_intervals",
     "narwhals.series.series.cast": "https://narwhals-dev.github.io/narwhals/api-reference/series/#narwhals.series.Series.cast",
     "narwhals.series.series.ceil": "https://narwhals-dev.github.io/narwhals/api-reference/series/#narwhals.series.Series.ceil",
     "narwhals.series.series.clip": "https://narwhals-dev.github.io/narwhals/api-reference/series/#narwhals.series.Series.clip",
@@ -1560,6 +1563,8 @@ MAPPING = {
     "narwhals.stable.v1.time": "https://narwhals-dev.github.io/narwhals/api-reference/dtypes/#narwhals.dtypes.Time",
     "narwhals.stable.v1.to_py_scalar": "https://narwhals-dev.github.io/narwhals/api-reference/narwhals/#narwhals.to_py_scalar",
     "narwhals.stable.v1.typing": "https://narwhals-dev.github.io/narwhals/api-reference/typing/",
+    "narwhals.stable.v1.typing.eagerallowed": "https://narwhals-dev.github.io/narwhals/api-reference/typing/#narwhals.typing.EagerAllowed",
+    "narwhals.stable.v1.typing.intobackend": "https://narwhals-dev.github.io/narwhals/api-reference/typing/#narwhals.typing.IntoBackend",
     "narwhals.stable.v1.typing.intoseries": "https://narwhals-dev.github.io/narwhals/api-reference/typing/#narwhals.typing.IntoSeries",
     "narwhals.stable.v1.uint128": "https://narwhals-dev.github.io/narwhals/api-reference/dtypes/#narwhals.dtypes.UInt128",
     "narwhals.stable.v1.uint16": "https://narwhals-dev.github.io/narwhals/api-reference/dtypes/#narwhals.dtypes.UInt16",
@@ -1695,6 +1700,8 @@ MAPPING = {
     "narwhals.stable.v2.time": "https://narwhals-dev.github.io/narwhals/api-reference/dtypes/#narwhals.dtypes.Time",
     "narwhals.stable.v2.to_py_scalar": "https://narwhals-dev.github.io/narwhals/api-reference/narwhals/#narwhals.to_py_scalar",
     "narwhals.stable.v2.typing": "https://narwhals-dev.github.io/narwhals/api-reference/typing/",
+    "narwhals.stable.v2.typing.eagerallowed": "https://narwhals-dev.github.io/narwhals/api-reference/typing/#narwhals.typing.EagerAllowed",
+    "narwhals.stable.v2.typing.intobackend": "https://narwhals-dev.github.io/narwhals/api-reference/typing/#narwhals.typing.IntoBackend",
     "narwhals.stable.v2.typing.intodataframe": "https://narwhals-dev.github.io/narwhals/api-reference/typing/#narwhals.typing.IntoDataFrame",
     "narwhals.stable.v2.typing.intodataframet": "https://narwhals-dev.github.io/narwhals/api-reference/typing/#narwhals.typing.IntoDataFrameT",
     "narwhals.stable.v2.typing.intoframe": "https://narwhals-dev.github.io/narwhals/api-reference/typing/#narwhals.typing.IntoFrame",

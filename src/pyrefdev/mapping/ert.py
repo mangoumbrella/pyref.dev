@@ -1,4 +1,4 @@
-VERSION = "27.0.5"
+VERSION = "28.0.3"
 
 # fmt: off
 MAPPING = {
@@ -19,6 +19,8 @@ MAPPING = {
     "ert.ertscript.validate": "https://ert.readthedocs.io/en/latest/getting_started/howto/plugin_system.html#ert.ErtScript.validate",
     "ert.plugins": "https://ert.readthedocs.io/en/latest/getting_started/howto/plugin_system.html",
     "ert.plugins.hook_specifications": "https://ert.readthedocs.io/en/latest/getting_started/howto/plugin_system.html",
+    "ert.plugins.hook_specifications.event_listener": "https://ert.readthedocs.io/en/latest/getting_started/howto/plugin_system.html",
+    "ert.plugins.hook_specifications.event_listener.on_status_event": "https://ert.readthedocs.io/en/latest/getting_started/howto/plugin_system.html#ert.plugins.hook_specifications.event_listener.on_status_event",
     "ert.plugins.hook_specifications.jobs": "https://ert.readthedocs.io/en/latest/getting_started/howto/plugin_system.html",
     "ert.plugins.hook_specifications.jobs.ertscript_workflow": "https://ert.readthedocs.io/en/latest/getting_started/howto/plugin_system.html#ert.plugins.hook_specifications.jobs.ertscript_workflow",
     "ert.plugins.hook_specifications.logging": "https://ert.readthedocs.io/en/latest/getting_started/howto/plugin_system.html",
