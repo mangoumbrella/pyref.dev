@@ -1,4 +1,4 @@
-VERSION = "0.8.3"
+VERSION = "0.8.4"
 
 # fmt: off
 MAPPING = {
@@ -1533,6 +1533,7 @@ MAPPING = {
     "cotengra.reusable.reusableoptimizer._deconstruct_tree": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/reusable/index.html#cotengra.reusable.ReusableOptimizer._deconstruct_tree",
     "cotengra.reusable.reusableoptimizer._get_path_relevant_opts": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/reusable/index.html#cotengra.reusable.ReusableOptimizer._get_path_relevant_opts",
     "cotengra.reusable.reusableoptimizer._get_suboptimizer": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/reusable/index.html#cotengra.reusable.ReusableOptimizer._get_suboptimizer",
+    "cotengra.reusable.reusableoptimizer._hash": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/reusable/index.html#cotengra.reusable.ReusableOptimizer._hash",
     "cotengra.reusable.reusableoptimizer._hash_method": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/reusable/index.html#cotengra.reusable.ReusableOptimizer._hash_method",
     "cotengra.reusable.reusableoptimizer._maybe_run_optimizer": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/reusable/index.html#cotengra.reusable.ReusableOptimizer._maybe_run_optimizer",
     "cotengra.reusable.reusableoptimizer._reconstruct_tree": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/reusable/index.html#cotengra.reusable.ReusableOptimizer._reconstruct_tree",
@@ -1864,14 +1865,14 @@ MAPPING = {
     "cotengra.utils.diskdict.__setitem__": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/utils/index.html#cotengra.utils.DiskDict.__setitem__",
     "cotengra.utils.diskdict.__slots__": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/utils/index.html#cotengra.utils.DiskDict.__slots__",
     "cotengra.utils.diskdict._directory": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/utils/index.html#cotengra.utils.DiskDict._directory",
+    "cotengra.utils.diskdict._fname": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/utils/index.html#cotengra.utils.DiskDict._fname",
     "cotengra.utils.diskdict._mem_cache": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/utils/index.html#cotengra.utils.DiskDict._mem_cache",
+    "cotengra.utils.diskdict._read": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/utils/index.html#cotengra.utils.DiskDict._read",
     "cotengra.utils.diskdict.cleanup": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/utils/index.html#cotengra.utils.DiskDict.cleanup",
     "cotengra.utils.diskdict.clear": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/utils/index.html#cotengra.utils.DiskDict.clear",
     "cotengra.utils.diskdict.get": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/utils/index.html#cotengra.utils.DiskDict.get",
     "cotengra.utils.diskdict.items": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/utils/index.html#cotengra.utils.DiskDict.items",
     "cotengra.utils.diskdict.keys": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/utils/index.html#cotengra.utils.DiskDict.keys",
-    "cotengra.utils.diskdict.max_retries": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/utils/index.html#cotengra.utils.DiskDict.max_retries",
-    "cotengra.utils.diskdict.retry_delay": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/utils/index.html#cotengra.utils.DiskDict.retry_delay",
     "cotengra.utils.diskdict.values": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/utils/index.html#cotengra.utils.DiskDict.values",
     "cotengra.utils.eq_to_inputs_output": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/utils/index.html#cotengra.utils.eq_to_inputs_output",
     "cotengra.utils.find_output_from_inputs": "https://cotengra.readthedocs.io/en/stable/autoapi/cotengra/utils/index.html#cotengra.utils.find_output_from_inputs",

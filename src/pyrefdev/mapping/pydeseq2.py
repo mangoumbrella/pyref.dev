@@ -1,4 +1,4 @@
-VERSION = "0.6.0"
+VERSION = "0.7.0"
 
 # fmt: off
 MAPPING = {
@@ -31,6 +31,7 @@ MAPPING = {
     "pydeseq2.dds.deseqdataset.obs": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.dds.DeseqDataSet.html#pydeseq2.dds.DeseqDataSet.obs",
     "pydeseq2.dds.deseqdataset.obsm": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.dds.DeseqDataSet.html#pydeseq2.dds.DeseqDataSet.obsm",
     "pydeseq2.dds.deseqdataset.plot_dispersions": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.dds.DeseqDataSet.html#pydeseq2.dds.DeseqDataSet.plot_dispersions",
+    "pydeseq2.dds.deseqdataset.plot_rle": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.dds.DeseqDataSet.html#pydeseq2.dds.DeseqDataSet.plot_rle",
     "pydeseq2.dds.deseqdataset.quiet": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.dds.DeseqDataSet.html#pydeseq2.dds.DeseqDataSet.quiet",
     "pydeseq2.dds.deseqdataset.refit": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.dds.DeseqDataSet.html#pydeseq2.dds.DeseqDataSet.refit",
     "pydeseq2.dds.deseqdataset.to_picklable_anndata": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.dds.DeseqDataSet.html#pydeseq2.dds.DeseqDataSet.to_picklable_anndata",
@@ -82,7 +83,9 @@ MAPPING = {
     "pydeseq2.ds.deseqstats.padj": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.ds.DeseqStats.html#pydeseq2.ds.DeseqStats.padj",
     "pydeseq2.ds.deseqstats.plot_ma": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.ds.DeseqStats.html#pydeseq2.ds.DeseqStats.plot_MA",
     "pydeseq2.ds.deseqstats.quiet": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.ds.DeseqStats.html#pydeseq2.ds.DeseqStats.quiet",
+    "pydeseq2.ds.deseqstats.reduced_design_matrix": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.ds.DeseqStats.html#pydeseq2.ds.DeseqStats.reduced_design_matrix",
     "pydeseq2.ds.deseqstats.results_df": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.ds.DeseqStats.html#pydeseq2.ds.DeseqStats.results_df",
+    "pydeseq2.ds.deseqstats.run_likelihood_ratio_test": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.ds.DeseqStats.html#pydeseq2.ds.DeseqStats.run_likelihood_ratio_test",
     "pydeseq2.ds.deseqstats.run_wald_test": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.ds.DeseqStats.html#pydeseq2.ds.DeseqStats.run_wald_test",
     "pydeseq2.ds.deseqstats.se": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.ds.DeseqStats.html#pydeseq2.ds.DeseqStats.SE",
     "pydeseq2.ds.deseqstats.shrunk_lfcs": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.ds.DeseqStats.html#pydeseq2.ds.DeseqStats.shrunk_LFCs",
@@ -114,13 +117,16 @@ MAPPING = {
     "pydeseq2.misc.test_valid_counts": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.misc.test_valid_counts.html#pydeseq2.misc.test_valid_counts",
     "pydeseq2.plotting": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.plotting.html#module-pydeseq2.plotting",
     "pydeseq2.plotting.make_ma_plot": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.plotting.make_MA_plot.html#pydeseq2.plotting.make_MA_plot",
+    "pydeseq2.plotting.make_rle_plot": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.plotting.make_rle_plot.html#pydeseq2.plotting.make_rle_plot",
     "pydeseq2.plotting.make_scatter": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.plotting.make_scatter.html#pydeseq2.plotting.make_scatter",
     "pydeseq2.preprocessing": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.preprocessing.html#module-pydeseq2.preprocessing",
     "pydeseq2.preprocessing.deseq2_norm": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.preprocessing.deseq2_norm.html#pydeseq2.preprocessing.deseq2_norm",
     "pydeseq2.preprocessing.deseq2_norm_fit": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.preprocessing.deseq2_norm_fit.html#pydeseq2.preprocessing.deseq2_norm_fit",
     "pydeseq2.preprocessing.deseq2_norm_transform": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.preprocessing.deseq2_norm_transform.html#pydeseq2.preprocessing.deseq2_norm_transform",
     "pydeseq2.stats": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.stats.html#module-pydeseq2.stats",
+    "pydeseq2.stats.fit_local_regression": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.stats.fit_local_regression.html#pydeseq2.stats.fit_local_regression",
     "pydeseq2.stats.lowess": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.stats.lowess.html#pydeseq2.stats.lowess",
     "pydeseq2.stats.mean_absolute_deviation": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.stats.mean_absolute_deviation.html#pydeseq2.stats.mean_absolute_deviation",
+    "pydeseq2.stats.predict_local_regression": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.stats.predict_local_regression.html#pydeseq2.stats.predict_local_regression",
     "pydeseq2.stats.trimmed_mean": "https://pydeseq2.readthedocs.io/en/stable/generated/pydeseq2.stats.trimmed_mean.html#pydeseq2.stats.trimmed_mean",
 }

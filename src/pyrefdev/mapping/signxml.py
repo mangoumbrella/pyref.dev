@@ -1,4 +1,4 @@
-VERSION = "5.3.1"
+VERSION = "5.4.0"
 
 # fmt: off
 MAPPING = {
@@ -50,6 +50,7 @@ MAPPING = {
     "signxml.signatureconfiguration.ignore_ambiguous_key_info": "https://xml-security.github.io/signxml/index.html#signxml.SignatureConfiguration.ignore_ambiguous_key_info",
     "signxml.signatureconfiguration.location": "https://xml-security.github.io/signxml/index.html#signxml.SignatureConfiguration.location",
     "signxml.signatureconfiguration.require_x509": "https://xml-security.github.io/signxml/index.html#signxml.SignatureConfiguration.require_x509",
+    "signxml.signatureconfiguration.signature_context": "https://xml-security.github.io/signxml/index.html#signxml.SignatureConfiguration.signature_context",
     "signxml.signatureconfiguration.signature_methods": "https://xml-security.github.io/signxml/index.html#signxml.SignatureConfiguration.signature_methods",
     "signxml.signatureconfiguration.verification_time": "https://xml-security.github.io/signxml/index.html#signxml.SignatureConfiguration.verification_time",
     "signxml.signatureconstructionmethod": "https://xml-security.github.io/signxml/index.html#signxml.SignatureConstructionMethod",
@@ -73,6 +74,9 @@ MAPPING = {
     "signxml.signaturemethod.hmac_sha256": "https://xml-security.github.io/signxml/index.html#signxml.SignatureMethod.HMAC_SHA256",
     "signxml.signaturemethod.hmac_sha384": "https://xml-security.github.io/signxml/index.html#signxml.SignatureMethod.HMAC_SHA384",
     "signxml.signaturemethod.hmac_sha512": "https://xml-security.github.io/signxml/index.html#signxml.SignatureMethod.HMAC_SHA512",
+    "signxml.signaturemethod.ml_dsa_44": "https://xml-security.github.io/signxml/index.html#signxml.SignatureMethod.ML_DSA_44",
+    "signxml.signaturemethod.ml_dsa_65": "https://xml-security.github.io/signxml/index.html#signxml.SignatureMethod.ML_DSA_65",
+    "signxml.signaturemethod.ml_dsa_87": "https://xml-security.github.io/signxml/index.html#signxml.SignatureMethod.ML_DSA_87",
     "signxml.signaturemethod.rsa_sha1": "https://xml-security.github.io/signxml/index.html#signxml.SignatureMethod.RSA_SHA1",
     "signxml.signaturemethod.rsa_sha224": "https://xml-security.github.io/signxml/index.html#signxml.SignatureMethod.RSA_SHA224",
     "signxml.signaturemethod.rsa_sha256": "https://xml-security.github.io/signxml/index.html#signxml.SignatureMethod.RSA_SHA256",
@@ -99,6 +103,7 @@ MAPPING = {
     "signxml.signingrequest.digest": "https://xml-security.github.io/signxml/index.html#signxml.SigningRequest.digest",
     "signxml.signingrequest.hash_algorithm": "https://xml-security.github.io/signxml/index.html#signxml.SigningRequest.hash_algorithm",
     "signxml.signingrequest.signature_algorithm": "https://xml-security.github.io/signxml/index.html#signxml.SigningRequest.signature_algorithm",
+    "signxml.signingrequest.signature_context": "https://xml-security.github.io/signxml/index.html#signxml.SigningRequest.signature_context",
     "signxml.verifier": "https://xml-security.github.io/signxml/index.html",
     "signxml.verifier.signatureconfiguration": "https://xml-security.github.io/signxml/index.html#signxml.SignatureConfiguration",
     "signxml.verifier.verifyresult": "https://xml-security.github.io/signxml/index.html#signxml.VerifyResult",

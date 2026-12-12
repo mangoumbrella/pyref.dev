@@ -1,4 +1,4 @@
-VERSION = "3.1.0"
+VERSION = "3.2.1"
 
 # fmt: off
 MAPPING = {
@@ -235,6 +235,7 @@ MAPPING = {
     "nameparser.side.right": "https://nameparser.readthedocs.io/en/latest/modules.html#nameparser.Side.RIGHT",
     "nameparser.signal": "https://nameparser.readthedocs.io/en/latest/modules.html#nameparser.Signal",
     "nameparser.signal.capitals": "https://nameparser.readthedocs.io/en/latest/modules.html#nameparser.Signal.CAPITALS",
+    "nameparser.signal.first_surname": "https://nameparser.readthedocs.io/en/latest/modules.html#nameparser.Signal.FIRST_SURNAME",
     "nameparser.signal.given_name": "https://nameparser.readthedocs.io/en/latest/modules.html#nameparser.Signal.GIVEN_NAME",
     "nameparser.signal.particle": "https://nameparser.readthedocs.io/en/latest/modules.html#nameparser.Signal.PARTICLE",
     "nameparser.signal.patronymic": "https://nameparser.readthedocs.io/en/latest/modules.html#nameparser.Signal.PATRONYMIC",

@@ -1,4 +1,4 @@
-VERSION = "9.1.0"
+VERSION = "9.3.0"
 
 # fmt: off
 MAPPING = {
@@ -1318,6 +1318,7 @@ MAPPING = {
     "enterprise.api.v1.views.saml_utils": "https://open-edx-enterprise-service-documentation.readthedocs.io/en/stable/enterprise.api.v1.views.html#module-enterprise.api.v1.views.saml_utils",
     "enterprise.api.v1.views.saml_utils.convert_saml_slug_provider_id": "https://open-edx-enterprise-service-documentation.readthedocs.io/en/stable/enterprise.api.v1.views.html#enterprise.api.v1.views.saml_utils.convert_saml_slug_provider_id",
     "enterprise.api.v1.views.saml_utils.fetch_metadata_xml": "https://open-edx-enterprise-service-documentation.readthedocs.io/en/stable/enterprise.api.v1.views.html#enterprise.api.v1.views.saml_utils.fetch_metadata_xml",
+    "enterprise.api.v1.views.saml_utils.fetch_saml_metadata_response": "https://open-edx-enterprise-service-documentation.readthedocs.io/en/stable/enterprise.api.v1.views.html#enterprise.api.v1.views.saml_utils.fetch_saml_metadata_response",
     "enterprise.api.v1.views.saml_utils.samlmetadataurlerror": "https://open-edx-enterprise-service-documentation.readthedocs.io/en/stable/enterprise.api.v1.views.html#enterprise.api.v1.views.saml_utils.SAMLMetadataURLError",
     "enterprise.api.v1.views.saml_utils.validate_saml_metadata_url": "https://open-edx-enterprise-service-documentation.readthedocs.io/en/stable/enterprise.api.v1.views.html#enterprise.api.v1.views.saml_utils.validate_saml_metadata_url",
     "enterprise.api.v1.views.saml_utils.validate_uuid4_string": "https://open-edx-enterprise-service-documentation.readthedocs.io/en/stable/enterprise.api.v1.views.html#enterprise.api.v1.views.saml_utils.validate_uuid4_string",
@@ -3638,7 +3639,9 @@ MAPPING = {
     "enterprise.toggles.enterprise_edit_highlights_enabled": "https://open-edx-enterprise-service-documentation.readthedocs.io/en/stable/enterprise.html#enterprise.toggles.enterprise_edit_highlights_enabled",
     "enterprise.toggles.enterprise_features": "https://open-edx-enterprise-service-documentation.readthedocs.io/en/stable/enterprise.html#enterprise.toggles.enterprise_features",
     "enterprise.toggles.enterprise_learner_bff_enabled": "https://open-edx-enterprise-service-documentation.readthedocs.io/en/stable/enterprise.html#enterprise.toggles.enterprise_learner_bff_enabled",
+    "enterprise.toggles.enterprise_personalized_search_enabled": "https://open-edx-enterprise-service-documentation.readthedocs.io/en/stable/enterprise.html#enterprise.toggles.enterprise_personalized_search_enabled",
     "enterprise.toggles.feature_prequery_search_suggestions": "https://open-edx-enterprise-service-documentation.readthedocs.io/en/stable/enterprise.html#enterprise.toggles.feature_prequery_search_suggestions",
+    "enterprise.toggles.show_failed_self_paced_runs_as_completed": "https://open-edx-enterprise-service-documentation.readthedocs.io/en/stable/enterprise.html#enterprise.toggles.show_failed_self_paced_runs_as_completed",
     "enterprise.toggles.top_down_assignment_real_time_lcm": "https://open-edx-enterprise-service-documentation.readthedocs.io/en/stable/enterprise.html#enterprise.toggles.top_down_assignment_real_time_lcm",
     "enterprise.toggles.use_algolia_index_v2": "https://open-edx-enterprise-service-documentation.readthedocs.io/en/stable/enterprise.html#enterprise.toggles.use_algolia_index_v2",
     "enterprise.tpa_pipeline": "https://open-edx-enterprise-service-documentation.readthedocs.io/en/stable/enterprise.html#module-enterprise.tpa_pipeline",

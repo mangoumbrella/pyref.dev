@@ -370,6 +370,7 @@ MAPPING = {
     "qcodes.dataset.runoverviewdict.update": "https://microsoft.github.io/Qcodes/api/dataset/index.html#qcodes.dataset.RunOverviewDict.update",
     "qcodes.dataset.runoverviewdict.values": "https://microsoft.github.io/Qcodes/api/dataset/index.html#qcodes.dataset.RunOverviewDict.values",
     "qcodes.dataset.sequentialparamscaller": "https://microsoft.github.io/Qcodes/api/dataset/index.html#qcodes.dataset.SequentialParamsCaller",
+    "qcodes.dataset.snapshot_from_netcdf": "https://microsoft.github.io/Qcodes/api/dataset/index.html#qcodes.dataset.snapshot_from_netcdf",
     "qcodes.dataset.sqlite": "https://microsoft.github.io/Qcodes/api/dataset/index.html",
     "qcodes.dataset.sqlite.connection": "https://microsoft.github.io/Qcodes/api/dataset/index.html",
     "qcodes.dataset.sqlite.connection.atomicconnection": "https://microsoft.github.io/Qcodes/api/dataset/index.html#qcodes.dataset.AtomicConnection",

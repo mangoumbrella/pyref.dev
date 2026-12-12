@@ -1,4 +1,4 @@
-VERSION = "0.15.13"
+VERSION = "0.16.1"
 
 # fmt: off
 MAPPING = {
@@ -462,12 +462,6 @@ MAPPING = {
     "bioregistry.standardreference": "https://bioregistry.readthedocs.io/en/stable/api/bioregistry.StandardReference.html#bioregistry.StandardReference",
     "bioregistry.standardreference.model_config": "https://bioregistry.readthedocs.io/en/stable/api/bioregistry.StandardReference.html#bioregistry.StandardReference.model_config",
     "bioregistry.standardreference.validate_identifier": "https://bioregistry.readthedocs.io/en/stable/api/bioregistry.StandardReference.html#bioregistry.StandardReference.validate_identifier",
-    "bioregistry.validate.format_messages": "https://bioregistry.readthedocs.io/en/stable/api/bioregistry.validate.format_messages.html#bioregistry.validate.format_messages",
-    "bioregistry.validate.message": "https://bioregistry.readthedocs.io/en/stable/api/bioregistry.validate.Message.html#bioregistry.validate.Message",
-    "bioregistry.validate.message.model_config": "https://bioregistry.readthedocs.io/en/stable/api/bioregistry.validate.Message.html#bioregistry.validate.Message.model_config",
-    "bioregistry.validate.tabulate_messages": "https://bioregistry.readthedocs.io/en/stable/api/bioregistry.validate.tabulate_messages.html#bioregistry.validate.tabulate_messages",
-    "bioregistry.validate.utils": "https://bioregistry.readthedocs.io/en/stable/api/bioregistry.validate.Message.html",
-    "bioregistry.validate.utils.message": "https://bioregistry.readthedocs.io/en/stable/api/bioregistry.validate.Message.html#bioregistry.validate.Message",
     "bioregistry.validate.validate_jsonld": "https://bioregistry.readthedocs.io/en/stable/api/bioregistry.validate.validate_jsonld.html#bioregistry.validate.validate_jsonld",
     "bioregistry.validate.validate_linkml": "https://bioregistry.readthedocs.io/en/stable/api/bioregistry.validate.validate_linkml.html#bioregistry.validate.validate_linkml",
     "bioregistry.validate.validate_prefix_map": "https://bioregistry.readthedocs.io/en/stable/api/bioregistry.validate.validate_prefix_map.html#bioregistry.validate.validate_prefix_map",

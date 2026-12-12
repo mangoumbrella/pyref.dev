@@ -1,4 +1,4 @@
-VERSION = "26.10"
+VERSION = "26.11.1"
 
 # fmt: off
 MAPPING = {
@@ -639,6 +639,7 @@ MAPPING = {
     "xsdata.formats.dataclass.context.xmlcontext.local_names_match": "https://xsdata.readthedocs.io/en/latest/api/formats/dataclass/context/#xsdata.formats.dataclass.context.XmlContext.local_names_match",
     "xsdata.formats.dataclass.context.xmlcontext.reset": "https://xsdata.readthedocs.io/en/latest/api/formats/dataclass/context/#xsdata.formats.dataclass.context.XmlContext.reset",
     "xsdata.formats.dataclass.filters": "https://xsdata.readthedocs.io/en/latest/api/formats/dataclass/filters/#xsdata.formats.dataclass.filters",
+    "xsdata.formats.dataclass.filters.code": "https://xsdata.readthedocs.io/en/latest/api/formats/dataclass/filters/#xsdata.formats.dataclass.filters.Code",
     "xsdata.formats.dataclass.filters.filters": "https://xsdata.readthedocs.io/en/latest/api/formats/dataclass/filters/#xsdata.formats.dataclass.filters.Filters",
     "xsdata.formats.dataclass.filters.filters.__init__": "https://xsdata.readthedocs.io/en/latest/api/formats/dataclass/filters/#xsdata.formats.dataclass.filters.Filters.__init__",
     "xsdata.formats.dataclass.filters.filters.apply_substitutions": "https://xsdata.readthedocs.io/en/latest/api/formats/dataclass/filters/#xsdata.formats.dataclass.filters.Filters.apply_substitutions",
@@ -670,12 +671,14 @@ MAPPING = {
     "xsdata.formats.dataclass.filters.filters.format_docstring": "https://xsdata.readthedocs.io/en/latest/api/formats/dataclass/filters/#xsdata.formats.dataclass.filters.Filters.format_docstring",
     "xsdata.formats.dataclass.filters.filters.format_iterable": "https://xsdata.readthedocs.io/en/latest/api/formats/dataclass/filters/#xsdata.formats.dataclass.filters.Filters.format_iterable",
     "xsdata.formats.dataclass.filters.filters.format_metadata": "https://xsdata.readthedocs.io/en/latest/api/formats/dataclass/filters/#xsdata.formats.dataclass.filters.Filters.format_metadata",
+    "xsdata.formats.dataclass.filters.filters.format_pattern": "https://xsdata.readthedocs.io/en/latest/api/formats/dataclass/filters/#xsdata.formats.dataclass.filters.Filters.format_pattern",
     "xsdata.formats.dataclass.filters.filters.format_string": "https://xsdata.readthedocs.io/en/latest/api/formats/dataclass/filters/#xsdata.formats.dataclass.filters.Filters.format_string",
     "xsdata.formats.dataclass.filters.filters.import_class": "https://xsdata.readthedocs.io/en/latest/api/formats/dataclass/filters/#xsdata.formats.dataclass.filters.Filters.import_class",
     "xsdata.formats.dataclass.filters.filters.import_module": "https://xsdata.readthedocs.io/en/latest/api/formats/dataclass/filters/#xsdata.formats.dataclass.filters.Filters.import_module",
     "xsdata.formats.dataclass.filters.filters.module_name": "https://xsdata.readthedocs.io/en/latest/api/formats/dataclass/filters/#xsdata.formats.dataclass.filters.Filters.module_name",
     "xsdata.formats.dataclass.filters.filters.package_name": "https://xsdata.readthedocs.io/en/latest/api/formats/dataclass/filters/#xsdata.formats.dataclass.filters.Filters.package_name",
     "xsdata.formats.dataclass.filters.filters.post_meta_hook": "https://xsdata.readthedocs.io/en/latest/api/formats/dataclass/filters/#xsdata.formats.dataclass.filters.Filters.post_meta_hook",
+    "xsdata.formats.dataclass.filters.filters.quote": "https://xsdata.readthedocs.io/en/latest/api/formats/dataclass/filters/#xsdata.formats.dataclass.filters.Filters.quote",
     "xsdata.formats.dataclass.filters.filters.register": "https://xsdata.readthedocs.io/en/latest/api/formats/dataclass/filters/#xsdata.formats.dataclass.filters.Filters.register",
     "xsdata.formats.dataclass.filters.filters.safe_name": "https://xsdata.readthedocs.io/en/latest/api/formats/dataclass/filters/#xsdata.formats.dataclass.filters.Filters.safe_name",
     "xsdata.formats.dataclass.filters.filters.text_wrap": "https://xsdata.readthedocs.io/en/latest/api/formats/dataclass/filters/#xsdata.formats.dataclass.filters.Filters.text_wrap",

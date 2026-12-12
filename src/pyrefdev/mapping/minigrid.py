@@ -1,4 +1,4 @@
-VERSION = "3.2.0"
+VERSION = "3.3.0"
 
 # fmt: off
 MAPPING = {
@@ -10,6 +10,7 @@ MAPPING = {
     "minigrid.wrappers.flatobswrapper": "https://minigrid.farama.org/api/wrappers/#minigrid.wrappers.FlatObsWrapper",
     "minigrid.wrappers.fullyobswrapper": "https://minigrid.farama.org/api/wrappers/#minigrid.wrappers.FullyObsWrapper",
     "minigrid.wrappers.imgobswrapper": "https://minigrid.farama.org/api/wrappers/#minigrid.wrappers.ImgObsWrapper",
+    "minigrid.wrappers.moveactionwrapper": "https://minigrid.farama.org/api/wrappers/#minigrid.wrappers.MoveActionWrapper",
     "minigrid.wrappers.nodeath": "https://minigrid.farama.org/api/wrappers/#minigrid.wrappers.NoDeath",
     "minigrid.wrappers.observationwrapper": "https://minigrid.farama.org/api/wrappers/#minigrid.wrappers.ObservationWrapper",
     "minigrid.wrappers.onehotpartialobswrapper": "https://minigrid.farama.org/api/wrappers/#minigrid.wrappers.OneHotPartialObsWrapper",

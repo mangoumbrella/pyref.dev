@@ -1,4 +1,4 @@
-VERSION = "3.3.0"
+VERSION = "3.3.2"
 
 # fmt: off
 MAPPING = {
@@ -42,6 +42,19 @@ MAPPING = {
     "tdda.constraints.db.constraints.detect_db_table": "https://tdda.readthedocs.io/en/latest/constraints-api.html#tdda.constraints.db.constraints.detect_db_table",
     "tdda.constraints.db.constraints.discover_db_table": "https://tdda.readthedocs.io/en/latest/constraints-api.html#tdda.constraints.db.constraints.discover_db_table",
     "tdda.constraints.db.constraints.verify_db_table": "https://tdda.readthedocs.io/en/latest/constraints-api.html#tdda.constraints.db.constraints.verify_db_table",
+    "tdda.constraints.df": "https://tdda.readthedocs.io/en/latest/constraints-api.html",
+    "tdda.constraints.df.constraints": "https://tdda.readthedocs.io/en/latest/constraints-api.html#module-tdda.constraints.df.constraints",
+    "tdda.constraints.df.constraints.dfdetection": "https://tdda.readthedocs.io/en/latest/constraints-api.html#tdda.constraints.df.constraints.DFDetection",
+    "tdda.constraints.df.constraints.dfdetection.detected": "https://tdda.readthedocs.io/en/latest/constraints-api.html#tdda.constraints.df.constraints.DFDetection.detected",
+    "tdda.constraints.df.constraints.dfdetection.n_failing_records": "https://tdda.readthedocs.io/en/latest/constraints-api.html#tdda.constraints.df.constraints.DFDetection.n_failing_records",
+    "tdda.constraints.df.constraints.dfdetection.n_passing_records": "https://tdda.readthedocs.io/en/latest/constraints-api.html#tdda.constraints.df.constraints.DFDetection.n_passing_records",
+    "tdda.constraints.df.constraints.dfverification": "https://tdda.readthedocs.io/en/latest/constraints-api.html#tdda.constraints.df.constraints.DFVerification",
+    "tdda.constraints.df.constraints.dfverification.engine": "https://tdda.readthedocs.io/en/latest/constraints-api.html#tdda.constraints.df.constraints.DFVerification.engine",
+    "tdda.constraints.df.constraints.dfverification.get_field_stats": "https://tdda.readthedocs.io/en/latest/constraints-api.html#tdda.constraints.df.constraints.DFVerification.get_field_stats",
+    "tdda.constraints.df.constraints.dfverification.indicators": "https://tdda.readthedocs.io/en/latest/constraints-api.html#tdda.constraints.df.constraints.DFVerification.indicators",
+    "tdda.constraints.df.constraints.dfverification.to_dataframe": "https://tdda.readthedocs.io/en/latest/constraints-api.html#tdda.constraints.df.constraints.DFVerification.to_dataframe",
+    "tdda.constraints.df.constraints.dfverification.to_frame": "https://tdda.readthedocs.io/en/latest/constraints-api.html#tdda.constraints.df.constraints.DFVerification.to_frame",
+    "tdda.constraints.df.constraints.dfverification.write": "https://tdda.readthedocs.io/en/latest/constraints-api.html#tdda.constraints.df.constraints.DFVerification.write",
     "tdda.constraints.extension": "https://tdda.readthedocs.io/en/latest/constraints-api.html#module-tdda.constraints.extension",
     "tdda.constraints.extension.extensionbase": "https://tdda.readthedocs.io/en/latest/constraints-api.html#tdda.constraints.extension.ExtensionBase",
     "tdda.constraints.extension.extensionbase.applicable": "https://tdda.readthedocs.io/en/latest/constraints-api.html#tdda.constraints.extension.ExtensionBase.applicable",
@@ -93,6 +106,7 @@ MAPPING = {
     "tdda.rexpy.rexpy.coverage.index": "https://tdda.readthedocs.io/en/latest/rexpy-api.html#tdda.rexpy.rexpy.Coverage.index",
     "tdda.rexpy.rexpy.coverage.n": "https://tdda.readthedocs.io/en/latest/rexpy-api.html#tdda.rexpy.rexpy.Coverage.n",
     "tdda.rexpy.rexpy.coverage.n_uniq": "https://tdda.readthedocs.io/en/latest/rexpy-api.html#tdda.rexpy.rexpy.Coverage.n_uniq",
+    "tdda.rexpy.rexpy.dfextract": "https://tdda.readthedocs.io/en/latest/rexpy-api.html#tdda.rexpy.rexpy.dfextract",
     "tdda.rexpy.rexpy.extract": "https://tdda.readthedocs.io/en/latest/rexpy-api.html#tdda.rexpy.rexpy.extract",
     "tdda.rexpy.rexpy.extractor": "https://tdda.readthedocs.io/en/latest/rexpy-api.html#tdda.rexpy.rexpy.Extractor",
     "tdda.rexpy.rexpy.extractor.coverage": "https://tdda.readthedocs.io/en/latest/rexpy-api.html#tdda.rexpy.rexpy.Extractor.coverage",

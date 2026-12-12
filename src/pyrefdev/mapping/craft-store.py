@@ -1,4 +1,4 @@
-VERSION = "3.4.0"
+VERSION = "3.5.0"
 
 # fmt: off
 MAPPING = {
@@ -69,14 +69,23 @@ MAPPING = {
     "craft_store.publisher._publishergw": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/",
     "craft_store.publisher._publishergw.publishergateway": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/#craft_store.PublisherGateway",
     "craft_store.publishergateway": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/#craft_store.PublisherGateway",
+    "craft_store.publishergateway.create_buildset": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/#craft_store.PublisherGateway.create_buildset",
     "craft_store.publishergateway.create_tracks": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/#craft_store.PublisherGateway.create_tracks",
+    "craft_store.publishergateway.get": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/#craft_store.PublisherGateway.get",
+    "craft_store.publishergateway.get_buildsets": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/#craft_store.PublisherGateway.get_buildsets",
+    "craft_store.publishergateway.get_commit_workflows": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/#craft_store.PublisherGateway.get_commit_workflows",
     "craft_store.publishergateway.get_package_metadata": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/#craft_store.PublisherGateway.get_package_metadata",
+    "craft_store.publishergateway.get_remotes": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/#craft_store.PublisherGateway.get_remotes",
     "craft_store.publishergateway.list_registered_names": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/#craft_store.PublisherGateway.list_registered_names",
     "craft_store.publishergateway.list_releases": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/#craft_store.PublisherGateway.list_releases",
     "craft_store.publishergateway.list_revisions": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/#craft_store.PublisherGateway.list_revisions",
     "craft_store.publishergateway.register_name": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/#craft_store.PublisherGateway.register_name",
+    "craft_store.publishergateway.start_commit_workflow": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/#craft_store.PublisherGateway.start_commit_workflow",
+    "craft_store.publishergateway.start_promotion_workflow": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/#craft_store.PublisherGateway.start_promotion_workflow",
     "craft_store.publishergateway.unregister_name": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/#craft_store.PublisherGateway.unregister_name",
+    "craft_store.publishergateway.update_remote": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/#craft_store.PublisherGateway.update_remote",
     "craft_store.publishergateway.whoami": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/#craft_store.PublisherGateway.whoami",
+    "craft_store.publishergateway.with_developer_token": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/#craft_store.PublisherGateway.with_developer_token",
     "craft_store.publishergateway.with_ubuntu_one": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/#craft_store.PublisherGateway.with_ubuntu_one",
     "craft_store.store_client": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/",
     "craft_store.store_client.storeclient": "https://craft-store.readthedocs.io/en/stable/reference/auto-generated/#craft_store.StoreClient",

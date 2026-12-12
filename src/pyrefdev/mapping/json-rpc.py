@@ -1,8 +1,15 @@
-VERSION = "1.15.0"
+VERSION = "1.15.3"
 
 # fmt: off
 MAPPING = {
     "jsonrpc": "https://json-rpc.readthedocs.io/en/stable/",
+    "jsonrpc.backend": "https://json-rpc.readthedocs.io/en/stable/jsonrpc.html",
+    "jsonrpc.backend.django": "https://json-rpc.readthedocs.io/en/stable/jsonrpc.html#module-jsonrpc.backend.django",
+    "jsonrpc.backend.django.jsonrpcapi": "https://json-rpc.readthedocs.io/en/stable/jsonrpc.html#jsonrpc.backend.django.JSONRPCAPI",
+    "jsonrpc.backend.django.jsonrpcapi.jsonrpc": "https://json-rpc.readthedocs.io/en/stable/jsonrpc.html#jsonrpc.backend.django.JSONRPCAPI.jsonrpc",
+    "jsonrpc.backend.django.jsonrpcapi.jsonrpc_map": "https://json-rpc.readthedocs.io/en/stable/jsonrpc.html#jsonrpc.backend.django.JSONRPCAPI.jsonrpc_map",
+    "jsonrpc.backend.django.jsonrpcapi.urls": "https://json-rpc.readthedocs.io/en/stable/jsonrpc.html#jsonrpc.backend.django.JSONRPCAPI.urls",
+    "jsonrpc.backend.django.response_serialize": "https://json-rpc.readthedocs.io/en/stable/jsonrpc.html#jsonrpc.backend.django.response_serialize",
     "jsonrpc.dispatcher": "https://json-rpc.readthedocs.io/en/stable/dispatcher.html#module-jsonrpc.dispatcher",
     "jsonrpc.dispatcher.dispatcher": "https://json-rpc.readthedocs.io/en/stable/dispatcher.html#jsonrpc.dispatcher.Dispatcher",
     "jsonrpc.dispatcher.dispatcher.__init__": "https://json-rpc.readthedocs.io/en/stable/dispatcher.html#jsonrpc.dispatcher.Dispatcher.__init__",
@@ -46,5 +53,6 @@ MAPPING = {
     "jsonrpc.manager.jsonrpcresponsemanager": "https://json-rpc.readthedocs.io/en/stable/jsonrpc.html#jsonrpc.manager.JSONRPCResponseManager",
     "jsonrpc.manager.jsonrpcresponsemanager.handle": "https://json-rpc.readthedocs.io/en/stable/jsonrpc.html#jsonrpc.manager.JSONRPCResponseManager.handle",
     "jsonrpc.manager.jsonrpcresponsemanager.handle_request": "https://json-rpc.readthedocs.io/en/stable/jsonrpc.html#jsonrpc.manager.JSONRPCResponseManager.handle_request",
+    "jsonrpc.manager.jsonrpcresponsemanager.parse_request": "https://json-rpc.readthedocs.io/en/stable/jsonrpc.html#jsonrpc.manager.JSONRPCResponseManager.parse_request",
     "jsonrpc.manager.jsonrpcresponsemanager.response_class_map": "https://json-rpc.readthedocs.io/en/stable/jsonrpc.html#jsonrpc.manager.JSONRPCResponseManager.RESPONSE_CLASS_MAP",
 }

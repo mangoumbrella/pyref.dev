@@ -1,4 +1,4 @@
-VERSION = "3.8.6"
+VERSION = "3.8.8"
 
 # fmt: off
 MAPPING = {
@@ -4413,7 +4413,6 @@ MAPPING = {
     "insights.specs.default.defaultspecs.du_dirs": "https://insights-core.readthedocs.io/en/latest/api_index.html#insights.specs.default.DefaultSpecs.du_dirs",
     "insights.specs.default.defaultspecs.dumpe2fs_h": "https://insights-core.readthedocs.io/en/latest/api_index.html#insights.specs.default.DefaultSpecs.dumpe2fs_h",
     "insights.specs.default.defaultspecs.duplicate_machine_id": "https://insights-core.readthedocs.io/en/latest/api_index.html#insights.specs.default.DefaultSpecs.duplicate_machine_id",
-    "insights.specs.default.defaultspecs.eap_json_reports": "https://insights-core.readthedocs.io/en/latest/api_index.html#insights.specs.default.DefaultSpecs.eap_json_reports",
     "insights.specs.default.defaultspecs.egg_release": "https://insights-core.readthedocs.io/en/latest/api_index.html#insights.specs.default.DefaultSpecs.egg_release",
     "insights.specs.default.defaultspecs.engine_log": "https://insights-core.readthedocs.io/en/latest/api_index.html#insights.specs.default.DefaultSpecs.engine_log",
     "insights.specs.default.defaultspecs.etc_journald_conf": "https://insights-core.readthedocs.io/en/latest/api_index.html#insights.specs.default.DefaultSpecs.etc_journald_conf",

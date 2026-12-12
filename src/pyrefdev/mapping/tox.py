@@ -1,4 +1,4 @@
-VERSION = "4.67.16"
+VERSION = "4.67.21"
 
 # fmt: off
 MAPPING = {
@@ -9,6 +9,7 @@ MAPPING = {
     "tox.config.cli.parse.options": "https://tox.wiki/en/stable/plugin/api.html#tox.config.cli.parse.Options",
     "tox.config.cli.parser": "https://tox.wiki/en/stable/plugin/api.html",
     "tox.config.cli.parser.argumentparserwithenvandconfig": "https://tox.wiki/en/stable/plugin/api.html#tox.config.cli.parser.ArgumentParserWithEnvAndConfig",
+    "tox.config.cli.parser.argumentparserwithenvandconfig.error": "https://tox.wiki/en/stable/plugin/api.html#tox.config.cli.parser.ArgumentParserWithEnvAndConfig.error",
     "tox.config.cli.parser.argumentparserwithenvandconfig.fix_default": "https://tox.wiki/en/stable/plugin/api.html#tox.config.cli.parser.ArgumentParserWithEnvAndConfig.fix_default",
     "tox.config.cli.parser.argumentparserwithenvandconfig.fix_defaults": "https://tox.wiki/en/stable/plugin/api.html#tox.config.cli.parser.ArgumentParserWithEnvAndConfig.fix_defaults",
     "tox.config.cli.parser.argumentparserwithenvandconfig.get_type": "https://tox.wiki/en/stable/plugin/api.html#tox.config.cli.parser.ArgumentParserWithEnvAndConfig.get_type",
@@ -169,6 +170,7 @@ MAPPING = {
     "tox.config.sets.coreconfigset.package_root_for_discovery": "https://tox.wiki/en/stable/plugin/api.html#tox.config.sets.CoreConfigSet.package_root_for_discovery",
     "tox.config.sets.coreconfigset.register_config": "https://tox.wiki/en/stable/plugin/api.html#tox.config.sets.CoreConfigSet.register_config",
     "tox.config.sets.envconfigset": "https://tox.wiki/en/stable/plugin/api.html#tox.config.sets.EnvConfigSet",
+    "tox.config.sets.envconfigset.configured_set_env": "https://tox.wiki/en/stable/plugin/api.html#tox.config.sets.EnvConfigSet.configured_set_env",
     "tox.config.sets.envconfigset.default_set_env_loader": "https://tox.wiki/en/stable/plugin/api.html#tox.config.sets.EnvConfigSet.default_set_env_loader",
     "tox.config.sets.envconfigset.exported_set_env_loader": "https://tox.wiki/en/stable/plugin/api.html#tox.config.sets.EnvConfigSet.exported_set_env_loader",
     "tox.config.sets.envconfigset.register_config": "https://tox.wiki/en/stable/plugin/api.html#tox.config.sets.EnvConfigSet.register_config",
@@ -356,6 +358,8 @@ MAPPING = {
     "tox.tox_env.api.toxenv.setup": "https://tox.wiki/en/stable/plugin/api.html#tox.tox_env.api.ToxEnv.setup",
     "tox.tox_env.api.toxenv.teardown": "https://tox.wiki/en/stable/plugin/api.html#tox.tox_env.api.ToxEnv.teardown",
     "tox.tox_env.api.toxenvcreateargs": "https://tox.wiki/en/stable/plugin/api.html#tox.tox_env.api.ToxEnvCreateArgs",
+    "tox.tox_env.errors": "https://tox.wiki/en/stable/plugin/api.html",
+    "tox.tox_env.errors.fail": "https://tox.wiki/en/stable/plugin/api.html#tox.tox_env.errors.Fail",
     "tox.tox_env.info": "https://tox.wiki/en/stable/plugin/api.html",
     "tox.tox_env.info.info": "https://tox.wiki/en/stable/plugin/api.html#tox.tox_env.info.Info",
     "tox.tox_env.info.info.compare": "https://tox.wiki/en/stable/plugin/api.html#tox.tox_env.info.Info.compare",

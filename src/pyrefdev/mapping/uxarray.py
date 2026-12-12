@@ -1,4 +1,4 @@
-VERSION = "2026.10.1"
+VERSION = "2026.11.1"
 
 # fmt: off
 MAPPING = {
@@ -90,6 +90,7 @@ MAPPING = {
     "uxarray.grid.n_max_face_nodes": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.Grid.n_max_face_nodes.html#uxarray.Grid.n_max_face_nodes",
     "uxarray.grid.n_max_node_edges": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.Grid.n_max_node_edges.html#uxarray.Grid.n_max_node_edges",
     "uxarray.grid.n_max_node_faces": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.Grid.n_max_node_faces.html#uxarray.Grid.n_max_node_faces",
+    "uxarray.grid.n_max_node_nodes": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.Grid.n_max_node_nodes.html#uxarray.Grid.n_max_node_nodes",
     "uxarray.grid.n_node": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.Grid.n_node.html#uxarray.Grid.n_node",
     "uxarray.grid.n_nodes_per_face": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.Grid.n_nodes_per_face.html#uxarray.Grid.n_nodes_per_face",
     "uxarray.grid.neighborhood": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.Grid.neighborhood.html#uxarray.Grid.neighborhood",
@@ -154,6 +155,11 @@ MAPPING = {
     "uxarray.open_grid": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.open_grid.html#uxarray.open_grid",
     "uxarray.open_mfdataset": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.open_mfdataset.html#uxarray.open_mfdataset",
     "uxarray.open_multigrid": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.open_multigrid.html#uxarray.open_multigrid",
+    "uxarray.remap": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.remap.RemapWeights.html",
+    "uxarray.remap.remapweights": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.remap.RemapWeights.html#uxarray.remap.RemapWeights",
+    "uxarray.remap.remapweights.__init__": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.remap.RemapWeights.html#uxarray.remap.RemapWeights.__init__",
+    "uxarray.remap.weights": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.remap.RemapWeights.html",
+    "uxarray.remap.weights.remapweights": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.remap.RemapWeights.html#uxarray.remap.RemapWeights",
     "uxarray.tutorial.available_datasets": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.tutorial.available_datasets.html#uxarray.tutorial.available_datasets",
     "uxarray.tutorial.describe_dataset": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.tutorial.describe_dataset.html#uxarray.tutorial.describe_dataset",
     "uxarray.tutorial.file_path": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.tutorial.file_path.html#uxarray.tutorial.file_path",
@@ -181,6 +187,7 @@ MAPPING = {
     "uxarray.uxdataarray.gradient": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.UxDataArray.gradient.html#uxarray.UxDataArray.gradient",
     "uxarray.uxdataarray.integrate": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.UxDataArray.integrate.html#uxarray.UxDataArray.integrate",
     "uxarray.uxdataarray.isel": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.UxDataArray.isel.html#uxarray.UxDataArray.isel",
+    "uxarray.uxdataarray.laplacian": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.UxDataArray.laplacian.html#uxarray.UxDataArray.laplacian",
     "uxarray.uxdataarray.neighborhood": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.UxDataArray.neighborhood.html#uxarray.UxDataArray.neighborhood",
     "uxarray.uxdataarray.plot": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.UxDataArray.plot.html#uxarray.UxDataArray.plot",
     "uxarray.uxdataarray.plot.contour": "https://uxarray.readthedocs.io/en/stable/generated/uxarray.UxDataArray.plot.contour.html#uxarray.UxDataArray.plot.contour",

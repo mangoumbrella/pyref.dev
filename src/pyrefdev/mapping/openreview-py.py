@@ -1,4 +1,4 @@
-VERSION = "2.9.3"
+VERSION = "2.10.0"
 
 # fmt: off
 MAPPING = {
@@ -80,6 +80,7 @@ MAPPING = {
     "openreview.api.openreviewclient.get_pdf": "https://openreview-py.readthedocs.io/en/stable/api.html#openreview.api.OpenReviewClient.get_pdf",
     "openreview.api.openreviewclient.get_process_logs": "https://openreview-py.readthedocs.io/en/stable/api.html#openreview.api.OpenReviewClient.get_process_logs",
     "openreview.api.openreviewclient.get_profile": "https://openreview-py.readthedocs.io/en/stable/api.html#openreview.api.OpenReviewClient.get_profile",
+    "openreview.api.openreviewclient.get_profile_assertions": "https://openreview-py.readthedocs.io/en/stable/api.html#openreview.api.OpenReviewClient.get_profile_assertions",
     "openreview.api.openreviewclient.get_profile_document": "https://openreview-py.readthedocs.io/en/stable/api.html#openreview.api.OpenReviewClient.get_profile_document",
     "openreview.api.openreviewclient.get_profile_documents": "https://openreview-py.readthedocs.io/en/stable/api.html#openreview.api.OpenReviewClient.get_profile_documents",
     "openreview.api.openreviewclient.get_profiles": "https://openreview-py.readthedocs.io/en/stable/api.html#openreview.api.OpenReviewClient.get_profiles",
@@ -103,6 +104,7 @@ MAPPING = {
     "openreview.api.openreviewclient.post_note_edit": "https://openreview-py.readthedocs.io/en/stable/api.html#openreview.api.OpenReviewClient.post_note_edit",
     "openreview.api.openreviewclient.post_note_edit_as_guest": "https://openreview-py.readthedocs.io/en/stable/api.html#openreview.api.OpenReviewClient.post_note_edit_as_guest",
     "openreview.api.openreviewclient.post_profile": "https://openreview-py.readthedocs.io/en/stable/api.html#openreview.api.OpenReviewClient.post_profile",
+    "openreview.api.openreviewclient.post_profile_assertion": "https://openreview-py.readthedocs.io/en/stable/api.html#openreview.api.OpenReviewClient.post_profile_assertion",
     "openreview.api.openreviewclient.post_profile_document": "https://openreview-py.readthedocs.io/en/stable/api.html#openreview.api.OpenReviewClient.post_profile_document",
     "openreview.api.openreviewclient.post_tag": "https://openreview-py.readthedocs.io/en/stable/api.html#openreview.api.OpenReviewClient.post_tag",
     "openreview.api.openreviewclient.post_tags": "https://openreview-py.readthedocs.io/en/stable/api.html#openreview.api.OpenReviewClient.post_tags",
@@ -253,6 +255,7 @@ MAPPING = {
     "openreview.tools.overwrite_pdf": "https://openreview-py.readthedocs.io/en/stable/api.html#openreview.tools.overwrite_pdf",
     "openreview.tools.percentile": "https://openreview-py.readthedocs.io/en/stable/api.html#openreview.tools.percentile",
     "openreview.tools.post_bulk_edges": "https://openreview-py.readthedocs.io/en/stable/api.html#openreview.tools.post_bulk_edges",
+    "openreview.tools.post_bulk_edges_from_iterator": "https://openreview-py.readthedocs.io/en/stable/api.html#openreview.tools.post_bulk_edges_from_iterator",
     "openreview.tools.post_bulk_tags": "https://openreview-py.readthedocs.io/en/stable/api.html#openreview.tools.post_bulk_tags",
     "openreview.tools.recruit_reviewer": "https://openreview-py.readthedocs.io/en/stable/api.html#openreview.tools.recruit_reviewer",
     "openreview.tools.recruit_user": "https://openreview-py.readthedocs.io/en/stable/api.html#openreview.tools.recruit_user",

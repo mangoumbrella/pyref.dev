@@ -1,4 +1,4 @@
-VERSION = "2.6.2"
+VERSION = "2.6.3"
 
 # fmt: off
 MAPPING = {
@@ -448,6 +448,7 @@ MAPPING = {
     "rigour.names.name.symbols": "https://rigour.followthemoney.tech/names/#rigour.names.Name.symbols",
     "rigour.names.name.tag": "https://rigour.followthemoney.tech/names/#rigour.names.Name.tag",
     "rigour.names.name.tag_text": "https://rigour.followthemoney.tech/names/#rigour.names.Name.tag_text",
+    "rigour.names.name_split_phrases": "https://rigour.followthemoney.tech/names/#rigour.names.name_split_phrases",
     "rigour.names.namepart": "https://rigour.followthemoney.tech/names/#rigour.names.NamePart",
     "rigour.names.namepart.__doc__": "https://rigour.followthemoney.tech/names/#rigour.names.NamePart.__doc__",
     "rigour.names.namepart.__eq__": "https://rigour.followthemoney.tech/names/#rigour.names.NamePart.__eq__",
@@ -558,6 +559,7 @@ MAPPING = {
     "rigour.names.span.symbol": "https://rigour.followthemoney.tech/names/#rigour.names.Span.symbol",
     "rigour.names.split_phrases": "https://rigour.followthemoney.tech/names/",
     "rigour.names.split_phrases.contains_split_phrase": "https://rigour.followthemoney.tech/names/#rigour.names.contains_split_phrase",
+    "rigour.names.split_phrases.name_split_phrases": "https://rigour.followthemoney.tech/names/#rigour.names.name_split_phrases",
     "rigour.names.symbol": "https://rigour.followthemoney.tech/names/",
     "rigour.names.Symbol": "https://rigour.followthemoney.tech/names/#rigour.names.Symbol",
     "rigour.names.symbol.__doc__": "https://rigour.followthemoney.tech/names/#rigour.names.Symbol.__doc__",

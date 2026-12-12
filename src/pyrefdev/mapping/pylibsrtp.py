@@ -1,4 +1,4 @@
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 
 # fmt: off
 MAPPING = {
@@ -6,6 +6,7 @@ MAPPING = {
     "pylibsrtp.error": "https://pylibsrtp.readthedocs.io/en/latest/api.html#pylibsrtp.Error",
     "pylibsrtp.policy": "https://pylibsrtp.readthedocs.io/en/latest/api.html#pylibsrtp.Policy",
     "pylibsrtp.policy.allow_repeat_tx": "https://pylibsrtp.readthedocs.io/en/latest/api.html#pylibsrtp.Policy.allow_repeat_tx",
+    "pylibsrtp.policy.cryptex_supported": "https://pylibsrtp.readthedocs.io/en/latest/api.html#pylibsrtp.Policy.CRYPTEX_SUPPORTED",
     "pylibsrtp.policy.key": "https://pylibsrtp.readthedocs.io/en/latest/api.html#pylibsrtp.Policy.key",
     "pylibsrtp.policy.srtp_profile": "https://pylibsrtp.readthedocs.io/en/latest/api.html#pylibsrtp.Policy.srtp_profile",
     "pylibsrtp.policy.srtp_profile_aead_aes_128_gcm": "https://pylibsrtp.readthedocs.io/en/latest/api.html#pylibsrtp.Policy.SRTP_PROFILE_AEAD_AES_128_GCM",
@@ -18,6 +19,7 @@ MAPPING = {
     "pylibsrtp.policy.ssrc_type": "https://pylibsrtp.readthedocs.io/en/latest/api.html#pylibsrtp.Policy.ssrc_type",
     "pylibsrtp.policy.ssrc_undefined": "https://pylibsrtp.readthedocs.io/en/latest/api.html#pylibsrtp.Policy.SSRC_UNDEFINED",
     "pylibsrtp.policy.ssrc_value": "https://pylibsrtp.readthedocs.io/en/latest/api.html#pylibsrtp.Policy.ssrc_value",
+    "pylibsrtp.policy.use_cryptex": "https://pylibsrtp.readthedocs.io/en/latest/api.html#pylibsrtp.Policy.use_cryptex",
     "pylibsrtp.policy.window_size": "https://pylibsrtp.readthedocs.io/en/latest/api.html#pylibsrtp.Policy.window_size",
     "pylibsrtp.session": "https://pylibsrtp.readthedocs.io/en/latest/api.html#pylibsrtp.Session",
     "pylibsrtp.session.add_stream": "https://pylibsrtp.readthedocs.io/en/latest/api.html#pylibsrtp.Session.add_stream",

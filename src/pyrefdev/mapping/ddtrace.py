@@ -1,4 +1,4 @@
-VERSION = "4.17.0"
+VERSION = "4.17.2"
 
 # fmt: off
 MAPPING = {
@@ -28,6 +28,7 @@ MAPPING = {
     "ddtrace.contrib.internal.aws_durable_execution_sdk_python": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.aws_durable_execution_sdk_python",
     "ddtrace.contrib.internal.aws_lambda": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.aws_lambda",
     "ddtrace.contrib.internal.aws_lambda.dd_apm_flush_deadline_milliseconds": "https://ddtrace.readthedocs.io/en/stable/integrations.html#ddtrace.contrib.internal.aws_lambda.DD_APM_FLUSH_DEADLINE_MILLISECONDS",
+    "ddtrace.contrib.internal.aws_sdk_bedrock_runtime": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.aws_sdk_bedrock_runtime",
     "ddtrace.contrib.internal.azure_cosmos": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.azure_cosmos",
     "ddtrace.contrib.internal.azure_durable_functions": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.azure_durable_functions",
     "ddtrace.contrib.internal.azure_functions": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.azure_functions",
@@ -41,6 +42,7 @@ MAPPING = {
     "ddtrace.contrib.internal.dogpile_cache": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.dogpile_cache",
     "ddtrace.contrib.internal.dramatiq": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.dramatiq",
     "ddtrace.contrib.internal.elasticsearch": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.elasticsearch",
+    "ddtrace.contrib.internal.elevenlabs": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.elevenlabs",
     "ddtrace.contrib.internal.fastapi": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.fastapi",
     "ddtrace.contrib.internal.flask": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.flask",
     "ddtrace.contrib.internal.futures": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.futures",
@@ -81,9 +83,7 @@ MAPPING = {
     "ddtrace.contrib.internal.pymysql": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.pymysql",
     "ddtrace.contrib.internal.pynamodb": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.pynamodb",
     "ddtrace.contrib.internal.pyodbc": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.pyodbc",
-    "ddtrace.contrib.internal.pytest": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.pytest",
     "ddtrace.contrib.internal.pytest_bdd": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.pytest_bdd",
-    "ddtrace.contrib.internal.pytest_benchmark": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.pytest_benchmark",
     "ddtrace.contrib.internal.ray": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.ray",
     "ddtrace.contrib.internal.redis": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.redis",
     "ddtrace.contrib.internal.rediscluster": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.rediscluster",
@@ -97,6 +97,7 @@ MAPPING = {
     "ddtrace.contrib.internal.subprocess": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.subprocess",
     "ddtrace.contrib.internal.tornado": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.tornado",
     "ddtrace.contrib.internal.trio": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.trio",
+    "ddtrace.contrib.internal.typesafe": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.typesafe",
     "ddtrace.contrib.internal.unittest": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.unittest",
     "ddtrace.contrib.internal.urllib": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.urllib",
     "ddtrace.contrib.internal.urllib3": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.contrib.internal.urllib3",
@@ -126,6 +127,11 @@ MAPPING = {
     "ddtrace.runtime.runtimemetrics.disable": "https://ddtrace.readthedocs.io/en/stable/api.html#ddtrace.runtime.RuntimeMetrics.disable",
     "ddtrace.runtime.runtimemetrics.enable": "https://ddtrace.readthedocs.io/en/stable/api.html#ddtrace.runtime.RuntimeMetrics.enable",
     "ddtrace.sourcecode": "https://ddtrace.readthedocs.io/en/stable/api.html#module-ddtrace.sourcecode",
+    "ddtrace.testing": "https://ddtrace.readthedocs.io/en/stable/integrations.html",
+    "ddtrace.testing.internal": "https://ddtrace.readthedocs.io/en/stable/integrations.html",
+    "ddtrace.testing.internal.pytest": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.testing.internal.pytest",
+    "ddtrace.testing.internal.pytest.benchmark": "https://ddtrace.readthedocs.io/en/stable/integrations.html#module-ddtrace.testing.internal.pytest.benchmark",
+    "ddtrace.testing.internal.pytest.dd_service": "https://ddtrace.readthedocs.io/en/stable/integrations.html#ddtrace.testing.internal.pytest.DD_SERVICE",
     "ddtrace.trace": "https://ddtrace.readthedocs.io/en/stable/api.html",
     "ddtrace.trace.context": "https://ddtrace.readthedocs.io/en/stable/api.html#ddtrace.trace.Context",
     "ddtrace.trace.context.copy": "https://ddtrace.readthedocs.io/en/stable/api.html#ddtrace.trace.Context.copy",

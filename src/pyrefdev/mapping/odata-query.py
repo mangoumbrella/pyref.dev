@@ -1,4 +1,4 @@
-VERSION = "0.11.0"
+VERSION = "1.0.1"
 
 # fmt: off
 MAPPING = {
@@ -82,6 +82,11 @@ MAPPING = {
     "odata_query.ast.null": "https://odata-query.readthedocs.io/en/stable/api/odata_query.ast.html#odata_query.ast.Null",
     "odata_query.ast.null.py_val": "https://odata-query.readthedocs.io/en/stable/api/odata_query.ast.html#odata_query.ast.Null.py_val",
     "odata_query.ast.or": "https://odata-query.readthedocs.io/en/stable/api/odata_query.ast.html#odata_query.ast.Or",
+    "odata_query.ast.orderby": "https://odata-query.readthedocs.io/en/stable/api/odata_query.ast.html#odata_query.ast.OrderBy",
+    "odata_query.ast.orderby.items": "https://odata-query.readthedocs.io/en/stable/api/odata_query.ast.html#odata_query.ast.OrderBy.items",
+    "odata_query.ast.orderbyitem": "https://odata-query.readthedocs.io/en/stable/api/odata_query.ast.html#odata_query.ast.OrderByItem",
+    "odata_query.ast.orderbyitem.ascending": "https://odata-query.readthedocs.io/en/stable/api/odata_query.ast.html#odata_query.ast.OrderByItem.ascending",
+    "odata_query.ast.orderbyitem.expression": "https://odata-query.readthedocs.io/en/stable/api/odata_query.ast.html#odata_query.ast.OrderByItem.expression",
     "odata_query.ast.string": "https://odata-query.readthedocs.io/en/stable/api/odata_query.ast.html#odata_query.ast.String",
     "odata_query.ast.string.py_val": "https://odata-query.readthedocs.io/en/stable/api/odata_query.ast.html#odata_query.ast.String.py_val",
     "odata_query.ast.string.val": "https://odata-query.readthedocs.io/en/stable/api/odata_query.ast.html#odata_query.ast.String.val",
@@ -117,6 +122,8 @@ MAPPING = {
     "odata_query.exceptions.argumenttypeexception": "https://odata-query.readthedocs.io/en/stable/api/odata_query.exceptions.html#odata_query.exceptions.ArgumentTypeException",
     "odata_query.exceptions.functioncallexception": "https://odata-query.readthedocs.io/en/stable/api/odata_query.exceptions.html#odata_query.exceptions.FunctionCallException",
     "odata_query.exceptions.invalidfieldexception": "https://odata-query.readthedocs.io/en/stable/api/odata_query.exceptions.html#odata_query.exceptions.InvalidFieldException",
+    "odata_query.exceptions.invalidorderbyexception": "https://odata-query.readthedocs.io/en/stable/api/odata_query.exceptions.html#odata_query.exceptions.InvalidOrderByException",
+    "odata_query.exceptions.invalidqueryoptionexception": "https://odata-query.readthedocs.io/en/stable/api/odata_query.exceptions.html#odata_query.exceptions.InvalidQueryOptionException",
     "odata_query.exceptions.odataexception": "https://odata-query.readthedocs.io/en/stable/api/odata_query.exceptions.html#odata_query.exceptions.ODataException",
     "odata_query.exceptions.odatasyntaxerror": "https://odata-query.readthedocs.io/en/stable/api/odata_query.exceptions.html#odata_query.exceptions.ODataSyntaxError",
     "odata_query.exceptions.parsingexception": "https://odata-query.readthedocs.io/en/stable/api/odata_query.exceptions.html#odata_query.exceptions.ParsingException",
@@ -137,6 +144,7 @@ MAPPING = {
     "odata_query.grammar.odataparser.error": "https://odata-query.readthedocs.io/en/stable/api/odata_query.grammar.html#odata_query.grammar.ODataParser.error",
     "odata_query.grammar.odataparser.precedence": "https://odata-query.readthedocs.io/en/stable/api/odata_query.grammar.html#odata_query.grammar.ODataParser.precedence",
     "odata_query.grammar.odataparser.tokens": "https://odata-query.readthedocs.io/en/stable/api/odata_query.grammar.html#odata_query.grammar.ODataParser.tokens",
+    "odata_query.grammar.parse_orderby": "https://odata-query.readthedocs.io/en/stable/api/odata_query.grammar.html#odata_query.grammar.parse_orderby",
     "odata_query.rewrite": "https://odata-query.readthedocs.io/en/stable/api/odata_query.rewrite.html#module-odata_query.rewrite",
     "odata_query.rewrite.aliasrewriter": "https://odata-query.readthedocs.io/en/stable/working-with-ast.html#odata_query.rewrite.AliasRewriter",
     "odata_query.rewrite.identifierstripper": "https://odata-query.readthedocs.io/en/stable/api/odata_query.rewrite.html#odata_query.rewrite.IdentifierStripper",
@@ -148,6 +156,8 @@ MAPPING = {
     "odata_query.sql.athena.clean_athena_identifier": "https://odata-query.readthedocs.io/en/stable/api/odata_query.sql.athena.html#odata_query.sql.athena.clean_athena_identifier",
     "odata_query.sql.base": "https://odata-query.readthedocs.io/en/stable/api/odata_query.sql.base.html#module-odata_query.sql.base",
     "odata_query.sql.base.asttosqlvisitor": "https://odata-query.readthedocs.io/en/stable/sql.html#odata_query.sql.base.AstToSqlVisitor",
+    "odata_query.sql.base.asttosqlvisitor.paging_clause": "https://odata-query.readthedocs.io/en/stable/api/odata_query.sql.base.html#odata_query.sql.base.AstToSqlVisitor.paging_clause",
+    "odata_query.sql.base.asttosqlvisitor.visit_orderby": "https://odata-query.readthedocs.io/en/stable/api/odata_query.sql.base.html#odata_query.sql.base.AstToSqlVisitor.visit_OrderBy",
     "odata_query.sql.sqlite": "https://odata-query.readthedocs.io/en/stable/api/odata_query.sql.sqlite.html#module-odata_query.sql.sqlite",
     "odata_query.sql.sqlite.asttosqlitesqlvisitor": "https://odata-query.readthedocs.io/en/stable/sql.html#odata_query.sql.sqlite.AstToSqliteSqlVisitor",
     "odata_query.sqlalchemy": "https://odata-query.readthedocs.io/en/stable/api/odata_query.sqlalchemy.html#module-odata_query.sqlalchemy",
@@ -209,6 +219,9 @@ MAPPING = {
     "odata_query.sqlalchemy.functions_ext.upper.name": "https://odata-query.readthedocs.io/en/stable/api/odata_query.sqlalchemy.functions_ext.html#odata_query.sqlalchemy.functions_ext.upper.name",
     "odata_query.sqlalchemy.functions_ext.upper.package": "https://odata-query.readthedocs.io/en/stable/api/odata_query.sqlalchemy.functions_ext.html#odata_query.sqlalchemy.functions_ext.upper.package",
     "odata_query.sqlalchemy.functions_ext.upper.type": "https://odata-query.readthedocs.io/en/stable/api/odata_query.sqlalchemy.functions_ext.html#odata_query.sqlalchemy.functions_ext.upper.type",
+    "odata_query.sqlalchemy.ordering_ext": "https://odata-query.readthedocs.io/en/stable/api/odata_query.sqlalchemy.ordering_ext.html#module-odata_query.sqlalchemy.ordering_ext",
+    "odata_query.sqlalchemy.ordering_ext.specordering": "https://odata-query.readthedocs.io/en/stable/api/odata_query.sqlalchemy.ordering_ext.html#odata_query.sqlalchemy.ordering_ext.SpecOrdering",
+    "odata_query.sqlalchemy.ordering_ext.specordering.inherit_cache": "https://odata-query.readthedocs.io/en/stable/api/odata_query.sqlalchemy.ordering_ext.html#odata_query.sqlalchemy.ordering_ext.SpecOrdering.inherit_cache",
     "odata_query.sqlalchemy.orm": "https://odata-query.readthedocs.io/en/stable/api/odata_query.sqlalchemy.orm.html#module-odata_query.sqlalchemy.orm",
     "odata_query.sqlalchemy.orm.asttosqlalchemyormvisitor": "https://odata-query.readthedocs.io/en/stable/working-with-ast.html#odata_query.sqlalchemy.orm.AstToSqlAlchemyOrmVisitor",
     "odata_query.sqlalchemy.shorthand": "https://odata-query.readthedocs.io/en/stable/api/odata_query.sqlalchemy.shorthand.html#module-odata_query.sqlalchemy.shorthand",
@@ -220,6 +233,7 @@ MAPPING = {
     "odata_query.typing.typecheck": "https://odata-query.readthedocs.io/en/stable/api/odata_query.typing.html#odata_query.typing.typecheck",
     "odata_query.utils": "https://odata-query.readthedocs.io/en/stable/api/odata_query.utils.html#module-odata_query.utils",
     "odata_query.utils.expression_relative_to_identifier": "https://odata-query.readthedocs.io/en/stable/api/odata_query.utils.html#odata_query.utils.expression_relative_to_identifier",
+    "odata_query.utils.validate_top_and_skip": "https://odata-query.readthedocs.io/en/stable/api/odata_query.utils.html#odata_query.utils.validate_top_and_skip",
     "odata_query.visitor": "https://odata-query.readthedocs.io/en/stable/api/odata_query.visitor.html#module-odata_query.visitor",
     "odata_query.visitor.iter_dataclass_fields": "https://odata-query.readthedocs.io/en/stable/api/odata_query.visitor.html#odata_query.visitor.iter_dataclass_fields",
     "odata_query.visitor.nodetransformer": "https://odata-query.readthedocs.io/en/stable/api/odata_query.visitor.html#odata_query.visitor.NodeTransformer",

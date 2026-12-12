@@ -1,4 +1,4 @@
-VERSION = "0.12.0"
+VERSION = "0.13.3"
 
 # fmt: off
 MAPPING = {
@@ -14,6 +14,7 @@ MAPPING = {
     "xcomponent.component": "https://mardiros.github.io/xcomponent/develop/xcomponent/xcomponent.html#xcomponent.Component",
     "xcomponent.extract_xcomponent": "https://mardiros.github.io/xcomponent/develop/xcomponent/xcomponent.html#xcomponent.extract_xcomponent",
     "xcomponent.function": "https://mardiros.github.io/xcomponent/develop/xcomponent/xcomponent.html#xcomponent.Function",
+    "xcomponent.markup": "https://mardiros.github.io/xcomponent/develop/xcomponent/xcomponent.html#xcomponent.Markup",
     "xcomponent.service": "https://mardiros.github.io/xcomponent/develop/xcomponent/xcomponent.service.html#module-xcomponent.service",
     "xcomponent.service.catalog": "https://mardiros.github.io/xcomponent/develop/xcomponent/xcomponent.service.catalog.html#module-xcomponent.service.catalog",
     "xcomponent.service.catalog.catalog": "https://mardiros.github.io/xcomponent/develop/xcomponent/xcomponent.service.catalog.html#xcomponent.service.catalog.Catalog",
@@ -25,6 +26,7 @@ MAPPING = {
     "xcomponent.service.catalog.function": "https://mardiros.github.io/xcomponent/develop/xcomponent/xcomponent.service.catalog.html#xcomponent.service.catalog.Function",
     "xcomponent.xcore": "https://mardiros.github.io/xcomponent/develop/xcomponent/xcomponent.xcore.html#module-xcomponent.xcore",
     "xcomponent.xcore.extract_expr_i18n_messages": "https://mardiros.github.io/xcomponent/develop/xcomponent/xcomponent.xcore.html#xcomponent.xcore.extract_expr_i18n_messages",
+    "xcomponent.xcore.markup": "https://mardiros.github.io/xcomponent/develop/xcomponent/xcomponent.xcore.html#xcomponent.xcore.Markup",
     "xcomponent.xcore.nodetype": "https://mardiros.github.io/xcomponent/develop/xcomponent/xcomponent.xcore.html#xcomponent.xcore.NodeType",
     "xcomponent.xcore.parse_markup": "https://mardiros.github.io/xcomponent/develop/xcomponent/xcomponent.xcore.html#xcomponent.xcore.parse_markup",
     "xcomponent.xcore.xcatalog": "https://mardiros.github.io/xcomponent/develop/xcomponent/xcomponent.xcore.html#xcomponent.xcore.XCatalog",

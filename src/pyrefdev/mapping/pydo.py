@@ -1,4 +1,4 @@
-VERSION = "0.47.0"
+VERSION = "0.49.0"
 
 # fmt: off
 MAPPING = {
@@ -1702,6 +1702,7 @@ MAPPING = {
     "pydo.aio.operations.microvmsoperations.get_console": "https://pydo.readthedocs.io/en/stable/pydo.aio.operations.html#pydo.aio.operations.MicrovmsOperations.get_console",
     "pydo.aio.operations.microvmsoperations.get_file": "https://pydo.readthedocs.io/en/stable/pydo.aio.operations.html#pydo.aio.operations.MicrovmsOperations.get_file",
     "pydo.aio.operations.microvmsoperations.get_options": "https://pydo.readthedocs.io/en/stable/pydo.aio.operations.html#pydo.aio.operations.MicrovmsOperations.get_options",
+    "pydo.aio.operations.microvmsoperations.get_port_forward": "https://pydo.readthedocs.io/en/stable/pydo.aio.operations.html#pydo.aio.operations.MicrovmsOperations.get_port_forward",
     "pydo.aio.operations.microvmsoperations.list": "https://pydo.readthedocs.io/en/stable/pydo.aio.operations.html#pydo.aio.operations.MicrovmsOperations.list",
     "pydo.aio.operations.microvmsoperations.post_pause": "https://pydo.readthedocs.io/en/stable/pydo.aio.operations.html#pydo.aio.operations.MicrovmsOperations.post_pause",
     "pydo.aio.operations.microvmsoperations.post_resume": "https://pydo.readthedocs.io/en/stable/pydo.aio.operations.html#pydo.aio.operations.MicrovmsOperations.post_resume",
@@ -2976,6 +2977,7 @@ MAPPING = {
     "pydo.operations.microvmsoperations.get_console": "https://pydo.readthedocs.io/en/stable/pydo.operations.html#pydo.operations.MicrovmsOperations.get_console",
     "pydo.operations.microvmsoperations.get_file": "https://pydo.readthedocs.io/en/stable/pydo.operations.html#pydo.operations.MicrovmsOperations.get_file",
     "pydo.operations.microvmsoperations.get_options": "https://pydo.readthedocs.io/en/stable/pydo.operations.html#pydo.operations.MicrovmsOperations.get_options",
+    "pydo.operations.microvmsoperations.get_port_forward": "https://pydo.readthedocs.io/en/stable/pydo.operations.html#pydo.operations.MicrovmsOperations.get_port_forward",
     "pydo.operations.microvmsoperations.list": "https://pydo.readthedocs.io/en/stable/pydo.operations.html#pydo.operations.MicrovmsOperations.list",
     "pydo.operations.microvmsoperations.post_pause": "https://pydo.readthedocs.io/en/stable/pydo.operations.html#pydo.operations.MicrovmsOperations.post_pause",
     "pydo.operations.microvmsoperations.post_resume": "https://pydo.readthedocs.io/en/stable/pydo.operations.html#pydo.operations.MicrovmsOperations.post_resume",

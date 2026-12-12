@@ -1,4 +1,4 @@
-VERSION = "1.0.0"
+VERSION = "2.0.1"
 
 # fmt: off
 MAPPING = {
@@ -12,15 +12,18 @@ MAPPING = {
     "cookie_consent.models.cookie": "https://django-cookie-consent.readthedocs.io/en/stable/reference/api_models.html#cookie_consent.models.Cookie",
     "cookie_consent.models.cookie.doesnotexist": "https://django-cookie-consent.readthedocs.io/en/stable/reference/api_models.html#cookie_consent.models.Cookie.DoesNotExist",
     "cookie_consent.models.cookie.multipleobjectsreturned": "https://django-cookie-consent.readthedocs.io/en/stable/reference/api_models.html#cookie_consent.models.Cookie.MultipleObjectsReturned",
+    "cookie_consent.models.cookie.notupdated": "https://django-cookie-consent.readthedocs.io/en/stable/reference/api_models.html#cookie_consent.models.Cookie.NotUpdated",
     "cookie_consent.models.cookie.save": "https://django-cookie-consent.readthedocs.io/en/stable/reference/api_models.html#cookie_consent.models.Cookie.save",
     "cookie_consent.models.cookiegroup": "https://django-cookie-consent.readthedocs.io/en/stable/reference/api_models.html#cookie_consent.models.CookieGroup",
     "cookie_consent.models.cookiegroup.doesnotexist": "https://django-cookie-consent.readthedocs.io/en/stable/reference/api_models.html#cookie_consent.models.CookieGroup.DoesNotExist",
     "cookie_consent.models.cookiegroup.multipleobjectsreturned": "https://django-cookie-consent.readthedocs.io/en/stable/reference/api_models.html#cookie_consent.models.CookieGroup.MultipleObjectsReturned",
+    "cookie_consent.models.cookiegroup.notupdated": "https://django-cookie-consent.readthedocs.io/en/stable/reference/api_models.html#cookie_consent.models.CookieGroup.NotUpdated",
     "cookie_consent.models.cookiegroup.save": "https://django-cookie-consent.readthedocs.io/en/stable/reference/api_models.html#cookie_consent.models.CookieGroup.save",
     "cookie_consent.models.cookiegroupdict": "https://django-cookie-consent.readthedocs.io/en/stable/reference/api_models.html#cookie_consent.models.CookieGroupDict",
     "cookie_consent.models.logitem": "https://django-cookie-consent.readthedocs.io/en/stable/reference/api_models.html#cookie_consent.models.LogItem",
     "cookie_consent.models.logitem.doesnotexist": "https://django-cookie-consent.readthedocs.io/en/stable/reference/api_models.html#cookie_consent.models.LogItem.DoesNotExist",
     "cookie_consent.models.logitem.multipleobjectsreturned": "https://django-cookie-consent.readthedocs.io/en/stable/reference/api_models.html#cookie_consent.models.LogItem.MultipleObjectsReturned",
+    "cookie_consent.models.logitem.notupdated": "https://django-cookie-consent.readthedocs.io/en/stable/reference/api_models.html#cookie_consent.models.LogItem.NotUpdated",
     "cookie_consent.templatetags": "https://django-cookie-consent.readthedocs.io/en/stable/reference/api_templatetags.html",
     "cookie_consent.templatetags.cookie_consent_tags": "https://django-cookie-consent.readthedocs.io/en/stable/reference/api_templatetags.html#module-cookie_consent.templatetags.cookie_consent_tags",
     "cookie_consent.templatetags.cookie_consent_tags.all_cookie_groups": "https://django-cookie-consent.readthedocs.io/en/stable/reference/api_templatetags.html#cookie_consent.templatetags.cookie_consent_tags.all_cookie_groups",

@@ -147,6 +147,7 @@ MAPPING = {
     "optax.losses.huber_loss": "https://optax.readthedocs.io/en/latest/api/generated/optax.losses.huber_loss.html#optax.losses.huber_loss",
     "optax.losses.kl_divergence": "https://optax.readthedocs.io/en/latest/api/generated/optax.losses.kl_divergence.html#optax.losses.kl_divergence",
     "optax.losses.kl_divergence_with_log_targets": "https://optax.readthedocs.io/en/latest/api/generated/optax.losses.kl_divergence_with_log_targets.html#optax.losses.kl_divergence_with_log_targets",
+    "optax.losses.kl_divergence_with_logits": "https://optax.readthedocs.io/en/latest/api/generated/optax.losses.kl_divergence_with_logits.html#optax.losses.kl_divergence_with_logits",
     "optax.losses.l2_loss": "https://optax.readthedocs.io/en/latest/api/generated/optax.losses.l2_loss.html#optax.losses.l2_loss",
     "optax.losses.log_cosh": "https://optax.readthedocs.io/en/latest/api/generated/optax.losses.log_cosh.html#optax.losses.log_cosh",
     "optax.losses.make_fenchel_young_loss": "https://optax.readthedocs.io/en/latest/api/generated/optax.losses.make_fenchel_young_loss.html#optax.losses.make_fenchel_young_loss",

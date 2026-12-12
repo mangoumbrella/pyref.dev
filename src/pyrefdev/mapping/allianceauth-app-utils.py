@@ -1,4 +1,4 @@
-VERSION = "1.33.2"
+VERSION = "1.35.0"
 
 # fmt: off
 MAPPING = {
@@ -33,6 +33,7 @@ MAPPING = {
     "app_utils.datetime.ldap_timedelta_2_timedelta": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.datetime.ldap_timedelta_2_timedelta",
     "app_utils.datetime.timeuntil_str": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.datetime.timeuntil_str",
     "app_utils.django": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#module-app_utils.django",
+    "app_utils.django.add_permissions_to_user_by_name": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.django.add_permissions_to_user_by_name",
     "app_utils.django.admin_boolean_icon_html": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.django.admin_boolean_icon_html",
     "app_utils.django.app_labels": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.django.app_labels",
     "app_utils.django.permission_by_name": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.django.permission_by_name",
@@ -79,8 +80,13 @@ MAPPING = {
     "app_utils.testing.add_new_token": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.testing.add_new_token",
     "app_utils.testing.cachefake": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.testing.CacheFake",
     "app_utils.testing.cachefake.__init__": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.testing.CacheFake.__init__",
+    "app_utils.testing.cachefake.clear": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.testing.CacheFake.clear",
+    "app_utils.testing.cachefake.delete": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.testing.CacheFake.delete",
     "app_utils.testing.cachefake.entry": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.testing.CacheFake.Entry",
     "app_utils.testing.cachefake.entry.__init__": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.testing.CacheFake.Entry.__init__",
+    "app_utils.testing.cachefake.get": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.testing.CacheFake.get",
+    "app_utils.testing.cachefake.set": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.testing.CacheFake.set",
+    "app_utils.testing.cachefake.ttl": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.testing.CacheFake.ttl",
     "app_utils.testing.create_authgroup": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.testing.create_authgroup",
     "app_utils.testing.create_eve_character": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.testing.create_eve_character",
     "app_utils.testing.create_fake_user": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.testing.create_fake_user",
@@ -94,8 +100,6 @@ MAPPING = {
     "app_utils.testing.next_number": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.testing.next_number",
     "app_utils.testing.nosocketstestcase": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.testing.NoSocketsTestCase",
     "app_utils.testing.nosocketstestcase.guard": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.testing.NoSocketsTestCase.guard",
-    "app_utils.testing.nosocketstestcase.setupclass": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.testing.NoSocketsTestCase.setUpClass",
-    "app_utils.testing.nosocketstestcase.teardownclass": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.testing.NoSocketsTestCase.tearDownClass",
     "app_utils.testing.queryset_pks": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.testing.queryset_pks",
     "app_utils.testing.reset_celery_once_locks": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.testing.reset_celery_once_locks",
     "app_utils.testing.response_text": "https://allianceauth-app-utils.readthedocs.io/en/stable/api.html#app_utils.testing.response_text",

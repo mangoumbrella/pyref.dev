@@ -1,4 +1,4 @@
-VERSION = "0.152.0"
+VERSION = "1.0.0"
 
 # fmt: off
 MAPPING = {
@@ -27,6 +27,8 @@ MAPPING = {
     "django_components.app_settings.componentssettings.static_files_forbidden": "https://django-components.github.io/django-components/docs/reference/settings/#static_files_forbidden",
     "django_components.app_settings.componentssettings.tag_formatter": "https://django-components.github.io/django-components/docs/reference/settings/#tag_formatter",
     "django_components.app_settings.componentssettings.template_cache_size": "https://django-components.github.io/django-components/docs/reference/settings/#template_cache_size",
+    "django_components.app_settings.componentssettings.vars_cache_max_age": "https://django-components.github.io/django-components/docs/reference/settings/#vars_cache_max_age",
+    "django_components.app_settings.componentssettings.vars_cache_max_bytes": "https://django-components.github.io/django-components/docs/reference/settings/#vars_cache_max_bytes",
     "django_components.attributes": "https://django-components.github.io/django-components/docs/reference/template_tags/",
     "django_components.attributes.attrsnode": "https://django-components.github.io/django-components/docs/reference/template_tags/#attrs",
     "django_components.attributes.htmlattrsnode": "https://django-components.github.io/django-components/docs/reference/template_tags/#html_attrs",
@@ -299,6 +301,8 @@ MAPPING = {
     "django_components.componentssettings.static_files_forbidden": "https://django-components.github.io/django-components/docs/reference/api/#django_components.ComponentsSettings.static_files_forbidden",
     "django_components.componentssettings.tag_formatter": "https://django-components.github.io/django-components/docs/reference/api/#django_components.ComponentsSettings.tag_formatter",
     "django_components.componentssettings.template_cache_size": "https://django-components.github.io/django-components/docs/reference/api/#django_components.ComponentsSettings.template_cache_size",
+    "django_components.componentssettings.vars_cache_max_age": "https://django-components.github.io/django-components/docs/reference/api/#django_components.ComponentsSettings.vars_cache_max_age",
+    "django_components.componentssettings.vars_cache_max_bytes": "https://django-components.github.io/django-components/docs/reference/api/#django_components.ComponentsSettings.vars_cache_max_bytes",
     "django_components.componentvars": "https://django-components.github.io/django-components/docs/reference/api/#ComponentVars",
     "django_components.componentvars.args": "https://django-components.github.io/django-components/docs/reference/api/#django_components.ComponentVars.args",
     "django_components.componentvars.is_filled": "https://django-components.github.io/django-components/docs/reference/api/#django_components.ComponentVars.is_filled",
@@ -462,6 +466,7 @@ MAPPING = {
     "django_components.template_tag": "https://django-components.github.io/django-components/docs/reference/api/#template_tag",
     "django_components.testing": "https://django-components.github.io/django-components/docs/reference/testing_api/",
     "django_components.testing.djc_test": "https://django-components.github.io/django-components/docs/reference/testing_api/#djc_test",
+    "django_components.trustedattrname": "https://django-components.github.io/django-components/docs/reference/api/#TrustedAttrName",
     "django_components.urlroute": "https://django-components.github.io/django-components/docs/reference/extension_urls/#URLRoute",
     "django_components.urlroute.children": "https://django-components.github.io/django-components/docs/reference/extension_urls/#django_components.URLRoute.children",
     "django_components.urlroute.extra": "https://django-components.github.io/django-components/docs/reference/extension_urls/#django_components.URLRoute.extra",

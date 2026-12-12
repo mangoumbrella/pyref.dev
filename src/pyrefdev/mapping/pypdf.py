@@ -1,4 +1,4 @@
-VERSION = "7.1.1"
+VERSION = "7.3.0"
 
 # fmt: off
 MAPPING = {
@@ -124,11 +124,14 @@ MAPPING = {
     "pypdf.annotations.text": "https://pypdf.readthedocs.io/en/stable/modules/annotations.html#pypdf.annotations.Text",
     "pypdf.apply_configuration": "https://pypdf.readthedocs.io/en/stable/modules/configuration.html#pypdf.apply_configuration",
     "pypdf.configuration": "https://pypdf.readthedocs.io/en/stable/modules/configuration.html#pypdf.Configuration",
+    "pypdf.configuration.annotations_maximum_per_page": "https://pypdf.readthedocs.io/en/stable/modules/configuration.html#pypdf.Configuration.annotations_maximum_per_page",
     "pypdf.configuration.array_based_stream_maximum_output_length": "https://pypdf.readthedocs.io/en/stable/modules/configuration.html#pypdf.Configuration.array_based_stream_maximum_output_length",
     "pypdf.configuration.array_maximum_element_count": "https://pypdf.readthedocs.io/en/stable/modules/configuration.html#pypdf.Configuration.array_maximum_element_count",
     "pypdf.configuration.brotli_maximum_output_length": "https://pypdf.readthedocs.io/en/stable/modules/configuration.html#pypdf.Configuration.brotli_maximum_output_length",
     "pypdf.configuration.dictionary_maximum_element_count": "https://pypdf.readthedocs.io/en/stable/modules/configuration.html#pypdf.Configuration.dictionary_maximum_element_count",
     "pypdf.configuration.disable_legacy_handling": "https://pypdf.readthedocs.io/en/stable/modules/configuration.html#pypdf.Configuration.disable_legacy_handling",
+    "pypdf.configuration.embedded_files_maximum_count": "https://pypdf.readthedocs.io/en/stable/modules/configuration.html#pypdf.Configuration.embedded_files_maximum_count",
+    "pypdf.configuration.embedded_files_maximum_output_length": "https://pypdf.readthedocs.io/en/stable/modules/configuration.html#pypdf.Configuration.embedded_files_maximum_output_length",
     "pypdf.configuration.flate_maximum_columns": "https://pypdf.readthedocs.io/en/stable/modules/configuration.html#pypdf.Configuration.flate_maximum_columns",
     "pypdf.configuration.flate_maximum_row_length": "https://pypdf.readthedocs.io/en/stable/modules/configuration.html#pypdf.Configuration.flate_maximum_row_length",
     "pypdf.configuration.form_fields_maximum_depth": "https://pypdf.readthedocs.io/en/stable/modules/configuration.html#pypdf.Configuration.form_fields_maximum_depth",
@@ -155,6 +158,7 @@ MAPPING = {
     "pypdf.configuration.xform_maximum_invocations_per_extraction": "https://pypdf.readthedocs.io/en/stable/modules/configuration.html#pypdf.Configuration.xform_maximum_invocations_per_extraction",
     "pypdf.configuration.xmp_maximum_element_count": "https://pypdf.readthedocs.io/en/stable/modules/configuration.html#pypdf.Configuration.xmp_maximum_element_count",
     "pypdf.configuration.xmp_maximum_input_length": "https://pypdf.readthedocs.io/en/stable/modules/configuration.html#pypdf.Configuration.xmp_maximum_input_length",
+    "pypdf.configuration.xmp_maximum_nesting_depth": "https://pypdf.readthedocs.io/en/stable/modules/configuration.html#pypdf.Configuration.xmp_maximum_nesting_depth",
     "pypdf.configuration.zlib_maximum_output_length": "https://pypdf.readthedocs.io/en/stable/modules/configuration.html#pypdf.Configuration.zlib_maximum_output_length",
     "pypdf.configuration.zlib_maximum_recovery_input_length": "https://pypdf.readthedocs.io/en/stable/modules/configuration.html#pypdf.Configuration.zlib_maximum_recovery_input_length",
     "pypdf.constants": "https://pypdf.readthedocs.io/en/stable/modules/constants.html",

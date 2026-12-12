@@ -1,4 +1,4 @@
-VERSION = "2.12.1"
+VERSION = "2.12.4"
 
 # fmt: off
 MAPPING = {
@@ -8,6 +8,7 @@ MAPPING = {
     "pyotp.contrib.steam.steam": "https://pyauth.github.io/pyotp/index.html#pyotp.contrib.steam.Steam",
     "pyotp.contrib.steam.steam.generate_otp": "https://pyauth.github.io/pyotp/index.html#pyotp.contrib.steam.Steam.generate_otp",
     "pyotp.exceptions": "https://pyauth.github.io/pyotp/index.html#module-pyotp.exceptions",
+    "pyotp.exceptions.insecuresecretwarning": "https://pyauth.github.io/pyotp/index.html#pyotp.exceptions.InsecureSecretWarning",
     "pyotp.exceptions.otpverificationerror": "https://pyauth.github.io/pyotp/index.html#pyotp.exceptions.OTPVerificationError",
     "pyotp.exceptions.pyotperror": "https://pyauth.github.io/pyotp/index.html#pyotp.exceptions.PyOTPError",
     "pyotp.hotp": "https://pyauth.github.io/pyotp/index.html#module-pyotp.hotp",

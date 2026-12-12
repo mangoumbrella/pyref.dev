@@ -1,4 +1,4 @@
-VERSION = "26.0.0"
+VERSION = "26.1.0"
 
 # fmt: off
 MAPPING = {
@@ -137,9 +137,11 @@ MAPPING = {
     "nireports.reportlets.nuisance.plot_carpet": "https://nireports.readthedocs.io/en/stable/api/nireports.reportlets.nuisance.html#nireports.reportlets.nuisance.plot_carpet",
     "nireports.reportlets.nuisance.plot_dist": "https://nireports.readthedocs.io/en/stable/api/nireports.reportlets.nuisance.html#nireports.reportlets.nuisance.plot_dist",
     "nireports.reportlets.nuisance.plot_fd": "https://nireports.readthedocs.io/en/stable/api/nireports.reportlets.nuisance.html#nireports.reportlets.nuisance.plot_fd",
+    "nireports.reportlets.nuisance.plot_motion_overlay": "https://nireports.readthedocs.io/en/stable/api/nireports.reportlets.nuisance.html#nireports.reportlets.nuisance.plot_motion_overlay",
     "nireports.reportlets.nuisance.plot_qi2": "https://nireports.readthedocs.io/en/stable/api/nireports.reportlets.nuisance.html#nireports.reportlets.nuisance.plot_qi2",
     "nireports.reportlets.nuisance.plot_raincloud": "https://nireports.readthedocs.io/en/stable/api/nireports.reportlets.nuisance.html#nireports.reportlets.nuisance.plot_raincloud",
     "nireports.reportlets.nuisance.plot_vline": "https://nireports.readthedocs.io/en/stable/api/nireports.reportlets.nuisance.html#nireports.reportlets.nuisance.plot_vline",
+    "nireports.reportlets.nuisance.plot_volumewise_motion": "https://nireports.readthedocs.io/en/stable/api/nireports.reportlets.nuisance.html#nireports.reportlets.nuisance.plot_volumewise_motion",
     "nireports.reportlets.nuisance.spikesplot": "https://nireports.readthedocs.io/en/stable/api/nireports.reportlets.nuisance.html#nireports.reportlets.nuisance.spikesplot",
     "nireports.reportlets.surface": "https://nireports.readthedocs.io/en/stable/api/nireports.reportlets.surface.html#module-nireports.reportlets.surface",
     "nireports.reportlets.surface.cifti_surfaces_plot": "https://nireports.readthedocs.io/en/stable/api/nireports.reportlets.surface.html#nireports.reportlets.surface.cifti_surfaces_plot",
