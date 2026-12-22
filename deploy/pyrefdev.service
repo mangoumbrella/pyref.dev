@@ -14,8 +14,8 @@ Restart=always
 RestartSec=5
 # Serving from the prebuilt index takes ~85MB. The cap confines a memory
 # regression to this cgroup, so the OOM killer cannot pick sshd instead.
-MemoryHigh=320M
-MemoryMax=384M
+MemoryHigh=160M
+MemoryMax=200M
 StandardOutput=journal
 StandardError=journal
 SyslogIdentifier=pyref.dev
