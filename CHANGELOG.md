@@ -2,7 +2,9 @@
 
 ## [Unreleased]
 
-Nothing noticeable unreleased.
+- The web server now holds about 30MB of memory, down from about 100MB, and no
+  longer grows with the size of a search: the search page shows the 500
+  best-ranked results instead of every match.
 
 ## v2026.9
 

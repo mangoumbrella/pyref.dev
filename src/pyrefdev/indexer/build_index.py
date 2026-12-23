@@ -7,16 +7,13 @@ from pyrefdev import mapping
 from pyrefdev.config import console, SUPPORTED_PACKAGES
 
 
-# Bump to invalidate existing indexes when the schema changes.
-_SCHEMA_VERSION = 1
-
-
 _SCHEMA = """
 CREATE TABLE meta(key TEXT PRIMARY KEY, value TEXT NOT NULL);
 CREATE TABLE package(
     pypi TEXT PRIMARY KEY,
     version TEXT NOT NULL,
-    num_symbols INTEGER NOT NULL
+    num_symbols INTEGER NOT NULL,
+    index_url TEXT NOT NULL
 );
 CREATE TABLE symbol(
     id INTEGER PRIMARY KEY,
@@ -61,8 +58,14 @@ def build_index(output: Path | None = None, force: bool = False) -> None:
                 ((k, u, package) for k, u in package_info.mapping.items()),
             )
             connection.execute(
-                "INSERT INTO package(pypi, version, num_symbols) VALUES(?, ?, ?)",
-                (package, package_info.version, len(package_info.mapping)),
+                "INSERT INTO package(pypi, version, num_symbols, index_url) "
+                "VALUES(?, ?, ?, ?)",
+                (
+                    package,
+                    package_info.version,
+                    len(package_info.mapping),
+                    SUPPORTED_PACKAGES[package].index_url,
+                ),
             )
             total += len(package_info.mapping)
             _unload(package)
@@ -83,8 +86,12 @@ def build_index(output: Path | None = None, force: bool = False) -> None:
         INSERT INTO symbol_fts(rowid, key) SELECT id, key FROM symbol;
         """
     )
-    connection.execute(
-        "INSERT INTO meta(key, value) VALUES('fingerprint', ?)", (fingerprint,)
+    connection.executemany(
+        "INSERT INTO meta(key, value) VALUES(?, ?)",
+        [
+            ("fingerprint", fingerprint),
+            ("schema_version", str(mapping.SCHEMA_VERSION)),
+        ],
     )
     connection.commit()
     connection.execute("PRAGMA optimize")
@@ -103,7 +110,7 @@ def _source_fingerprint() -> str:
     compared by size and mtime, not content, to keep this fast enough to run
     before every start.
     """
-    digest = hashlib.sha256(str(_SCHEMA_VERSION).encode())
+    digest = hashlib.sha256(str(mapping.SCHEMA_VERSION).encode())
     digest.update(",".join(sorted(SUPPORTED_PACKAGES)).encode())
     sources = sorted(Path(mapping.__file__).parent.glob("*.py")) + [Path(__file__)]
     for path in sources:

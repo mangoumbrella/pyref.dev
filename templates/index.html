@@ -163,12 +163,7 @@
                         aria-label="Package"
                     >
                         <option value="">All Packages</option>
-                        {% for pkg in packages %}
-                        <option value="{{ pkg }}">
-                            {% if pkg == "python" %}Standard Library{% else %}{{
-                            pkg }}{% endif %}
-                        </option>
-                        {% endfor %}
+                        {{ package_options }}
                     </select>
                     <span class="select-caret" aria-hidden="true">▾</span>
                 </span>

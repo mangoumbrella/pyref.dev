@@ -8,14 +8,26 @@ StartLimitBurst=5
 [Service]
 User=root
 WorkingDirectory=/root/pyref.dev
-# Bind to localhost only - nginx will handle external traffic
-ExecStart=/root/.local/bin/uv run uvicorn pyrefdev.server:app --host=127.0.0.1 --port=8001
+# Bind to localhost only - nginx will handle external traffic.
+# The venv's interpreter is run directly: a `uv run` wrapper stays resident for
+# the life of the service and costs more memory than the server itself.
+# -OO drops docstrings, and the pure-asyncio loop is ~3MB lighter than uvloop.
+ExecStart=/root/pyref.dev/.venv/bin/python -OO -m uvicorn pyrefdev.server:app \
+    --host=127.0.0.1 --port=8001 --loop=asyncio --http=httptools --ws=none
 Restart=always
 RestartSec=5
-# Serving from the prebuilt index takes ~85MB. The cap confines a memory
-# regression to this cgroup, so the OOM killer cannot pick sshd instead.
-MemoryHigh=160M
-MemoryMax=200M
+# Keep glibc from holding on to freed memory over a long uptime: one arena
+# rather than one per thread, and large buffers (rendered pages) are mapped
+# individually so they go straight back to the OS when freed.
+Environment=MALLOC_ARENA_MAX=1
+Environment=MALLOC_MMAP_THRESHOLD_=65536
+Environment=MALLOC_TRIM_THRESHOLD_=65536
+# The server holds ~30MB however long it runs and whatever is searched for.
+# The rest of the allowance is page cache for the index, which the kernel
+# reclaims under pressure. The cap confines a memory regression to this
+# cgroup, so the OOM killer cannot pick sshd instead.
+MemoryHigh=64M
+MemoryMax=96M
 StandardOutput=journal
 StandardError=journal
 SyslogIdentifier=pyref.dev

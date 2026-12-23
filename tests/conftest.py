@@ -41,12 +41,9 @@ def sqlite_backend(small_index):
 @pytest.fixture(scope="session")
 def module_backend(small_packages):
     """The fallback backend, restricted to the same packages as `small_index`."""
-    original = mapping.SUPPORTED_PACKAGES
-    mapping.SUPPORTED_PACKAGES = small_packages
-    try:
+    with pytest.MonkeyPatch.context() as patch:
+        patch.setattr(mapping, "_supported_packages", lambda: small_packages)
         return mapping._ModuleBackend()
-    finally:
-        mapping.SUPPORTED_PACKAGES = original
 
 
 @pytest.fixture

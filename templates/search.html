@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Source+Code+Pro:wght@400;500;600;700&display=swap">
     <link rel="stylesheet" href="/static/styles.css?v=10">
-    <title>{% if symbol %}Search: {{ symbol }}{% else %}Search{% endif %} - pyref.dev</title>
+    <title>{{ title }} - pyref.dev</title>
     <script>
         // Applied before first paint so an explicit theme choice does not flash
         // the other theme.
@@ -41,9 +41,7 @@
             <span class="select-wrap">
                 <select name="package" class="package-select" aria-label="Package">
                     <option value="">All Packages</option>
-                    {% for pkg in packages %}
-                        <option value="{{ pkg }}" {% if pkg == selected_package %}selected{% endif %}>{% if pkg == "python" %}Standard Library{% else %}{{ pkg }}{% endif %}</option>
-                    {% endfor %}
+                    {{ package_options }}
                 </select>
                 <span class="select-caret" aria-hidden="true">▾</span>
             </span>
@@ -59,40 +57,7 @@
         </div>
     </header>
 
-    {% if symbol %}
-        <div class="results-count">
-            <span class="count">{{ "{:,}".format(results|length) }}</span> result{% if results|length != 1 %}s{% endif %} for &ldquo;{{ symbol }}&rdquo;{% if selected_package %} in {% if package_url %}<a href="{{ package_url }}" target="_blank" rel="noopener noreferrer">{% endif %}{% if selected_package == "python" %}Standard Library{% else %}{{ selected_package }}{% endif %}{% if package_url %}</a>{% endif %}{% endif %}
-        </div>
-
-        {% if results %}
-            <div class="results-list">
-                <ul class="results-columns">
-                    {% for result in results %}
-                        <li class="result-item{% if loop.index > 10 %} hidden-result{% endif %}">
-                            <a href="{{ result.url }}" class="result-symbol">{{ result.symbol }}</a>
-                            <button class="copy-button" onclick="copyToClipboard('pyref.dev/{{ result.symbol }}')" title="Copy pyref.dev link" aria-label="Copy pyref.dev link">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                                </svg>
-                            </button>
-                        </li>
-                    {% endfor %}
-                </ul>
-                {% if results|length > 10 %}
-                    <div class="show-more-container">
-                        <button class="show-more-button" onclick="showMoreResults()">
-                            Show {{ "{:,}".format(results|length - 10) }} more results
-                        </button>
-                    </div>
-                {% endif %}
-            </div>
-        {% else %}
-            <div class="no-results">
-                No symbols found matching &ldquo;{{ symbol }}&rdquo;
-            </div>
-        {% endif %}
-    {% endif %}
+    {{ results }}
 
     <!-- Notification popup -->
     <div id="notification" class="notification hidden">

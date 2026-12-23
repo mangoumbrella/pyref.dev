@@ -31,7 +31,6 @@ keywords = [
 requires-python = ">=3.11"
 dependencies = [
     "cyclopts>=3.19.0",
-    "jinja2>=3.1.6",
     "packaging>=25.0",
     "yib>=0.3.0",
 ]
@@ -45,7 +44,6 @@ Changelog = "https://github.com/mangoumbrella/pyref.dev/blob/main/CHANGELOG.md"
 [project.optional-dependencies]
 server = [
     "uvicorn[standard]>=0.34.2,<1",
-    "fastapi>=0.115.12,<1",
 ]
 indexer = [
     "rich>=14.0.0",
@@ -72,4 +70,5 @@ dev = [
     "ruff>=0.14.2",
     "uv>=0.9.8",
     "httpx2>=2.9.0",
+    "starlette>=0.46.2",
 ]
