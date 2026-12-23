@@ -27,6 +27,11 @@ _MIN_TRIGRAM_LENGTH = 3
 
 _LIKE_ESCAPE = "\\"
 
+# FTS5 allocates ~50KB per trigram in the phrase, so a 2000-character term
+# costs over 100MB. Only this much of a term goes through the trigram index,
+# which narrows the candidates to a handful; LIKE then checks the whole term.
+_MAX_FTS_TERM_LENGTH = 16
+
 # SQLite copies every page it reads into a per-connection cache, on top of the
 # copy the OS page cache already holds and can drop under pressure. Keep the
 # private copy small so the process's own footprint stays flat.
@@ -106,6 +111,13 @@ def _display_symbol(key: str, url: str) -> str:
     """Prefer the URL fragment's spelling, which carries the real symbol casing."""
     fragment = url.partition("#")[2]
     return fragment if fragment.lower() == key.lower() else key
+
+
+def _like_pattern(term: str) -> str:
+    """A LIKE pattern matching `term` anywhere, with its wildcards escaped."""
+    for character in (_LIKE_ESCAPE, "%", "_"):
+        term = term.replace(character, _LIKE_ESCAPE + character)
+    return f"%{term}%"
 
 
 def _ranking_key(term: str) -> Callable[[str], tuple]:
@@ -229,16 +241,17 @@ class _SqliteBackend:
                 "JOIN symbol s ON s.id = f.rowid WHERE f.key MATCH ?"
             )
             # A bare double quote would terminate the FTS string literal early.
-            params: list[str] = ['"' + term.replace('"', '""') + '"']
+            phrase = term[:_MAX_FTS_TERM_LENGTH].replace('"', '""')
+            params: list[str] = [f'"{phrase}"']
+            if len(term) > _MAX_FTS_TERM_LENGTH:
+                sql += f" AND s.key LIKE ? ESCAPE '{_LIKE_ESCAPE}'"
+                params.append(_like_pattern(term))
         else:
-            escaped = term
-            for character in (_LIKE_ESCAPE, "%", "_"):
-                escaped = escaped.replace(character, _LIKE_ESCAPE + character)
             sql = (
                 "SELECT s.key, s.url FROM symbol s "
                 f"WHERE s.key LIKE ? ESCAPE '{_LIKE_ESCAPE}'"
             )
-            params = [f"%{escaped}%"]
+            params = [_like_pattern(term)]
         if package:
             sql += " AND s.pypi = ?"
             params.append(package)
