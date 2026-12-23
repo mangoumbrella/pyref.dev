@@ -29,17 +29,12 @@ SEARCH_TERMS = [
 
 
 def raw(backend, term, package=""):
-    return [(r.symbol, r.url) for r in backend.search(term, package)]
+    return [(r.symbol, r.url) for r in backend.search(term, package, None).results]
 
 
 @pytest.mark.parametrize("term", SEARCH_TERMS)
 def test_search_matches_module_backend(sqlite_backend, module_backend, term):
-    """Both backends must agree on results and on their order.
-
-    The server ranks with a stable sort, so equal-ranked results keep the order
-    the backend returned them in. Matching raw order is what keeps the ranked
-    page identical.
-    """
+    """Both backends must agree on results and on their ranked order."""
     assert raw(sqlite_backend, term) == raw(module_backend, term)
 
 

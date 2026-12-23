@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 The project has several components:
 
-1. **Web Server** (`src/pyrefdev/server.py`): FastAPI application that serves redirects based on symbol lookup. `templates/index.html` is the landing page of the server, `static/styles.css` contains CSS styles
+1. **Web Server** (`src/pyrefdev/server.py`): Bare ASGI application (no web framework, to keep memory low) that serves redirects based on symbol lookup. `templates/index.html` is the landing page of the server, `static/styles.css` contains CSS styles
 2. **CLI Tool** (`src/pyrefdev/__main__.py`): Command-line interface that opens documentation in browser
 3. **Indexer** (`src/pyrefdev/indexer/`): Tools for crawling, parsing, and managing documentation mappings
 4. **Mapping System** (`src/pyrefdev/mapping/`): Individual Python files per package containing symbol-to-URL mappings
@@ -26,7 +26,7 @@ uv run pytest
 ### Run Web Server
 ```bash
 # Build the symbol index first; without it the server falls back to importing
-# every mapping module, which costs ~420MB of RSS instead of ~85MB.
+# every mapping module, which costs ~420MB of RSS instead of ~30MB.
 pyrefdev-indexer build-index
 uv run uvicorn pyrefdev.server:app --reload
 ```
@@ -93,4 +93,13 @@ pyrefdev-indexer parse-pypi      # Parse PyPI data and add new packages to confi
   `src/pyrefdev/mapping/` remain the source of truth; the index is a derived artifact.
   Deploys rebuild it explicitly (see README.md); the command is a no-op when the index
   already matches the mapping files, keyed off their names, sizes, and mtimes.
+- **Server memory**: the server is meant to hold ~30MB for months. Keep it that way:
+  - Do not import a web framework, a template engine, or `pyrefdev.config` from the
+    server's import path. Check with `python -X importtime -c "import pyrefdev.server"`.
+  - Never build a response whose size grows with the number of matches. Searches stream
+    from the index and keep only the best `MAX_SEARCH_RESULTS`.
+  - Do not add unbounded caches.
+- **Templates**: `templates/*.html` are plain HTML with `{{ name }}` placeholders that
+  `server.py` substitutes (values are escaped by the caller). There is no template engine,
+  so loops and conditionals live in `server.py`.
 - **CSS Cache Busting**: Whenever you modify `static/styles.css`, you must increment the `?v=` version parameter in all `templates/*.html` files to ensure browsers load the updated styles
