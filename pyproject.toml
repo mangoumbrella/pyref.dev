@@ -63,6 +63,11 @@ template = '''
 version = "{version}"
 '''
 
+[tool.uv]
+# Patched soupsieve releases (>=4.0) need Python 3.11.5+. Without this the lock
+# also carries a vulnerable soupsieve for 3.11.0 to 3.11.4.
+environments = ["python_full_version >= '3.11.5'"]
+
 [dependency-groups]
 dev = [
     "pytest>=8.4.1",
