@@ -17,31 +17,37 @@ jobs:
       - run: uv sync --locked --all-extras
       - run: uv run prek run --all-files
 
+  # One job per OS tests every Python version, so a run needs few runners.
+  # GitHub's macOS runners in particular are scarce.
   test:
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
         os: [macos-latest, ubuntu-latest, windows-latest]
-        python-version:
-          - "3.11"
-          - "3.12"
-          - "3.13"
-          - "3.14"
-          - "3.14t"
-          - "3.15"
-          - "3.15t"
+    env:
+      PYTHON_VERSIONS: "3.11 3.12 3.13 3.14 3.14t 3.15 3.15t"
     steps:
       - name: Install uv
         uses: astral-sh/setup-uv@v6
         with:
           version: "latest"
-          python-version: ${{ matrix.python-version }}
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
           persist-credentials: false
-      - name: Build pyrefdev
-        run: uv sync --locked --dev --all-extras
-      - name: Run pytest
-        run: uv run pytest
+      - name: Run pytest on every Python version
+        shell: bash
+        run: |
+          failed=""
+          for version in $PYTHON_VERSIONS; do
+            echo "::group::Python $version"
+            if ! uv run --locked --all-extras --python "$version" pytest; then
+              failed="$failed $version"
+            fi
+            echo "::endgroup::"
+          done
+          if [ -n "$failed" ]; then
+            echo "::error::Tests failed on Python$failed"
+            exit 1
+          fi
