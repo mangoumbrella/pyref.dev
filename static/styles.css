@@ -397,6 +397,10 @@ button {
     list-style: none;
 }
 
+.examples a {
+    overflow-wrap: anywhere;
+}
+
 .examples .prefix {
     color: var(--ink-faint);
 }

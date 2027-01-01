@@ -26,6 +26,15 @@ MAX_SEARCH_RESULTS = 500
 # How many results the search page shows before "Show more" is clicked.
 _VISIBLE_RESULTS = 10
 
+# Nothing is disallowed: crawlers have to fetch a search page to see whether it
+# is marked noindex.
+_ROBOTS_TXT = "User-agent: *\nDisallow:\n"
+
+# Browsers and crawlers request these unprompted. Without their own route they
+# are treated as symbols, and each one costs a search of the whole index.
+# iOS also asks for sized variants, such as /apple-touch-icon-120x120.png.
+_ICON_PATH = re.compile(r"/favicon\.ico|/apple-touch-icon[-\w]*\.png")
+
 _STATIC_DIR = Path("static")
 _TEMPLATE_DIR = Path("templates")
 
@@ -33,6 +42,10 @@ _TEMPLATE_DIR = Path("templates")
 # `_render`. Loops and conditionals are done in Python below: a template engine
 # would be the largest single import in this process.
 _PLACEHOLDER = re.compile(r"\{\{ (\w+) \}\}")
+
+# For search pages with nothing to show. They would be read as soft 404s, and
+# they echo whatever text a link puts in the URL, which invites spam.
+_NOINDEX = '<meta name="robots" content="noindex">'
 
 _RESULT_ITEM = """\
 <li class="result-item{hidden}">
@@ -188,6 +201,7 @@ def _search_page(symbol: str, package: str, found: mapping.SearchResults) -> Res
     return _render(
         "search.html",
         title=f"Search: {html.escape(symbol)}" if symbol else "Search",
+        robots="" if found.results else _NOINDEX,
         symbol=html.escape(symbol),
         package_options=options,
         results=_results_section(symbol, package, found),
@@ -259,6 +273,12 @@ async def _respond(scope) -> Response:
     lucky = param("lucky").lower() in _TRUTHY
     if path == "/":
         return _index_page()
+    if path == "/robots.txt":
+        return _text(200, _ROBOTS_TXT)
+    if path == "/sitemap.xml":
+        return _text(404, "Not Found")
+    if _ICON_PATH.fullmatch(path):
+        return _static("logo128.png", dict(scope["headers"]))
     if path == "/is":
         return await _search(param("symbol"), param("package"), lucky)
     if path.startswith("/static/"):
